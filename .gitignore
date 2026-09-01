@@ -1,0 +1,26 @@
+node_modules/
+.env
+*.log
+
+# Build / cache
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Python ML
+ml/venv/
+ml/__pycache__/
+ml/models/
+
+# ML data artifacts
+ml/data/failed-parses.jsonl
+ml/data/failed-parses-for-labeling.csv
+
+# Cursor / AI tooling (not part of the app)
+.agents/
+.cursor/
+AGENTS.md
+frontend/AGENTS.md
+CLAUDE.md
+frontend/CLAUDE.md
+skills-lock.json

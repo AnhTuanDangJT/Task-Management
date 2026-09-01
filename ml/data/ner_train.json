@@ -1,0 +1,7838 @@
+[
+  {
+    "text": "I need to study COMP 348 for 10 hours before next Friday",
+    "entities": [
+      {
+        "start": 10,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "label": "DURATION"
+      },
+      {
+        "start": 50,
+        "end": 56,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 2 hours tomorrow for gym",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to finish the report by Monday 5pm",
+    "entities": [
+      {
+        "start": 13,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What's on my schedule today?",
+    "entities": [
+      {
+        "start": 22,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What am I doing tomorrow?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I fit gym this week?",
+    "entities": [
+      {
+        "start": 15,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Plan my study week",
+    "entities": [
+      {
+        "start": 8,
+        "end": 18,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for essay by Thursday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to call mom",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Fit in 90 minutes of reading tonight",
+    "entities": [
+      {
+        "start": 7,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 30 minutes today for study COMP 348",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 41,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 45 minutes for study IELTS tomorrow",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1 hour tonight for IELTS speaking practice",
+    "entities": [
+      {
+        "start": 6,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 90 minutes for finish the essay tomorrow morning",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 40,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1.5 hours tomorrow afternoon for write the report",
+    "entities": [
+      {
+        "start": 6,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 39,
+        "end": 55,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 2 hours for review lecture notes tomorrow evening",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 2hrs monday for read chapter 4",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 22,
+        "end": 36,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for math homework tuesday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 3hrs wednesday for AI task manager",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 40,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 4 hours for debug backend thursday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 6 hours friday for redesign frontend",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 42,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 10 hours for apply to internships saturday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 42,
+        "label": "TASK"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 30 minutes sunday for update resume",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 45 minutes for interview prep this week",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1 hour next week for gym",
+    "entities": [
+      {
+        "start": 6,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 90 minutes for run 2026-07-04",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1.5 hours July 5 for laundry",
+    "entities": [
+      {
+        "start": 6,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 2 hours for clean room 07/10/2026",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 2hrs today for buy groceries",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for cook dinner tomorrow",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 3hrs tonight for call mom",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 4 hours for email professor tomorrow morning",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 6 hours tomorrow afternoon for pay rent",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 10 hours for pay phone bill tomorrow evening",
+    "entities": [
+      {
+        "start": 9,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 30 minutes monday for dentist appointment",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 28,
+        "end": 47,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 45 minutes for group project planning tuesday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 46,
+        "label": "TASK"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1 hour wednesday for presentation slides",
+    "entities": [
+      {
+        "start": 6,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 46,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 90 minutes for review Java code thursday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 40,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1.5 hours friday for fix MongoDB issue",
+    "entities": [
+      {
+        "start": 6,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 44,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 2 hours for test login page saturday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 2hrs sunday for study COMP 348",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 22,
+        "end": 36,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for study IELTS this week",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 3hrs next week for IELTS speaking practice",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 4 hours for finish the essay 2026-07-04",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 6 hours July 5 for write the report",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 10 hours for review lecture notes 07/10/2026",
+    "entities": [
+      {
+        "start": 9,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 42,
+        "label": "TASK"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 30 minutes today for read chapter 4",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 41,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 45 minutes for math homework tomorrow",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1 hour tonight for AI task manager",
+    "entities": [
+      {
+        "start": 6,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 40,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 90 minutes for debug backend tomorrow morning",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 1.5 hours tomorrow afternoon for redesign frontend",
+    "entities": [
+      {
+        "start": 6,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 2 hours for apply to internships tomorrow evening",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 2hrs monday for update resume",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 22,
+        "end": 35,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for interview prep tuesday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 3hrs wednesday for gym",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 4 hours for run thursday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 6 hours friday for laundry",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 10 hours for clean room saturday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Block 30 minutes sunday for buy groceries",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 45 minutes for cook dinner this week",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do the math homework for 90 minutes by tomorrow evening at 5pm",
+    "entities": [
+      {
+        "start": 17,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "label": "DURATION"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna work on the AI task manager 1.5 hours before monday",
+    "entities": [
+      {
+        "start": 18,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 43,
+        "label": "DURATION"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 2 hours to debug the backend before tuesday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to redesign the frontend for 2hrs by wednesday at 8am",
+    "entities": [
+      {
+        "start": 36,
+        "end": 40,
+        "label": "DURATION"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna apply to internships 3 hours before thursday",
+    "entities": [
+      {
+        "start": 6,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "DURATION"
+      },
+      {
+        "start": 42,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 3hrs to update my resume before friday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to prepare for the interview for 4 hours by saturday at 12pm",
+    "entities": [
+      {
+        "start": 40,
+        "end": 47,
+        "label": "DURATION"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna go to the gym 6 hours before sunday",
+    "entities": [
+      {
+        "start": 16,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "DURATION"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 10 hours to go for a run before this week",
+    "entities": [
+      {
+        "start": 5,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do laundry for 30 minutes by next week at 9:30am",
+    "entities": [
+      {
+        "start": 13,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "label": "DURATION"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna clean my room 45 minutes before 2026-07-04",
+    "entities": [
+      {
+        "start": 20,
+        "end": 30,
+        "label": "DURATION"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 1 hour to buy groceries before July 5",
+    "entities": [
+      {
+        "start": 5,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to cook dinner for 90 minutes by 07/10/2026 at 6:15pm",
+    "entities": [
+      {
+        "start": 10,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "label": "DURATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna call mom 1.5 hours before today",
+    "entities": [
+      {
+        "start": 6,
+        "end": 14,
+        "label": "TASK"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "label": "DURATION"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 2 hours to email the professor before tomorrow",
+    "entities": [
+      {
+        "start": 5,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to pay rent for 2hrs by tonight at 3pm",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "label": "DURATION"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna pay the phone bill 3 hours before tomorrow morning",
+    "entities": [
+      {
+        "start": 25,
+        "end": 32,
+        "label": "DURATION"
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 3hrs to book a dentist appointment before tomorrow afternoon",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 20,
+        "end": 39,
+        "label": "TASK"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to plan the group project for 4 hours by tomorrow evening at 11:59pm",
+    "entities": [
+      {
+        "start": 37,
+        "end": 44,
+        "label": "DURATION"
+      },
+      {
+        "start": 48,
+        "end": 56,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna prepare presentation slides 6 hours before monday",
+    "entities": [
+      {
+        "start": 14,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "label": "DURATION"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 10 hours to review Java code before tuesday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to fix the MongoDB issue for 30 minutes by wednesday at 5pm",
+    "entities": [
+      {
+        "start": 36,
+        "end": 46,
+        "label": "DURATION"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna test the login page 45 minutes before thursday",
+    "entities": [
+      {
+        "start": 26,
+        "end": 36,
+        "label": "DURATION"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 1 hour to study COMP 348 before friday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 15,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to study for IELTS for 90 minutes by saturday at 8am",
+    "entities": [
+      {
+        "start": 30,
+        "end": 40,
+        "label": "DURATION"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna practice IELTS speaking 1.5 hours before sunday",
+    "entities": [
+      {
+        "start": 30,
+        "end": 39,
+        "label": "DURATION"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 2 hours to finish the essay before this week",
+    "entities": [
+      {
+        "start": 5,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to write the report for 2hrs by next week at 12pm",
+    "entities": [
+      {
+        "start": 10,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "label": "DURATION"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna review lecture notes 3 hours before 2026-07-04",
+    "entities": [
+      {
+        "start": 6,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "DURATION"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 3hrs to read chapter 4 before July 5",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do the math homework for 4 hours by 07/10/2026 at 9:30am",
+    "entities": [
+      {
+        "start": 17,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "label": "DURATION"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna work on the AI task manager 6 hours before today",
+    "entities": [
+      {
+        "start": 18,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "label": "DURATION"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 10 hours to debug the backend before tomorrow",
+    "entities": [
+      {
+        "start": 5,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 42,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to redesign the frontend for 30 minutes by tonight at 6:15pm",
+    "entities": [
+      {
+        "start": 36,
+        "end": 46,
+        "label": "DURATION"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna apply to internships 45 minutes before tomorrow morning",
+    "entities": [
+      {
+        "start": 6,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "label": "DURATION"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 1 hour to update my resume before tomorrow afternoon",
+    "entities": [
+      {
+        "start": 5,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to prepare for the interview for 90 minutes by tomorrow evening at 3pm",
+    "entities": [
+      {
+        "start": 40,
+        "end": 50,
+        "label": "DURATION"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna go to the gym 1.5 hours before monday",
+    "entities": [
+      {
+        "start": 16,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "label": "DURATION"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 2 hours to go for a run before tuesday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do laundry for 2hrs by wednesday at 11:59pm",
+    "entities": [
+      {
+        "start": 13,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "label": "DURATION"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna clean my room 3 hours before thursday",
+    "entities": [
+      {
+        "start": 20,
+        "end": 27,
+        "label": "DURATION"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 3hrs to buy groceries before friday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to cook dinner for 4 hours by saturday at 5pm",
+    "entities": [
+      {
+        "start": 10,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "label": "DURATION"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna call mom 6 hours before sunday",
+    "entities": [
+      {
+        "start": 6,
+        "end": 14,
+        "label": "TASK"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "label": "DURATION"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need 10 hours to email the professor before this week",
+    "entities": [
+      {
+        "start": 5,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to prepare for the interview by tonight 9:30am",
+    "entities": [
+      {
+        "start": 42,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to go to the gym tomorrow morning",
+    "entities": [
+      {
+        "start": 20,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add run to my tasks for tomorrow afternoon",
+    "entities": [
+      {
+        "start": 4,
+        "end": 7,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put laundry on my calendar tomorrow evening",
+    "entities": [
+      {
+        "start": 4,
+        "end": 11,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to clean my room by monday 12pm",
+    "entities": [
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to buy groceries tuesday",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add cook dinner to my tasks for wednesday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 15,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put call mom on my calendar thursday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 12,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to email the professor by friday 8am",
+    "entities": [
+      {
+        "start": 36,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to pay rent saturday",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 19,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add pay phone bill to my tasks for sunday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put dentist appointment on my calendar this week",
+    "entities": [
+      {
+        "start": 4,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to plan the group project by next week 5pm",
+    "entities": [
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to prepare presentation slides 2026-07-04",
+    "entities": [
+      {
+        "start": 18,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add review Java code to my tasks for July 5",
+    "entities": [
+      {
+        "start": 4,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put fix MongoDB issue on my calendar 07/10/2026",
+    "entities": [
+      {
+        "start": 4,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to test the login page by today 11:59pm",
+    "entities": [
+      {
+        "start": 36,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to study COMP 348 tomorrow",
+    "entities": [
+      {
+        "start": 10,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add study IELTS to my tasks for tonight",
+    "entities": [
+      {
+        "start": 4,
+        "end": 15,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put IELTS speaking practice on my calendar tomorrow morning",
+    "entities": [
+      {
+        "start": 4,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to finish the essay by tomorrow afternoon 3pm",
+    "entities": [
+      {
+        "start": 13,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to write the report tomorrow evening",
+    "entities": [
+      {
+        "start": 10,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add review lecture notes to my tasks for monday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put read chapter 4 on my calendar tuesday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to do the math homework by wednesday 6:15pm",
+    "entities": [
+      {
+        "start": 20,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to work on the AI task manager thursday",
+    "entities": [
+      {
+        "start": 22,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add debug backend to my tasks for friday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 17,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put redesign frontend on my calendar saturday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to apply to internships by sunday 9:30am",
+    "entities": [
+      {
+        "start": 13,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to update my resume this week",
+    "entities": [
+      {
+        "start": 27,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add interview prep to my tasks for next week",
+    "entities": [
+      {
+        "start": 4,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 44,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put gym on my calendar 2026-07-04",
+    "entities": [
+      {
+        "start": 4,
+        "end": 7,
+        "label": "TASK"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to go for a run by July 5 12pm",
+    "entities": [
+      {
+        "start": 22,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to do laundry 07/10/2026",
+    "entities": [
+      {
+        "start": 13,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add clean room to my tasks for today",
+    "entities": [
+      {
+        "start": 4,
+        "end": 14,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "urgent finish the essay by friday 5pm",
+    "entities": [
+      {
+        "start": 7,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "ASAP schedule 2 hours to fix the backend today",
+    "entities": [
+      {
+        "start": 14,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "important: study IELTS for 3 hours tomorrow morning",
+    "entities": [
+      {
+        "start": 11,
+        "end": 22,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "DURATION"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "low priority clean my room this week",
+    "entities": [
+      {
+        "start": 27,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "not urgent, add laundry for saturday",
+    "entities": [
+      {
+        "start": 16,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "high priority pay rent by 2026-07-01",
+    "entities": [
+      {
+        "start": 14,
+        "end": 22,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "asap call mom tonight",
+    "entities": [
+      {
+        "start": 5,
+        "end": 13,
+        "label": "TASK"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "important interview prep for 90 minutes next week",
+    "entities": [
+      {
+        "start": 10,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "label": "DURATION"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "low priority review Java code for 1 hour sunday",
+    "entities": [
+      {
+        "start": 13,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "DURATION"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "please add groceries tomorrow afternoon",
+    "entities": [
+      {
+        "start": 21,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need a quick 30 min run today",
+    "entities": [
+      {
+        "start": 15,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "block 45m for reading tonight",
+    "entities": [
+      {
+        "start": 6,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "study 2h tmrw",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "TASK"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gym tomorow 1hr",
+    "entities": [
+      {
+        "start": 0,
+        "end": 3,
+        "label": "TASK"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "finish report b4 friday",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "TASK"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "add a 1.5hr study block this afternoon",
+    "entities": [
+      {
+        "start": 6,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "3 hrs for COMP 348 before monday",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "DURATION"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "essay due thursday 11:59pm",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "TASK"
+      },
+      {
+        "start": 10,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "set aside 6 hours next week for AI project",
+    "entities": [
+      {
+        "start": 10,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "call professor at 9:30am tomorrow",
+    "entities": [
+      {
+        "start": 0,
+        "end": 14,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to study later",
+    "entities": [
+      {
+        "start": 8,
+        "end": 13,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add gym",
+    "entities": [
+      {
+        "start": 4,
+        "end": 7,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put laundry on my list",
+    "entities": [
+      {
+        "start": 4,
+        "end": 11,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need 2 hours for something school related",
+    "entities": [
+      {
+        "start": 7,
+        "end": 14,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "block 30 minutes for a task",
+    "entities": [
+      {
+        "start": 6,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "backend debugging",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "front end redesign tomorrow",
+    "entities": [
+      {
+        "start": 19,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "internship applications next week",
+    "entities": [
+      {
+        "start": 0,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "assignment 3 friday",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "TASK"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need groceries tonight",
+    "entities": [
+      {
+        "start": 15,
+        "end": 22,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "clean room morning",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "read notes 20 minutes",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "TASK"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "write essay 2 hours",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "TASK"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "study from 7pm",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gym at 6:15pm",
+    "entities": [
+      {
+        "start": 0,
+        "end": 3,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "book dentist on July 8",
+    "entities": [
+      {
+        "start": 16,
+        "end": 22,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "finish assignment on 2026-07-02",
+    "entities": [
+      {
+        "start": 0,
+        "end": 17,
+        "label": "TASK"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "prepare slides 90 min by 2026-07-03",
+    "entities": [
+      {
+        "start": 15,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "study 10hrs before next Friday",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "TASK"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "grocery shopping saturday morning",
+    "entities": [
+      {
+        "start": 17,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "run sunday evening 45 minutes",
+    "entities": [
+      {
+        "start": 0,
+        "end": 3,
+        "label": "TASK"
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "review OS notes for 4 hours this week",
+    "entities": [
+      {
+        "start": 0,
+        "end": 15,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "DURATION"
+      },
+      {
+        "start": 28,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "schedule interview prep at 8am monday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "finish the lab before wednesday",
+    "entities": [
+      {
+        "start": 22,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "study AI for 1.5 hours tomorrow night",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "TASK"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "label": "DURATION"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show me my monday schedule",
+    "entities": [
+      {
+        "start": 11,
+        "end": 17,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have anything Friday?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what tasks are due this week",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's planned next week",
+    "entities": [
+      {
+        "start": 15,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "am I busy tonight?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 17,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I have tomorrow morning",
+    "entities": [
+      {
+        "start": 15,
+        "end": 23,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's on for sunday",
+    "entities": [
+      {
+        "start": 14,
+        "end": 20,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "any plans saturday?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I need to do tuesday",
+    "entities": [
+      {
+        "start": 21,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show wednesday tasks",
+    "entities": [
+      {
+        "start": 5,
+        "end": 14,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is my thursday calendar",
+    "entities": [
+      {
+        "start": 11,
+        "end": 19,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what am i doing today",
+    "entities": [
+      {
+        "start": 16,
+        "end": 21,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "my schedule tomorrow pls",
+    "entities": [
+      {
+        "start": 12,
+        "end": 20,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "anything on monday morning?",
+    "entities": [
+      {
+        "start": 12,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is due today",
+    "entities": [
+      {
+        "start": 12,
+        "end": 17,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's due tomorrow",
+    "entities": [
+      {
+        "start": 11,
+        "end": 19,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what assignments are due friday",
+    "entities": [
+      {
+        "start": 25,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I have this week",
+    "entities": [
+      {
+        "start": 15,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I have next week",
+    "entities": [
+      {
+        "start": 15,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "can you list today's schedule",
+    "entities": [
+      {
+        "start": 13,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "can you list tomorrow schedule",
+    "entities": [
+      {
+        "start": 13,
+        "end": 21,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what am I doing at 5pm today",
+    "entities": [
+      {
+        "start": 23,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show me evening tasks today",
+    "entities": [
+      {
+        "start": 22,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show me morning tasks tomorrow",
+    "entities": [
+      {
+        "start": 22,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's my calendar for 2026-07-04",
+    "entities": [
+      {
+        "start": 23,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "anything planned on 2026-07-05",
+    "entities": [
+      {
+        "start": 20,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I have on July 6",
+    "entities": [
+      {
+        "start": 18,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "am I free today?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "am I free tomorrow night?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what are my tasks tonight",
+    "entities": [
+      {
+        "start": 18,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what are my deadlines this week",
+    "entities": [
+      {
+        "start": 22,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what deadlines are next week",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "do I have gym tomorrow?",
+    "entities": [
+      {
+        "start": 14,
+        "end": 22,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "did I schedule study for friday?",
+    "entities": [
+      {
+        "start": 25,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "is there anything for COMP 348 monday",
+    "entities": [
+      {
+        "start": 31,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's happening saturday afternoon",
+    "entities": [
+      {
+        "start": 17,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "anything sunday evening",
+    "entities": [
+      {
+        "start": 9,
+        "end": 15,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "today's plan?",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "friday calendar please",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "monday todo",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "this week plan",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "next week tasks",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is my workload today",
+    "entities": [
+      {
+        "start": 20,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show my day tomorrow",
+    "entities": [
+      {
+        "start": 12,
+        "end": 20,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what did I put for thursday",
+    "entities": [
+      {
+        "start": 19,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "check my schedule for tonight",
+    "entities": [
+      {
+        "start": 22,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find time for 2 hours of studying tomorrow",
+    "entities": [
+      {
+        "start": 14,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I put IELTS speaking practice next week?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 39,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you find me a slot for laundry tonight?",
+    "entities": [
+      {
+        "start": 27,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Help me fit a 90 minute run this week",
+    "entities": [
+      {
+        "start": 14,
+        "end": 23,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When should I do groceries tomorrow?",
+    "entities": [
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find a free time for interview prep monday",
+    "entities": [
+      {
+        "start": 21,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can I squeeze in 3 hours of COMP 348 before friday?",
+    "entities": [
+      {
+        "start": 17,
+        "end": 24,
+        "label": "DURATION"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Help me plan 4 hours for essay this week",
+    "entities": [
+      {
+        "start": 13,
+        "end": 20,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you suggest time for resume update tomorrow morning?",
+    "entities": [
+      {
+        "start": 39,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I fit backend debugging today?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find an evening slot for gym",
+    "entities": [
+      {
+        "start": 25,
+        "end": 28,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I do 45 minutes of reading tonight?",
+    "entities": [
+      {
+        "start": 14,
+        "end": 24,
+        "label": "DURATION"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "fit in 2hrs of studying tmrw",
+    "entities": [
+      {
+        "start": 7,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "need a slot for gym tomorow",
+    "entities": [
+      {
+        "start": 16,
+        "end": 19,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you find 1.5 hours for project work next week?",
+    "entities": [
+      {
+        "start": 13,
+        "end": 22,
+        "label": "DURATION"
+      },
+      {
+        "start": 27,
+        "end": 39,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I practice presentation slides before thursday?",
+    "entities": [
+      {
+        "start": 20,
+        "end": 39,
+        "label": "TASK"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find time for dentist appointment friday afternoon",
+    "entities": [
+      {
+        "start": 14,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I call mom today?",
+    "entities": [
+      {
+        "start": 11,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Help me fit 30 minutes of meditation tomorrow",
+    "entities": [
+      {
+        "start": 12,
+        "end": 22,
+        "label": "DURATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you suggest a time to pay rent by 2026-07-01?",
+    "entities": [
+      {
+        "start": 26,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I put a 6 hour study block this week?",
+    "entities": [
+      {
+        "start": 18,
+        "end": 24,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need free time for laundry saturday morning",
+    "entities": [
+      {
+        "start": 21,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find the best slot for coding practice sunday",
+    "entities": [
+      {
+        "start": 23,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I work on frontend redesign this afternoon?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 36,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Please suggest times for job applications next week",
+    "entities": [
+      {
+        "start": 25,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you fit a 10 hour study plan before friday?",
+    "entities": [
+      {
+        "start": 14,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find time urgently for report writing today",
+    "entities": [
+      {
+        "start": 23,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "ASAP find a time for MongoDB fix tomorrow",
+    "entities": [
+      {
+        "start": 21,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Important: when can I prep for interview this week?",
+    "entities": [
+      {
+        "start": 41,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Low priority, find time for cleaning next week",
+    "entities": [
+      {
+        "start": 28,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you fit groceries around my schedule today?",
+    "entities": [
+      {
+        "start": 41,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where is a free 2 hour window tomorrow evening?",
+    "entities": [
+      {
+        "start": 11,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find me time to study monday morning",
+    "entities": [
+      {
+        "start": 16,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I do a 3hr gym session this week",
+    "entities": [
+      {
+        "start": 16,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 20,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Suggest when to email professor before wednesday",
+    "entities": [
+      {
+        "start": 16,
+        "end": 31,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can I fit reading on thursday night?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 17,
+        "label": "TASK"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where should I schedule 90 min for IELTS speaking?",
+    "entities": [
+      {
+        "start": 24,
+        "end": 30,
+        "label": "DURATION"
+      },
+      {
+        "start": 35,
+        "end": 49,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "find me a study slot",
+    "entities": [
+      {
+        "start": 10,
+        "end": 15,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "when can i do laundry",
+    "entities": [
+      {
+        "start": 14,
+        "end": 21,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "where can I put gym",
+    "entities": [
+      {
+        "start": 16,
+        "end": 19,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "can you help me find free time for the essay",
+    "entities": [
+      {
+        "start": 39,
+        "end": 44,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "fit call mom tonight if possible",
+    "entities": [
+      {
+        "start": 4,
+        "end": 12,
+        "label": "TASK"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I work on AI task manager after today?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find time for presentation practice 1 hour sunday evening",
+    "entities": [
+      {
+        "start": 14,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "label": "DURATION"
+      },
+      {
+        "start": 43,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Suggest a slot for lecture review this week",
+    "entities": [
+      {
+        "start": 19,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I squeeze in paying bills tomorrow?",
+    "entities": [
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find a free afternoon for the group project next week",
+    "entities": [
+      {
+        "start": 30,
+        "end": 43,
+        "label": "TASK"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you suggest the earliest time for studying today?",
+    "entities": [
+      {
+        "start": 38,
+        "end": 46,
+        "label": "TASK"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "when should i do 20 minutes of flashcards friday",
+    "entities": [
+      {
+        "start": 17,
+        "end": 27,
+        "label": "DURATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "need help fitting an hour of reading tomorrow morning",
+    "entities": [
+      {
+        "start": 18,
+        "end": 25,
+        "label": "DURATION"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find any free slot for a dentist appointment on July 9",
+    "entities": [
+      {
+        "start": 25,
+        "end": 44,
+        "label": "TASK"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you find time for 4 hours of backend work by 2026-07-06",
+    "entities": [
+      {
+        "start": 22,
+        "end": 29,
+        "label": "DURATION"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "label": "TASK"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's the weather today",
+    "entities": [
+      {
+        "start": 19,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "unknown",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what should I wear today",
+    "entities": [
+      {
+        "start": 19,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "unknown",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to go to the gym today at 5pm",
+    "entities": [
+      {
+        "start": 20,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I got quizz must be done before tuesday",
+    "entities": [
+      {
+        "start": 6,
+        "end": 10,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "There are the exam i must review before i took it on friday",
+    "entities": [
+      {
+        "start": 53,
+        "end": 59,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have the assignment and i must done it before midnight 19/7",
+    "entities": [
+      {
+        "start": 11,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must make a reminder for my girlfriend to register for summer course in 2/7 (2/september)",
+    "entities": [
+      {
+        "start": 74,
+        "end": 77,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add gym for tomorrow morning",
+    "entities": [
+      {
+        "start": 4,
+        "end": 7,
+        "label": "TASK"
+      },
+      {
+        "start": 12,
+        "end": 20,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "block 2 hours tomorrow for gym",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 22,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "gonna workout 1hr tonight",
+    "entities": [
+      {
+        "start": 6,
+        "end": 13,
+        "label": "TASK"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to study COMP 348 for 3 hours this week",
+    "entities": [
+      {
+        "start": 10,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "label": "DURATION"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 90 minutes for reading tonight",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to email my professor by Friday",
+    "entities": [
+      {
+        "start": 13,
+        "end": 31,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must finish the backend before monday",
+    "entities": [
+      {
+        "start": 7,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to review my exam before Friday",
+    "entities": [
+      {
+        "start": 8,
+        "end": 22,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put assignment work tomorrow afternoon",
+    "entities": [
+      {
+        "start": 4,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need 2hrs to fix frontend bugs",
+    "entities": [
+      {
+        "start": 7,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add a task to clean my room today",
+    "entities": [
+      {
+        "start": 14,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have quiz due Tuesday",
+    "entities": [
+      {
+        "start": 7,
+        "end": 11,
+        "label": "TASK"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Create task for laundry tonight",
+    "entities": [
+      {
+        "start": 16,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to prepare presentation by Thursday 3pm",
+    "entities": [
+      {
+        "start": 10,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule study session for tomorrow 9am",
+    "entities": [
+      {
+        "start": 9,
+        "end": 22,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to finish report by 2026-07-10",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add dentist appointment on 2026-07-15 at 10am",
+    "entities": [
+      {
+        "start": 4,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to submit my assignment before midnight 19/7",
+    "entities": [
+      {
+        "start": 20,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Set high priority for project demo tomorrow",
+    "entities": [
+      {
+        "start": 22,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "urgent finish database setup tonight",
+    "entities": [
+      {
+        "start": 7,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "ASAP fix login page",
+    "entities": [
+      {
+        "start": 5,
+        "end": 19,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "low priority organize my folders this week",
+    "entities": [
+      {
+        "start": 13,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to practice speaking for 30 minutes every evening",
+    "entities": [
+      {
+        "start": 10,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "add 45 min for IELTS listening today",
+    "entities": [
+      {
+        "start": 4,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 15,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must do grocery shopping tomorrow",
+    "entities": [
+      {
+        "start": 10,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put 1.5 hours for coding practice on Saturday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 13,
+        "label": "DURATION"
+      },
+      {
+        "start": 18,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Book 3hrs for AI project this week",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to pay rent by 2026-07-01",
+    "entities": [
+      {
+        "start": 8,
+        "end": 16,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to drink water",
+    "entities": [
+      {
+        "start": 13,
+        "end": 24,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to text my teammate today",
+    "entities": [
+      {
+        "start": 10,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 20 minutes to review vocabulary tonight",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 23,
+        "end": 40,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I should revise my essay before Sunday",
+    "entities": [
+      {
+        "start": 9,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Create a reminder to register for summer course on 2026-09-02",
+    "entities": [
+      {
+        "start": 21,
+        "end": 47,
+        "label": "TASK"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must make a reminder for my girlfriend to register summer course in 2/7",
+    "entities": [
+      {
+        "start": 70,
+        "end": 73,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to finish application by Monday 5pm",
+    "entities": [
+      {
+        "start": 8,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to send resume before 11pm tonight",
+    "entities": [
+      {
+        "start": 10,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add meeting prep for tomorrow morning 1 hour",
+    "entities": [
+      {
+        "start": 4,
+        "end": 16,
+        "label": "TASK"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need 4 hours for system design doc before Friday",
+    "entities": [
+      {
+        "start": 7,
+        "end": 14,
+        "label": "DURATION"
+      },
+      {
+        "start": 19,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "set task: update README by tonight",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do my English homework today",
+    "entities": [
+      {
+        "start": 16,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "finish math questions tomorrow evening",
+    "entities": [
+      {
+        "start": 7,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to review slides for 25 minutes",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "make time for breakfast tomorrow morning",
+    "entities": [
+      {
+        "start": 14,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to nap for 30 mins this afternoon",
+    "entities": [
+      {
+        "start": 10,
+        "end": 13,
+        "label": "TASK"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "label": "DURATION"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add 2 hour block for Java assignment on Wednesday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 10,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to prepare interview answers next week",
+    "entities": [
+      {
+        "start": 10,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 15 minutes to reply emails today",
+    "entities": [
+      {
+        "start": 9,
+        "end": 19,
+        "label": "DURATION"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to finish mongo setup before tomorrow",
+    "entities": [
+      {
+        "start": 15,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to upload my document by Thursday noon",
+    "entities": [
+      {
+        "start": 10,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add coding review at 8pm today",
+    "entities": [
+      {
+        "start": 4,
+        "end": 17,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need 10 hours to train the model before next week",
+    "entities": [
+      {
+        "start": 7,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 19,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put a reminder to call dad on Sunday",
+    "entities": [
+      {
+        "start": 18,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to study algorithms monday morning",
+    "entities": [
+      {
+        "start": 10,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you add task for cleaning kitchen tomorrow",
+    "entities": [
+      {
+        "start": 21,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to renew my bus pass by 2026-07-31",
+    "entities": [
+      {
+        "start": 13,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to do dishes tonight",
+    "entities": [
+      {
+        "start": 10,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Plan 2 hours for database homework Friday",
+    "entities": [
+      {
+        "start": 5,
+        "end": 12,
+        "label": "DURATION"
+      },
+      {
+        "start": 17,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put project testing on my schedule tomorrow",
+    "entities": [
+      {
+        "start": 4,
+        "end": 19,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to write conclusion before midnight",
+    "entities": [
+      {
+        "start": 8,
+        "end": 24,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must review chapter 5 for 1 hour tonight",
+    "entities": [
+      {
+        "start": 7,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "label": "DURATION"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add a reminder for vaccine appointment on 2026-08-03 at 14:30",
+    "entities": [
+      {
+        "start": 19,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to run for 40 minutes tomorrow morning",
+    "entities": [
+      {
+        "start": 10,
+        "end": 13,
+        "label": "TASK"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "label": "DURATION"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 3 hours for final project this weekend",
+    "entities": [
+      {
+        "start": 9,
+        "end": 16,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to practice piano today evening",
+    "entities": [
+      {
+        "start": 10,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add 50 minutes for statistics review Thursday",
+    "entities": [
+      {
+        "start": 4,
+        "end": 14,
+        "label": "DURATION"
+      },
+      {
+        "start": 19,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to print documents before 4pm tomorrow",
+    "entities": [
+      {
+        "start": 8,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Please add lunch with Alex on 2026-07-05 at 12:30",
+    "entities": [
+      {
+        "start": 11,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to work on my resume this afternoon",
+    "entities": [
+      {
+        "start": 10,
+        "end": 27,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put 2hrs for building chatbot tonight",
+    "entities": [
+      {
+        "start": 4,
+        "end": 8,
+        "label": "DURATION"
+      },
+      {
+        "start": 13,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must do research for 3 hrs before Friday",
+    "entities": [
+      {
+        "start": 10,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "label": "DURATION"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to finish quiz asap",
+    "entities": [
+      {
+        "start": 8,
+        "end": 19,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add low priority task to read AI article this week",
+    "entities": [
+      {
+        "start": 25,
+        "end": 40,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to submit tax form by 2026-07-20 at 18:00",
+    "entities": [
+      {
+        "start": 10,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Schedule 1 hour for grocery list tomorrow",
+    "entities": [
+      {
+        "start": 9,
+        "end": 15,
+        "label": "DURATION"
+      },
+      {
+        "start": 20,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I should call bank Monday morning",
+    "entities": [
+      {
+        "start": 9,
+        "end": 18,
+        "label": "TASK"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add task to test API before Tuesday",
+    "entities": [
+      {
+        "start": 12,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to check deployment logs today at 7pm",
+    "entities": [
+      {
+        "start": 8,
+        "end": 29,
+        "label": "TASK"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to clean my desk before tonight",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Put 30 mins for stretching tonight",
+    "entities": [
+      {
+        "start": 4,
+        "end": 11,
+        "label": "DURATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must buy groceries after class tomorrow",
+    "entities": [
+      {
+        "start": 7,
+        "end": 20,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Create task for dentist form next week",
+    "entities": [
+      {
+        "start": 16,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to study React for 2 hours Saturday morning",
+    "entities": [
+      {
+        "start": 10,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "label": "DURATION"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Need to review pull request by 2026-07-08",
+    "entities": [
+      {
+        "start": 8,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add 75 minutes for writing practice today",
+    "entities": [
+      {
+        "start": 4,
+        "end": 14,
+        "label": "DURATION"
+      },
+      {
+        "start": 19,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to finish slides before friday 17:00",
+    "entities": [
+      {
+        "start": 10,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "please schedule laundry for sunday evening",
+    "entities": [
+      {
+        "start": 16,
+        "end": 23,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I have to send message to mentor tomorrow morning",
+    "entities": [
+      {
+        "start": 10,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Add urgent task: fix payment bug by today",
+    "entities": [
+      {
+        "start": 17,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to backup my files this week",
+    "entities": [
+      {
+        "start": 10,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Remind me to check email at 09:30 tomorrow",
+    "entities": [
+      {
+        "start": 13,
+        "end": 24,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to do 2 hours of IELTS reading before Thursday",
+    "entities": [
+      {
+        "start": 13,
+        "end": 20,
+        "label": "DURATION"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Set task to prepare lunch today",
+    "entities": [
+      {
+        "start": 12,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I must complete onboarding form by 2026-07-12",
+    "entities": [
+      {
+        "start": 7,
+        "end": 31,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "need 5hrs for machine learning assignment next week",
+    "entities": [
+      {
+        "start": 5,
+        "end": 9,
+        "label": "DURATION"
+      },
+      {
+        "start": 14,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what am i doing tomorrow",
+    "entities": [
+      {
+        "start": 16,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show my plan for monday",
+    "entities": [
+      {
+        "start": 17,
+        "end": 23,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have anything on Tuesday?",
+    "entities": [
+      {
+        "start": 22,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What's my schedule this week?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "tell me what I have tonight",
+    "entities": [
+      {
+        "start": 20,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do i have planned for friday",
+    "entities": [
+      {
+        "start": 27,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Any tasks today?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you show tomorrow tasks?",
+    "entities": [
+      {
+        "start": 13,
+        "end": 21,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show me all tasks for next week",
+    "entities": [
+      {
+        "start": 22,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have gym today?",
+    "entities": [
+      {
+        "start": 14,
+        "end": 19,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what assignment do i have this week",
+    "entities": [
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Am I free today?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is on calendar Wednesday",
+    "entities": [
+      {
+        "start": 20,
+        "end": 29,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "check my schedule for Thursday",
+    "entities": [
+      {
+        "start": 22,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have something due Sunday?",
+    "entities": [
+      {
+        "start": 24,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What tasks are due before Friday?",
+    "entities": [
+      {
+        "start": 26,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show my evening plan tonight",
+    "entities": [
+      {
+        "start": 21,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is planned tomorrow morning",
+    "entities": [
+      {
+        "start": 16,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "anything important today?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I need to finish today",
+    "entities": [
+      {
+        "start": 25,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "list my tasks for saturday",
+    "entities": [
+      {
+        "start": 18,
+        "end": 26,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What is happening next week?",
+    "entities": [
+      {
+        "start": 18,
+        "end": 27,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "check today schedule pls",
+    "entities": [
+      {
+        "start": 6,
+        "end": 11,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Show deadlines for this week",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have any meeting tomorrow?",
+    "entities": [
+      {
+        "start": 22,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what time is my study session today",
+    "entities": [
+      {
+        "start": 30,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you list everything for Monday?",
+    "entities": [
+      {
+        "start": 28,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Any reminders for today?",
+    "entities": [
+      {
+        "start": 18,
+        "end": 23,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show my schedule for 2026-07-10",
+    "entities": [
+      {
+        "start": 21,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do i have on 2026-07-15",
+    "entities": [
+      {
+        "start": 18,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "tell me my tasks due at 5pm today",
+    "entities": [
+      {
+        "start": 28,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have a deadline tonight?",
+    "entities": [
+      {
+        "start": 21,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show me urgent tasks for this week",
+    "entities": [
+      {
+        "start": 25,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find me time to study tomorrow",
+    "entities": [
+      {
+        "start": 16,
+        "end": 21,
+        "label": "TASK"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I put a 2 hour coding session this week?",
+    "entities": [
+      {
+        "start": 18,
+        "end": 24,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 39,
+        "label": "TASK"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you help me schedule reading tonight?",
+    "entities": [
+      {
+        "start": 25,
+        "end": 32,
+        "label": "TASK"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need a free slot for laundry tomorrow",
+    "entities": [
+      {
+        "start": 23,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When should I do my assignment before Friday?",
+    "entities": [
+      {
+        "start": 20,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find a morning time for IELTS speaking",
+    "entities": [
+      {
+        "start": 24,
+        "end": 38,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Do I have time for gym today?",
+    "entities": [
+      {
+        "start": 19,
+        "end": 22,
+        "label": "TASK"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Fit in 90 minutes of React practice this week",
+    "entities": [
+      {
+        "start": 7,
+        "end": 17,
+        "label": "DURATION"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Suggest a time to call mom tomorrow",
+    "entities": [
+      {
+        "start": 18,
+        "end": 26,
+        "label": "TASK"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I work on the backend next week?",
+    "entities": [
+      {
+        "start": 23,
+        "end": 30,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you find a 30 min slot for vocabulary tonight?",
+    "entities": [
+      {
+        "start": 15,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 49,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where should I place my study block on Wednesday?",
+    "entities": [
+      {
+        "start": 24,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find me free time before Thursday for slides",
+    "entities": [
+      {
+        "start": 25,
+        "end": 33,
+        "label": "DEADLINE"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can I fit project testing today?",
+    "entities": [
+      {
+        "start": 10,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Suggest when to do groceries tomorrow afternoon",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I add 1 hour for interview prep this week?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 22,
+        "label": "DURATION"
+      },
+      {
+        "start": 27,
+        "end": 41,
+        "label": "TASK"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need help finding time for database homework",
+    "entities": [
+      {
+        "start": 29,
+        "end": 46,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When is the best time to review exam before Friday?",
+    "entities": [
+      {
+        "start": 25,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Fit my workout somewhere tonight",
+    "entities": [
+      {
+        "start": 7,
+        "end": 14,
+        "label": "TASK"
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you find time for lunch with Alex on Sunday?",
+    "entities": [
+      {
+        "start": 22,
+        "end": 37,
+        "label": "TASK"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I put 45 mins of reading today?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 23,
+        "label": "DURATION"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "label": "TASK"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find me a free evening for cleaning this week",
+    "entities": [
+      {
+        "start": 27,
+        "end": 35,
+        "label": "TASK"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When should I do my resume update next week?",
+    "entities": [
+      {
+        "start": 20,
+        "end": 33,
+        "label": "TASK"
+      },
+      {
+        "start": 34,
+        "end": 43,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you suggest time for API testing tomorrow?",
+    "entities": [
+      {
+        "start": 25,
+        "end": 36,
+        "label": "TASK"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I need to fit in 3hrs of ML assignment before Tuesday",
+    "entities": [
+      {
+        "start": 17,
+        "end": 21,
+        "label": "DURATION"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 46,
+        "end": 53,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "When can I practice piano this week?",
+    "entities": [
+      {
+        "start": 11,
+        "end": 25,
+        "label": "TASK"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Help me find time to send applications today",
+    "entities": [
+      {
+        "start": 21,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Can you place a 20 minute break this afternoon?",
+    "entities": [
+      {
+        "start": 16,
+        "end": 25,
+        "label": "DURATION"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "TASK"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Where can I fit a quick nap today?",
+    "entities": [
+      {
+        "start": 24,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Suggest a slot for studying algorithms Monday morning",
+    "entities": [
+      {
+        "start": 19,
+        "end": 38,
+        "label": "TASK"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I want to fit gym before 5pm today",
+    "entities": [
+      {
+        "start": 14,
+        "end": 17,
+        "label": "TASK"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "Find time for group meeting on 2026-07-09",
+    "entities": [
+      {
+        "start": 14,
+        "end": 27,
+        "label": "TASK"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "suggest_times",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is the weather today",
+    "entities": [
+      {
+        "start": 20,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "unknown",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I am tired today",
+    "entities": [
+      {
+        "start": 11,
+        "end": 16,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "unknown",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "I got quizz of comp 348 tommorow at 6h30pm",
+    "entities": [
+      {
+        "start": 6,
+        "end": 23,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "i dont need time",
+    "entities": [
+      {
+        "start": 0,
+        "end": 16,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "no time needed",
+    "entities": [
+      {
+        "start": 0,
+        "end": 14,
+        "label": "TASK"
+      }
+    ],
+    "intent": "create_task",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "What is my plan of 20 september",
+    "entities": [
+      {
+        "start": 19,
+        "end": 31,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what is my plan for tomorrow",
+    "entities": [
+      {
+        "start": 20,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "show my agenda for Monday",
+    "entities": [
+      {
+        "start": 19,
+        "end": 25,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what do I have on Friday",
+    "entities": [
+      {
+        "start": 18,
+        "end": 24,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "what's my plan on 2026-09-20",
+    "entities": [
+      {
+        "start": 18,
+        "end": 28,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "any plans for saturday?",
+    "entities": [
+      {
+        "start": 14,
+        "end": 22,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "list_schedule",
+    "source": "labeling-template.csv"
+  },
+  {
+    "text": "see you tomorrow",
+    "entities": [
+      {
+        "start": 8,
+        "end": 16,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "goodbye",
+    "source": "conversation-template.csv"
+  },
+  {
+    "text": "I'm done for today",
+    "entities": [
+      {
+        "start": 13,
+        "end": 18,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "goodbye",
+    "source": "conversation-template.csv"
+  },
+  {
+    "text": "I'm tired today",
+    "entities": [
+      {
+        "start": 10,
+        "end": 15,
+        "label": "DEADLINE"
+      }
+    ],
+    "intent": "small_talk",
+    "source": "conversation-template.csv"
+  }
+]

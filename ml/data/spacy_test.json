@@ -1,0 +1,634 @@
+[
+  [
+    "I'm tired today",
+    {
+      "cats": {
+        "small_talk": 1.0
+      }
+    }
+  ],
+  [
+    "much appreciated",
+    {
+      "cats": {
+        "thanks": 1.0
+      }
+    }
+  ],
+  [
+    "I have to pay rent saturday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Help me find time to send applications today",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "add 45 min for IELTS listening today",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "I need to work on my resume this afternoon",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "What's my schedule this week?",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "set task: update README by tonight",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "what do I have tomorrow morning",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "logging off",
+    {
+      "cats": {
+        "goodbye": 1.0
+      }
+    }
+  ],
+  [
+    "signing off",
+    {
+      "cats": {
+        "goodbye": 1.0
+      }
+    }
+  ],
+  [
+    "gonna test the login page 45 minutes before thursday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "what assignments are due friday",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "feeling stressed",
+    {
+      "cats": {
+        "small_talk": 1.0
+      }
+    }
+  ],
+  [
+    "show me evening tasks today",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "Can you fit groceries around my schedule today?",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "Put 1.5 hours for coding practice on Saturday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "When can I work on frontend redesign this afternoon?",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "why is my task missing",
+    {
+      "cats": {
+        "unknown": 1.0
+      }
+    }
+  ],
+  [
+    "I'm bored",
+    {
+      "cats": {
+        "small_talk": 1.0
+      }
+    }
+  ],
+  [
+    "first time using this",
+    {
+      "cats": {
+        "how_to": 1.0
+      }
+    }
+  ],
+  [
+    "read notes 20 minutes",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "what should I say",
+    {
+      "cats": {
+        "how_to": 1.0
+      }
+    }
+  ],
+  [
+    "am I free tomorrow night?",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "Need 2 hours to email the professor before tomorrow",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Add pay phone bill to my tasks for sunday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "I want to fit gym before 5pm today",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "low priority clean my room this week",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Put read chapter 4 on my calendar tuesday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "hello \ud83d\udc4b",
+    {
+      "cats": {
+        "greeting": 1.0
+      }
+    }
+  ],
+  [
+    "Block 3hrs wednesday for AI task manager",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "this week plan",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "see you later",
+    {
+      "cats": {
+        "goodbye": 1.0
+      }
+    }
+  ],
+  [
+    "hey schedule app",
+    {
+      "cats": {
+        "greeting": 1.0
+      }
+    }
+  ],
+  [
+    "high priority pay rent by 2026-07-01",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "thanks!",
+    {
+      "cats": {
+        "thanks": 1.0
+      }
+    }
+  ],
+  [
+    "Schedule 45 minutes for math homework tomorrow",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "draw a cat",
+    {
+      "cats": {
+        "unknown": 1.0
+      }
+    }
+  ],
+  [
+    "Remind me to email the professor by friday 8am",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "what is my workload today",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "Find a free time for interview prep monday",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "what features do you have",
+    {
+      "cats": {
+        "bot_capabilities": 1.0
+      }
+    }
+  ],
+  [
+    "help me understand what you support",
+    {
+      "cats": {
+        "bot_capabilities": 1.0
+      }
+    }
+  ],
+  [
+    "Fit in 90 minutes of React practice this week",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "I want to do 2 hours of IELTS reading before Thursday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "I need to do the math homework for 90 minutes by tomorrow evening at 5pm",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Plan my study week",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "nothing much",
+    {
+      "cats": {
+        "small_talk": 1.0
+      }
+    }
+  ],
+  [
+    "nice app",
+    {
+      "cats": {
+        "small_talk": 1.0
+      }
+    }
+  ],
+  [
+    "Remind me to plan the group project by next week 5pm",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Need to check deployment logs today at 7pm",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "I need to backup my files this week",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Low priority, find time for cleaning next week",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "What's on my schedule today?",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "hey hey",
+    {
+      "cats": {
+        "greeting": 1.0
+      }
+    }
+  ],
+  [
+    "When can I work on the backend next week?",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "I need to study for IELTS for 90 minutes by saturday at 8am",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Schedule 4 hours for run thursday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "summarize this paragraph",
+    {
+      "cats": {
+        "unknown": 1.0
+      }
+    }
+  ],
+  [
+    "I have to study COMP 348 tomorrow",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "thank you so much",
+    {
+      "cats": {
+        "thanks": 1.0
+      }
+    }
+  ],
+  [
+    "Schedule 2 hours for review lecture notes tomorrow evening",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "Block 2hrs monday for read chapter 4",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "how to find open slots",
+    {
+      "cats": {
+        "how_to": 1.0
+      }
+    }
+  ],
+  [
+    "study from 7pm",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "monday todo",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ],
+  [
+    "summarize my notes",
+    {
+      "cats": {
+        "unknown": 1.0
+      }
+    }
+  ],
+  [
+    "alright thanks",
+    {
+      "cats": {
+        "thanks": 1.0
+      }
+    }
+  ],
+  [
+    "Need 10 hours to email the professor before this week",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "instructions please",
+    {
+      "cats": {
+        "how_to": 1.0
+      }
+    }
+  ],
+  [
+    "Schedule 4 hours for debug backend thursday",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "recommend a movie",
+    {
+      "cats": {
+        "unknown": 1.0
+      }
+    }
+  ],
+  [
+    "how to move a task to another day",
+    {
+      "cats": {
+        "how_to": 1.0
+      }
+    }
+  ],
+  [
+    "can you help me find free time for the essay",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "hello again",
+    {
+      "cats": {
+        "greeting": 1.0
+      }
+    }
+  ],
+  [
+    "When should I do my resume update next week?",
+    {
+      "cats": {
+        "suggest_times": 1.0
+      }
+    }
+  ],
+  [
+    "Block 1.5 hours tomorrow afternoon for redesign frontend",
+    {
+      "cats": {
+        "create_task": 1.0
+      }
+    }
+  ],
+  [
+    "what are you for",
+    {
+      "cats": {
+        "bot_capabilities": 1.0
+      }
+    }
+  ],
+  [
+    "show all my tasks",
+    {
+      "cats": {
+        "list_schedule": 1.0
+      }
+    }
+  ]
+]

@@ -1,0 +1,254 @@
+const express = require('express');
+const User = require('../models/User');
+const Task = require('../models/Task');
+const ScheduleBlock = require('../models/ScheduleBlock');
+const UserPreference = require('../models/UserPreference');
+const ChatMessage = require('../models/ChatMessage');
+const Conversation = require('../models/Conversation');
+const NluFailure = require('../models/NluFailure');
+const auth = require('../middleware/auth');
+const requireAdmin = require('../middleware/requireAdmin');
+const { sendSuccess, sendError } = require('../utils/response.utils');
+const {
+  listNluFailures,
+  updateNluFailureStatus,
+  updateNluFailureLabel,
+  prelabelNluFailures,
+  exportNluFailuresCsv,
+  TRAINING_INTENTS,
+} = require('../services/nlu-failure-log.service');
+const { startTrainFromQueueBackground, cancelTraining, isTrainingInProgress, getTrainingStatus } = require('../services/nlu-train.service');
+
+const router = express.Router();
+
+// Apply auth and requireAdmin to all endpoints in this router
+router.use(auth);
+router.use(requireAdmin);
+
+// GET /api/admin/stats
+router.get('/stats', async (req, res, next) => {
+  try {
+    const [
+      totalUsers,
+      totalTasks,
+      totalBlocks,
+      onboardingCompletedCount,
+      pendingNluFailures,
+    ] = await Promise.all([
+      User.countDocuments(),
+      Task.countDocuments(),
+      ScheduleBlock.countDocuments(),
+      User.countDocuments({ onboardingCompleted: true }),
+      NluFailure.countDocuments({ status: 'pending' }),
+    ]);
+
+    return sendSuccess(res, 'Admin stats retrieved', {
+      stats: {
+        totalUsers,
+        totalTasks,
+        totalBlocks,
+        onboardingCompletedCount,
+        pendingNluFailures,
+      }
+    });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// GET /api/admin/users
+router.get('/users', async (req, res, next) => {
+  try {
+    const users = await User.find({}).sort({ createdAt: -1 });
+    return sendSuccess(res, 'Users retrieved', { users });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// GET /api/admin/nlu-failures
+router.get('/nlu-failures', async (req, res, next) => {
+  try {
+    const result = await listNluFailures({
+      status: req.query.status || 'pending',
+      intent: req.query.intent || null,
+      search: req.query.search || '',
+      page: req.query.page,
+      limit: req.query.limit,
+    });
+    return sendSuccess(res, 'NLU failures retrieved', result);
+  } catch (error) {
+    next(error);
+  }
+});
+
+// GET /api/admin/nlu-failures/export
+router.get('/nlu-failures/export', async (req, res, next) => {
+  try {
+    const csv = await exportNluFailuresCsv({
+      status: req.query.status || 'pending',
+    });
+    const stamp = new Date().toISOString().slice(0, 10);
+    res.setHeader('Content-Type', 'text/csv; charset=utf-8');
+    res.setHeader(
+      'Content-Disposition',
+      `attachment; filename="nlu-training-${stamp}.csv"`
+    );
+    return res.status(200).send(csv);
+  } catch (error) {
+    next(error);
+  }
+});
+
+// POST /api/admin/nlu-failures/train
+router.post('/nlu-failures/train', async (req, res, next) => {
+  try {
+    if (isTrainingInProgress()) {
+      return sendSuccess(res, 'Training already in progress', {
+        status: getTrainingStatus(),
+      });
+    }
+
+    const pendingCount = await NluFailure.countDocuments({ status: 'pending' });
+    if (pendingCount === 0) {
+      return sendError(res, 'Training queue is empty', 'Training queue is empty', 400);
+    }
+
+    const status = startTrainFromQueueBackground();
+    return sendSuccess(res, 'Training started', { status, queued: pendingCount });
+  } catch (error) {
+    if (error.status === 400 || error.status === 409) {
+      return sendError(res, error.message, error.message, error.status);
+    }
+    next(error);
+  }
+});
+
+// GET /api/admin/nlu-failures/train/status
+router.get('/nlu-failures/train/status', async (req, res, next) => {
+  try {
+    return sendSuccess(res, 'Training status', { status: getTrainingStatus() });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// POST /api/admin/nlu-failures/train/cancel
+router.post('/nlu-failures/train/cancel', async (req, res, next) => {
+  try {
+    const status = cancelTraining();
+    return sendSuccess(res, 'Training cancelled — queue preserved', { status });
+  } catch (error) {
+    if (error.status === 400) {
+      return sendError(res, error.message, error.message, 400);
+    }
+    next(error);
+  }
+});
+
+// PATCH /api/admin/nlu-failures/:id
+router.patch('/nlu-failures/:id', async (req, res, next) => {
+  try {
+    const { status, labeledIntent, labeledSlots } = req.body;
+
+    if (labeledIntent !== undefined || labeledSlots !== undefined) {
+      const failure = await updateNluFailureLabel(req.params.id, {
+        labeledIntent,
+        labeledSlots,
+        status,
+      });
+      return sendSuccess(res, 'NLU failure label updated', { failure });
+    }
+
+    if (!status) {
+      return sendError(res, 'Missing fields', 'status or labeledIntent is required', 400);
+    }
+    const failure = await updateNluFailureStatus(req.params.id, status);
+    return sendSuccess(res, 'NLU failure updated', { failure });
+  } catch (error) {
+    if (error.status === 400 || error.status === 404) {
+      return sendError(res, error.message, error.message, error.status);
+    }
+    next(error);
+  }
+});
+
+// POST /api/admin/nlu-failures/prelabel — Phase C: LLM suggestions for admin review
+router.post('/nlu-failures/prelabel', async (req, res, next) => {
+  try {
+    const result = await prelabelNluFailures({ limit: req.body?.limit });
+    return sendSuccess(res, 'LLM pre-label complete', result);
+  } catch (error) {
+    if (error.status === 400) {
+      return sendError(res, error.message, error.message, 400);
+    }
+    next(error);
+  }
+});
+
+// GET /api/admin/nlu-failures/intents
+router.get('/nlu-failures/intents', async (req, res, next) => {
+  try {
+    return sendSuccess(res, 'Training intents', { intents: TRAINING_INTENTS });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// PUT /api/admin/users/:id/role
+router.put('/users/:id/role', async (req, res, next) => {
+  try {
+    const { role } = req.body;
+    if (!['user', 'admin'].includes(role)) {
+      return sendError(res, 'Invalid role', 'Role must be user or admin', 400);
+    }
+    
+    // Prevent self-demotion
+    if (req.params.id === req.user.id && role !== 'admin') {
+      return sendError(res, 'Forbidden', 'You cannot demote yourself from admin', 403);
+    }
+
+    const user = await User.findByIdAndUpdate(
+      req.params.id,
+      { role },
+      { new: true }
+    );
+
+    if (!user) {
+      return sendError(res, 'User not found', 'User not found', 404);
+    }
+
+    return sendSuccess(res, 'User role updated', { user });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// DELETE /api/admin/users/:id
+router.delete('/users/:id', async (req, res, next) => {
+  try {
+    // Prevent deleting oneself
+    if (req.params.id === req.user.id) {
+      return sendError(res, 'Forbidden', 'You cannot delete your own admin account', 403);
+    }
+
+    const user = await User.findByIdAndDelete(req.params.id);
+    if (!user) {
+      return sendError(res, 'User not found', 'User not found', 404);
+    }
+
+    // Cascade delete associated data
+    await Task.deleteMany({ userId: req.params.id });
+    await ScheduleBlock.deleteMany({ userId: req.params.id });
+    await UserPreference.deleteMany({ userId: req.params.id });
+    await ChatMessage.deleteMany({ userId: req.params.id });
+    await Conversation.deleteMany({ userId: req.params.id });
+    await NluFailure.deleteMany({ userId: req.params.id });
+
+    return sendSuccess(res, 'User and associated data deleted', { user });
+  } catch (error) {
+    next(error);
+  }
+});
+
+module.exports = router;

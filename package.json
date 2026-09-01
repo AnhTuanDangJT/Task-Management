@@ -1,0 +1,50 @@
+{
+  "name": "schedule-responsibility",
+  "version": "1.0.0",
+  "description": "Our responsibility is your schedule! - Chat-based task manager backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "kill-port": "node scripts/kill-port.js",
+    "predev": "node scripts/kill-port.js",
+    "dev": "node --watch src/server.js",
+    "test:api": "node scripts/test-api.js",
+    "test:nlu": "node scripts/test-nlu.js",
+    "test:chat": "node scripts/test-chat-phase5.js",
+    "test:help": "node scripts/test-help-intents.js",
+    "test:multi-task": "node scripts/test-multi-task.js",
+    "test:schedule-confirm": "node scripts/test-schedule-confirmation.js",
+    "ml:validate": "python ml/scripts/validate_dataset.py",
+    "ml:prepare": "python ml/scripts/prepare_data.py",
+    "ml:train": "python ml/train.py",
+    "ml:evaluate": "python ml/evaluate.py",
+    "ml:failures": "python ml/scripts/summarize_failed_parses.py",
+    "ml:failures:export": "python ml/scripts/summarize_failed_parses.py --export",
+    "seed:admin": "node scripts/seed-admin.js",
+    "test:slots": "node scripts/test-slot-coverage.js"
+  },
+  "keywords": [
+    "task-manager",
+    "scheduler",
+    "express",
+    "mongodb"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "chrono-node": "^2.9.1",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}

@@ -1,0 +1,521 @@
+text,intent,title,estimated_minutes,deadline_date,deadline_time,priority,preferred_time,date_reference,task_span,duration_span,deadline_span,notes
+I need to study COMP 348 for 10 hours before next Friday,create_task,study COMP 348,600,,,medium,,,study COMP 348,10 hours,Friday,
+Block 2 hours tomorrow for gym,create_task,gym,120,,,medium,,tomorrow,gym,2 hours,tomorrow,
+Remind me to finish the report by Monday 5pm,create_task,finish the report,,,17:00,medium,,monday,finish the report,,Monday,
+What's on my schedule today?,list_schedule,,,,,,,today,,,today,
+What am I doing tomorrow?,list_schedule,,,,,,,tomorrow,,,tomorrow,
+When can I fit gym this week?,suggest_times,gym,,,,medium,,,gym,,this week,this week
+Plan my study week,create_task,study week,,,,medium,,this week,study week,,,needs clarify - vague duration
+Schedule 3 hours for essay by Thursday,create_task,essay,180,,,medium,,thursday,essay,3 hours,Thursday,
+I have to call mom,create_task,call mom,,,,medium,,,call mom,,,missing duration and deadline - clarify
+Fit in 90 minutes of reading tonight,create_task,reading,90,,,medium,evening,today,reading,90 minutes,tonight,
+Block 30 minutes today for study COMP 348,create_task,study COMP 348,30,,,medium,,today,study COMP 348,30 minutes,today,
+Schedule 45 minutes for study IELTS tomorrow,create_task,study IELTS,45,,,medium,,tomorrow,study IELTS,45 minutes,tomorrow,
+Block 1 hour tonight for IELTS speaking practice,create_task,IELTS speaking practice,60,,,medium,evening,today,IELTS speaking practice,1 hour,tonight,
+Schedule 90 minutes for finish the essay tomorrow morning,create_task,finish the essay,90,,,medium,morning,tomorrow,finish the essay,90 minutes,tomorrow,
+Block 1.5 hours tomorrow afternoon for write the report,create_task,write the report,90,,,medium,afternoon,tomorrow,write the report,1.5 hours,tomorrow,
+Schedule 2 hours for review lecture notes tomorrow evening,create_task,review lecture notes,120,,,medium,evening,tomorrow,review lecture notes,2 hours,tomorrow,
+Block 2hrs monday for read chapter 4,create_task,read chapter 4,120,,,medium,,monday,read chapter 4,2hrs,monday,
+Schedule 3 hours for math homework tuesday,create_task,math homework,180,,,medium,,tuesday,math homework,3 hours,tuesday,
+Block 3hrs wednesday for AI task manager,create_task,AI task manager,180,,,medium,,wednesday,AI task manager,3hrs,wednesday,
+Schedule 4 hours for debug backend thursday,create_task,debug backend,240,,,medium,,thursday,debug backend,4 hours,thursday,
+Block 6 hours friday for redesign frontend,create_task,redesign frontend,360,,,medium,,friday,redesign frontend,6 hours,friday,
+Schedule 10 hours for apply to internships saturday,create_task,apply to internships,600,,,medium,,saturday,apply to internships,10 hours,saturday,
+Block 30 minutes sunday for update resume,create_task,update resume,30,,,medium,,sunday,update resume,30 minutes,sunday,
+Schedule 45 minutes for interview prep this week,create_task,interview prep,45,,,medium,,this week,interview prep,45 minutes,this week,
+Block 1 hour next week for gym,create_task,gym,60,,,medium,,next week,gym,1 hour,next week,
+Schedule 90 minutes for run 2026-07-04,create_task,run,90,2026-07-04,,medium,,,run,90 minutes,2026-07-04,
+Block 1.5 hours July 5 for laundry,create_task,laundry,90,2026-07-05,,medium,,,laundry,1.5 hours,July 5,resolved from July 5 using current year 2026
+Schedule 2 hours for clean room 07/10/2026,create_task,clean room,120,2026-07-10,,medium,,,clean room,2 hours,07/10/2026,resolved from numeric date
+Block 2hrs today for buy groceries,create_task,buy groceries,120,,,medium,,today,buy groceries,2hrs,today,
+Schedule 3 hours for cook dinner tomorrow,create_task,cook dinner,180,,,medium,,tomorrow,cook dinner,3 hours,tomorrow,
+Block 3hrs tonight for call mom,create_task,call mom,180,,,medium,evening,today,call mom,3hrs,tonight,
+Schedule 4 hours for email professor tomorrow morning,create_task,email professor,240,,,medium,morning,tomorrow,email professor,4 hours,tomorrow,
+Block 6 hours tomorrow afternoon for pay rent,create_task,pay rent,360,,,medium,afternoon,tomorrow,pay rent,6 hours,tomorrow,
+Schedule 10 hours for pay phone bill tomorrow evening,create_task,pay phone bill,600,,,medium,evening,tomorrow,pay phone bill,10 hours,tomorrow,
+Block 30 minutes monday for dentist appointment,create_task,dentist appointment,30,,,medium,,monday,dentist appointment,30 minutes,monday,
+Schedule 45 minutes for group project planning tuesday,create_task,group project planning,45,,,medium,,tuesday,group project planning,45 minutes,tuesday,
+Block 1 hour wednesday for presentation slides,create_task,presentation slides,60,,,medium,,wednesday,presentation slides,1 hour,wednesday,
+Schedule 90 minutes for review Java code thursday,create_task,review Java code,90,,,medium,,thursday,review Java code,90 minutes,thursday,
+Block 1.5 hours friday for fix MongoDB issue,create_task,fix MongoDB issue,90,,,medium,,friday,fix MongoDB issue,1.5 hours,friday,
+Schedule 2 hours for test login page saturday,create_task,test login page,120,,,medium,,saturday,test login page,2 hours,saturday,
+Block 2hrs sunday for study COMP 348,create_task,study COMP 348,120,,,medium,,sunday,study COMP 348,2hrs,sunday,
+Schedule 3 hours for study IELTS this week,create_task,study IELTS,180,,,medium,,this week,study IELTS,3 hours,this week,
+Block 3hrs next week for IELTS speaking practice,create_task,IELTS speaking practice,180,,,medium,,next week,IELTS speaking practice,3hrs,next week,
+Schedule 4 hours for finish the essay 2026-07-04,create_task,finish the essay,240,2026-07-04,,medium,,,finish the essay,4 hours,2026-07-04,
+Block 6 hours July 5 for write the report,create_task,write the report,360,2026-07-05,,medium,,,write the report,6 hours,July 5,resolved from July 5 using current year 2026
+Schedule 10 hours for review lecture notes 07/10/2026,create_task,review lecture notes,600,2026-07-10,,medium,,,review lecture notes,10 hours,07/10/2026,resolved from numeric date
+Block 30 minutes today for read chapter 4,create_task,read chapter 4,30,,,medium,,today,read chapter 4,30 minutes,today,
+Schedule 45 minutes for math homework tomorrow,create_task,math homework,45,,,medium,,tomorrow,math homework,45 minutes,tomorrow,
+Block 1 hour tonight for AI task manager,create_task,AI task manager,60,,,medium,evening,today,AI task manager,1 hour,tonight,
+Schedule 90 minutes for debug backend tomorrow morning,create_task,debug backend,90,,,medium,morning,tomorrow,debug backend,90 minutes,tomorrow,
+Block 1.5 hours tomorrow afternoon for redesign frontend,create_task,redesign frontend,90,,,medium,afternoon,tomorrow,redesign frontend,1.5 hours,tomorrow,
+Schedule 2 hours for apply to internships tomorrow evening,create_task,apply to internships,120,,,medium,evening,tomorrow,apply to internships,2 hours,tomorrow,
+Block 2hrs monday for update resume,create_task,update resume,120,,,medium,,monday,update resume,2hrs,monday,
+Schedule 3 hours for interview prep tuesday,create_task,interview prep,180,,,medium,,tuesday,interview prep,3 hours,tuesday,
+Block 3hrs wednesday for gym,create_task,gym,180,,,medium,,wednesday,gym,3hrs,wednesday,
+Schedule 4 hours for run thursday,create_task,run,240,,,medium,,thursday,run,4 hours,thursday,
+Block 6 hours friday for laundry,create_task,laundry,360,,,medium,,friday,laundry,6 hours,friday,
+Schedule 10 hours for clean room saturday,create_task,clean room,600,,,medium,,saturday,clean room,10 hours,saturday,
+Block 30 minutes sunday for buy groceries,create_task,buy groceries,30,,,medium,,sunday,buy groceries,30 minutes,sunday,
+Schedule 45 minutes for cook dinner this week,create_task,cook dinner,45,,,medium,,this week,cook dinner,45 minutes,this week,
+I need to do the math homework for 90 minutes by tomorrow evening at 5pm,create_task,math homework,90,,17:00,medium,evening,tomorrow,math homework,90 minutes,tomorrow,
+gonna work on the AI task manager 1.5 hours before monday,create_task,AI task manager,90,,,medium,,monday,AI task manager,1.5 hours,monday,
+Need 2 hours to debug the backend before tuesday,create_task,debug backend,120,,,medium,,tuesday,,2 hours,tuesday,
+I need to redesign the frontend for 2hrs by wednesday at 8am,create_task,redesign frontend,120,,08:00,medium,,wednesday,,2hrs,wednesday,
+gonna apply to internships 3 hours before thursday,create_task,apply to internships,180,,,medium,,thursday,apply to internships,3 hours,thursday,
+Need 3hrs to update my resume before friday,create_task,update resume,180,,,medium,,friday,,3hrs,friday,
+I need to prepare for the interview for 4 hours by saturday at 12pm,create_task,interview prep,240,,12:00,medium,,saturday,,4 hours,saturday,
+gonna go to the gym 6 hours before sunday,create_task,gym,360,,,medium,,sunday,gym,6 hours,sunday,
+Need 10 hours to go for a run before this week,create_task,run,600,,,medium,,this week,run,10 hours,this week,
+I need to do laundry for 30 minutes by next week at 9:30am,create_task,laundry,30,,09:30,medium,,next week,laundry,30 minutes,next week,
+gonna clean my room 45 minutes before 2026-07-04,create_task,clean room,45,2026-07-04,,medium,,,,45 minutes,2026-07-04,
+Need 1 hour to buy groceries before July 5,create_task,buy groceries,60,2026-07-05,,medium,,,buy groceries,1 hour,July 5,resolved from July 5 using current year 2026
+I need to cook dinner for 90 minutes by 07/10/2026 at 6:15pm,create_task,cook dinner,90,2026-07-10,18:15,medium,,,cook dinner,90 minutes,07/10/2026,resolved from numeric date
+gonna call mom 1.5 hours before today,create_task,call mom,90,,,medium,,today,call mom,1.5 hours,today,
+Need 2 hours to email the professor before tomorrow,create_task,email professor,120,,,medium,,tomorrow,,2 hours,tomorrow,
+I need to pay rent for 2hrs by tonight at 3pm,create_task,pay rent,120,,15:00,medium,evening,today,pay rent,2hrs,tonight,
+gonna pay the phone bill 3 hours before tomorrow morning,create_task,pay phone bill,180,,,medium,morning,tomorrow,,3 hours,tomorrow,
+Need 3hrs to book a dentist appointment before tomorrow afternoon,create_task,dentist appointment,180,,,medium,afternoon,tomorrow,dentist appointment,3hrs,tomorrow,
+I need to plan the group project for 4 hours by tomorrow evening at 11:59pm,create_task,group project planning,240,,23:59,medium,evening,tomorrow,,4 hours,tomorrow,
+gonna prepare presentation slides 6 hours before monday,create_task,presentation slides,360,,,medium,,monday,presentation slides,6 hours,monday,
+Need 10 hours to review Java code before tuesday,create_task,review Java code,600,,,medium,,tuesday,review Java code,10 hours,tuesday,
+I need to fix the MongoDB issue for 30 minutes by wednesday at 5pm,create_task,fix MongoDB issue,30,,17:00,medium,,wednesday,,30 minutes,wednesday,
+gonna test the login page 45 minutes before thursday,create_task,test login page,45,,,medium,,thursday,,45 minutes,thursday,
+Need 1 hour to study COMP 348 before friday,create_task,study COMP 348,60,,,medium,,friday,study COMP 348,1 hour,friday,
+I need to study for IELTS for 90 minutes by saturday at 8am,create_task,study IELTS,90,,08:00,medium,,saturday,,90 minutes,saturday,
+gonna practice IELTS speaking 1.5 hours before sunday,create_task,IELTS speaking practice,90,,,medium,,sunday,,1.5 hours,sunday,
+Need 2 hours to finish the essay before this week,create_task,finish the essay,120,,,medium,,this week,finish the essay,2 hours,this week,
+I need to write the report for 2hrs by next week at 12pm,create_task,write the report,120,,12:00,medium,,next week,write the report,2hrs,next week,
+gonna review lecture notes 3 hours before 2026-07-04,create_task,review lecture notes,180,2026-07-04,,medium,,,review lecture notes,3 hours,2026-07-04,
+Need 3hrs to read chapter 4 before July 5,create_task,read chapter 4,180,2026-07-05,,medium,,,read chapter 4,3hrs,July 5,resolved from July 5 using current year 2026
+I need to do the math homework for 4 hours by 07/10/2026 at 9:30am,create_task,math homework,240,2026-07-10,09:30,medium,,,math homework,4 hours,07/10/2026,resolved from numeric date
+gonna work on the AI task manager 6 hours before today,create_task,AI task manager,360,,,medium,,today,AI task manager,6 hours,today,
+Need 10 hours to debug the backend before tomorrow,create_task,debug backend,600,,,medium,,tomorrow,,10 hours,tomorrow,
+I need to redesign the frontend for 30 minutes by tonight at 6:15pm,create_task,redesign frontend,30,,18:15,medium,evening,today,,30 minutes,tonight,
+gonna apply to internships 45 minutes before tomorrow morning,create_task,apply to internships,45,,,medium,morning,tomorrow,apply to internships,45 minutes,tomorrow,
+Need 1 hour to update my resume before tomorrow afternoon,create_task,update resume,60,,,medium,afternoon,tomorrow,,1 hour,tomorrow,
+I need to prepare for the interview for 90 minutes by tomorrow evening at 3pm,create_task,interview prep,90,,15:00,medium,evening,tomorrow,,90 minutes,tomorrow,
+gonna go to the gym 1.5 hours before monday,create_task,gym,90,,,medium,,monday,gym,1.5 hours,monday,
+Need 2 hours to go for a run before tuesday,create_task,run,120,,,medium,,tuesday,run,2 hours,tuesday,
+I need to do laundry for 2hrs by wednesday at 11:59pm,create_task,laundry,120,,23:59,medium,,wednesday,laundry,2hrs,wednesday,
+gonna clean my room 3 hours before thursday,create_task,clean room,180,,,medium,,thursday,,3 hours,thursday,
+Need 3hrs to buy groceries before friday,create_task,buy groceries,180,,,medium,,friday,buy groceries,3hrs,friday,
+I need to cook dinner for 4 hours by saturday at 5pm,create_task,cook dinner,240,,17:00,medium,,saturday,cook dinner,4 hours,saturday,
+gonna call mom 6 hours before sunday,create_task,call mom,360,,,medium,,sunday,call mom,6 hours,sunday,
+Need 10 hours to email the professor before this week,create_task,email professor,600,,,medium,,this week,,10 hours,this week,
+Remind me to prepare for the interview by tonight 9:30am,create_task,interview prep,,,09:30,medium,evening,today,,,tonight,
+I have to go to the gym tomorrow morning,create_task,gym,,,,medium,morning,tomorrow,gym,,tomorrow,
+Add run to my tasks for tomorrow afternoon,create_task,run,,,,medium,afternoon,tomorrow,run,,tomorrow,
+Put laundry on my calendar tomorrow evening,create_task,laundry,,,,medium,evening,tomorrow,laundry,,tomorrow,
+Remind me to clean my room by monday 12pm,create_task,clean room,,,12:00,medium,,monday,,,monday,
+I have to buy groceries tuesday,create_task,buy groceries,,,,medium,,tuesday,buy groceries,,tuesday,
+Add cook dinner to my tasks for wednesday,create_task,cook dinner,,,,medium,,wednesday,cook dinner,,wednesday,
+Put call mom on my calendar thursday,create_task,call mom,,,,medium,,thursday,call mom,,thursday,
+Remind me to email the professor by friday 8am,create_task,email professor,,,08:00,medium,,friday,,,friday,
+I have to pay rent saturday,create_task,pay rent,,,,medium,,saturday,pay rent,,saturday,
+Add pay phone bill to my tasks for sunday,create_task,pay phone bill,,,,medium,,sunday,pay phone bill,,sunday,
+Put dentist appointment on my calendar this week,create_task,dentist appointment,,,,medium,,this week,dentist appointment,,this week,
+Remind me to plan the group project by next week 5pm,create_task,group project planning,,,17:00,medium,,next week,,,next week,
+I have to prepare presentation slides 2026-07-04,create_task,presentation slides,,2026-07-04,,medium,,,presentation slides,,2026-07-04,
+Add review Java code to my tasks for July 5,create_task,review Java code,,2026-07-05,,medium,,,review Java code,,July 5,resolved from July 5 using current year 2026
+Put fix MongoDB issue on my calendar 07/10/2026,create_task,fix MongoDB issue,,2026-07-10,,medium,,,fix MongoDB issue,,07/10/2026,resolved from numeric date
+Remind me to test the login page by today 11:59pm,create_task,test login page,,,23:59,medium,,today,,,today,
+I have to study COMP 348 tomorrow,create_task,study COMP 348,,,,medium,,tomorrow,study COMP 348,,tomorrow,
+Add study IELTS to my tasks for tonight,create_task,study IELTS,,,,medium,evening,today,study IELTS,,tonight,
+Put IELTS speaking practice on my calendar tomorrow morning,create_task,IELTS speaking practice,,,,medium,morning,tomorrow,IELTS speaking practice,,tomorrow,
+Remind me to finish the essay by tomorrow afternoon 3pm,create_task,finish the essay,,,15:00,medium,afternoon,tomorrow,finish the essay,,tomorrow,
+I have to write the report tomorrow evening,create_task,write the report,,,,medium,evening,tomorrow,write the report,,tomorrow,
+Add review lecture notes to my tasks for monday,create_task,review lecture notes,,,,medium,,monday,review lecture notes,,monday,
+Put read chapter 4 on my calendar tuesday,create_task,read chapter 4,,,,medium,,tuesday,read chapter 4,,tuesday,
+Remind me to do the math homework by wednesday 6:15pm,create_task,math homework,,,18:15,medium,,wednesday,math homework,,wednesday,
+I have to work on the AI task manager thursday,create_task,AI task manager,,,,medium,,thursday,AI task manager,,thursday,
+Add debug backend to my tasks for friday,create_task,debug backend,,,,medium,,friday,debug backend,,friday,
+Put redesign frontend on my calendar saturday,create_task,redesign frontend,,,,medium,,saturday,redesign frontend,,saturday,
+Remind me to apply to internships by sunday 9:30am,create_task,apply to internships,,,09:30,medium,,sunday,apply to internships,,sunday,
+I have to update my resume this week,create_task,update resume,,,,medium,,this week,,,this week,
+Add interview prep to my tasks for next week,create_task,interview prep,,,,medium,,next week,interview prep,,next week,
+Put gym on my calendar 2026-07-04,create_task,gym,,2026-07-04,,medium,,,gym,,2026-07-04,
+Remind me to go for a run by July 5 12pm,create_task,run,,2026-07-05,12:00,medium,,,run,,July 5,resolved from July 5 using current year 2026
+I have to do laundry 07/10/2026,create_task,laundry,,2026-07-10,,medium,,,laundry,,07/10/2026,resolved from numeric date
+Add clean room to my tasks for today,create_task,clean room,,,,medium,,today,clean room,,today,
+urgent finish the essay by friday 5pm,create_task,finish the essay,,,17:00,high,,friday,finish the essay,,friday,urgent/high priority
+ASAP schedule 2 hours to fix the backend today,create_task,fix backend,120,,,high,,today,,2 hours,today,ASAP/high priority
+important: study IELTS for 3 hours tomorrow morning,create_task,study IELTS,180,,,high,morning,tomorrow,study IELTS,3 hours,tomorrow,important/high priority
+low priority clean my room this week,create_task,clean room,,,,low,,this week,,,this week,explicit low priority
+"not urgent, add laundry for saturday",create_task,laundry,,,,low,,saturday,laundry,,saturday,not urgent treated as low priority
+high priority pay rent by 2026-07-01,create_task,pay rent,,2026-07-01,,high,,,pay rent,,2026-07-01,explicit high priority
+asap call mom tonight,create_task,call mom,,,,high,evening,today,call mom,,tonight,tonight/high priority
+important interview prep for 90 minutes next week,create_task,interview prep,90,,,high,,next week,interview prep,90 minutes,next week,important/high priority
+low priority review Java code for 1 hour sunday,create_task,review Java code,60,,,low,,sunday,review Java code,1 hour,sunday,explicit low priority
+please add groceries tomorrow afternoon,create_task,buy groceries,,,,medium,afternoon,tomorrow,,,tomorrow,
+I need a quick 30 min run today,create_task,run,30,,,medium,,today,run,30 min,today,
+block 45m for reading tonight,create_task,reading,45,,,medium,evening,today,reading,45m,tonight,45m normalized to 45
+study 2h tmrw,create_task,study,120,,,medium,,tomorrow,study,2h,,slang tmrw; 2h normalized
+gym tomorow 1hr,create_task,gym,60,,,medium,,tomorrow,gym,1hr,,typo tomorow
+finish report b4 friday,create_task,finish report,,,,medium,,friday,finish report,,friday,casual b4 means before
+add a 1.5hr study block this afternoon,create_task,study,90,,,medium,afternoon,today,study,1.5hr,,this afternoon = today
+3 hrs for COMP 348 before monday,create_task,study COMP 348,180,,,medium,,monday,,3 hrs,monday,
+essay due thursday 11:59pm,create_task,essay,,,23:59,medium,,thursday,essay,,thursday,
+set aside 6 hours next week for AI project,create_task,AI project,360,,,medium,,next week,AI project,6 hours,next week,
+call professor at 9:30am tomorrow,create_task,call professor,,,09:30,medium,,tomorrow,call professor,,tomorrow,
+Need to study later,create_task,study,,,,medium,,,study,,,missing duration/date
+Add gym,create_task,gym,,,,medium,,,gym,,,task only
+Put laundry on my list,create_task,laundry,,,,medium,,,laundry,,,task only
+I should update my resume,create_task,update resume,,,,medium,,,,,,task only
+remind me about rent,create_task,pay rent,,,,medium,,,,,,task only
+I need 2 hours for something school related,create_task,school work,120,,,medium,,,,2 hours,,partial title
+block 30 minutes for a task,create_task,task,30,,,medium,,,task,30 minutes,,generic task
+practice speaking,create_task,speaking practice,,,,medium,,,,,,task only
+backend debugging,create_task,backend debugging,,,,medium,,,backend debugging,,,fragment
+front end redesign tomorrow,create_task,frontend redesign,,,,medium,,tomorrow,,,tomorrow,casual spacing
+internship applications next week,create_task,internship applications,,,,medium,,next week,internship applications,,next week,fragment
+assignment 3 friday,create_task,assignment 3,,,,medium,,friday,assignment 3,,friday,fragment
+Need groceries tonight,create_task,buy groceries,,,,medium,evening,today,,,tonight,tonight
+clean room morning,create_task,clean room,,,,medium,morning,,clean room,,,time preference only
+do slides evening,create_task,presentation slides,,,,medium,evening,,,,,time preference only
+read notes 20 minutes,create_task,read notes,20,,,medium,,,read notes,20 minutes,,20 minutes normalized
+write essay 2 hours,create_task,write essay,120,,,medium,,,write essay,2 hours,,
+study from 7pm,create_task,study,,,19:00,medium,,,study,,,time present but no date
+gym at 6:15pm,create_task,gym,,,18:15,medium,,,gym,,,time present but no date
+book dentist on July 8,create_task,dentist appointment,,2026-07-08,,medium,,,,,July 8,resolved from July 8 using current year 2026
+finish assignment on 2026-07-02,create_task,finish assignment,,2026-07-02,,medium,,,finish assignment,,2026-07-02,
+prepare slides 90 min by 2026-07-03,create_task,presentation slides,90,2026-07-03,,medium,,,,90 min,2026-07-03,
+study 10hrs before next Friday,create_task,study,600,,,medium,,friday,study,10hrs,Friday,next Friday mapped to friday reference
+grocery shopping saturday morning,create_task,buy groceries,,,,medium,morning,saturday,,,saturday,
+run sunday evening 45 minutes,create_task,run,45,,,medium,evening,sunday,run,45 minutes,sunday,
+review OS notes for 4 hours this week,create_task,review OS notes,240,,,medium,,this week,review OS notes,4 hours,this week,
+schedule interview prep at 8am monday,create_task,interview prep,,,08:00,medium,,monday,interview prep,,monday,
+finish the lab before wednesday,create_task,finish lab,,,,medium,,wednesday,,,wednesday,
+study AI for 1.5 hours tomorrow night,create_task,study AI,90,,,medium,evening,tomorrow,study AI,1.5 hours,tomorrow,tomorrow night treated as evening
+show me my monday schedule,list_schedule,,,,,,,monday,,,monday,
+Do I have anything Friday?,list_schedule,,,,,,,friday,,,Friday,
+what tasks are due this week,list_schedule,,,,,,,this week,,,this week,
+what's planned next week,list_schedule,,,,,,,next week,,,next week,
+am I busy tonight?,list_schedule,,,,,,evening,today,,,tonight,tonight = today evening
+what do I have tomorrow morning,list_schedule,,,,,,morning,tomorrow,,,tomorrow,
+show my tasks for this afternoon,list_schedule,,,,,,afternoon,today,,,,this afternoon = today
+what's on for sunday,list_schedule,,,,,,,sunday,,,sunday,
+any plans saturday?,list_schedule,,,,,,,saturday,,,saturday,
+what do I need to do tuesday,list_schedule,,,,,,,tuesday,,,tuesday,
+show wednesday tasks,list_schedule,,,,,,,wednesday,,,wednesday,
+what is my thursday calendar,list_schedule,,,,,,,thursday,,,thursday,
+list my schedule,list_schedule,,,,,,,,,,,no date mentioned
+what am i doing today,list_schedule,,,,,,,today,,,today,
+my schedule tomorrow pls,list_schedule,,,,,,,tomorrow,,,tomorrow,
+anything on monday morning?,list_schedule,,,,,,morning,monday,,,monday,
+do i have stuff in the evening,list_schedule,,,,,,evening,,,,,time preference only
+what is due today,list_schedule,,,,,,,today,,,today,
+what's due tomorrow,list_schedule,,,,,,,tomorrow,,,tomorrow,
+what assignments are due friday,list_schedule,,,,,,,friday,,,friday,
+what do I have this week,list_schedule,,,,,,,this week,,,this week,
+what do I have next week,list_schedule,,,,,,,next week,,,next week,
+can you list today's schedule,list_schedule,,,,,,,today,,,today,
+can you list tomorrow schedule,list_schedule,,,,,,,tomorrow,,,tomorrow,
+what am I doing at 5pm today,list_schedule,,,,,,,today,,,today,time asked in text but no deadline_time slot for list intent
+show me evening tasks today,list_schedule,,,,,,evening,today,,,today,
+show me morning tasks tomorrow,list_schedule,,,,,,morning,tomorrow,,,tomorrow,
+what's my calendar for 2026-07-04,list_schedule,,,,,,,,,,2026-07-04,exact date in text; no date_reference used
+anything planned on 2026-07-05,list_schedule,,,,,,,,,,2026-07-05,exact date in text; no date_reference used
+what do I have on July 6,list_schedule,,,,,,,,,,July 6,exact date in text; no date_reference used
+am I free today?,list_schedule,,,,,,,today,,,today,schedule availability question
+am I free tomorrow night?,list_schedule,,,,,,evening,tomorrow,,,tomorrow,tomorrow night
+what are my tasks tonight,list_schedule,,,,,,evening,today,,,tonight,tonight
+what's my todo list,list_schedule,,,,,,,,,,,no date mentioned
+show all my tasks,list_schedule,,,,,,,,,,,no date mentioned
+what are my deadlines this week,list_schedule,,,,,,,this week,,,this week,
+what deadlines are next week,list_schedule,,,,,,,next week,,,next week,
+do I have gym tomorrow?,list_schedule,,,,,,,tomorrow,,,tomorrow,"asks schedule, not create"
+did I schedule study for friday?,list_schedule,,,,,,,friday,,,friday,"asks schedule, not create"
+is there anything for COMP 348 monday,list_schedule,,,,,,,monday,,,monday,"asks schedule, not create"
+what's happening saturday afternoon,list_schedule,,,,,,afternoon,saturday,,,saturday,
+anything sunday evening,list_schedule,,,,,,evening,sunday,,,sunday,
+today's plan?,list_schedule,,,,,,,today,,,today,
+tmrw schedule,list_schedule,,,,,,,tomorrow,,,,slang tmrw
+tomorow tasks,list_schedule,,,,,,,tomorrow,,,,typo tomorow
+friday calendar please,list_schedule,,,,,,,friday,,,friday,
+monday todo,list_schedule,,,,,,,monday,,,monday,
+this week plan,list_schedule,,,,,,,this week,,,this week,
+next week tasks,list_schedule,,,,,,,next week,,,next week,
+what is my workload today,list_schedule,,,,,,,today,,,today,
+show my day tomorrow,list_schedule,,,,,,,tomorrow,,,tomorrow,
+what did I put for thursday,list_schedule,,,,,,,thursday,,,thursday,
+check my schedule for tonight,list_schedule,,,,,,evening,today,,,tonight,
+Find time for 2 hours of studying tomorrow,suggest_times,studying,120,,,medium,,tomorrow,studying,2 hours,tomorrow,
+Where can I put IELTS speaking practice next week?,suggest_times,IELTS speaking practice,,,,medium,,next week,IELTS speaking practice,,next week,
+Can you find me a slot for laundry tonight?,suggest_times,laundry,,,,medium,evening,today,laundry,,tonight,tonight
+Help me fit a 90 minute run this week,suggest_times,run,90,,,medium,,this week,run,90 minute,this week,
+When should I do groceries tomorrow?,suggest_times,buy groceries,,,,medium,,tomorrow,,,tomorrow,
+Find a free time for interview prep monday,suggest_times,interview prep,,,,medium,,monday,interview prep,,monday,
+Can I squeeze in 3 hours of COMP 348 before friday?,suggest_times,study COMP 348,180,,,medium,,friday,,3 hours,friday,
+When is the best time to clean my room this weekend,suggest_times,clean room,,,,medium,,this week,,,,this weekend mapped to this week
+Help me plan 4 hours for essay this week,suggest_times,essay,240,,,medium,,this week,essay,4 hours,this week,
+Can you suggest time for resume update tomorrow morning?,suggest_times,update resume,,,,medium,morning,tomorrow,,,tomorrow,
+Where can I fit backend debugging today?,suggest_times,backend debugging,,,,medium,,today,backend debugging,,today,
+Find an evening slot for gym,suggest_times,gym,,,,medium,evening,,gym,,,time preference only
+Suggest a morning time for IELTS,suggest_times,IELTS study,,,,medium,morning,,,,,time preference only
+When can I do 45 minutes of reading tonight?,suggest_times,reading,45,,,medium,evening,today,reading,45 minutes,tonight,
+fit in 2hrs of studying tmrw,suggest_times,studying,120,,,medium,,tomorrow,studying,2hrs,,slang tmrw
+need a slot for gym tomorow,suggest_times,gym,,,,medium,,tomorrow,gym,,,typo tomorow
+Can you find 1.5 hours for project work next week?,suggest_times,project work,90,,,medium,,next week,project work,1.5 hours,next week,
+When can I practice presentation slides before thursday?,suggest_times,presentation slides,,,,medium,,thursday,presentation slides,,thursday,
+Find time for dentist appointment friday afternoon,suggest_times,dentist appointment,,,,medium,afternoon,friday,dentist appointment,,friday,
+When can I call mom today?,suggest_times,call mom,,,,medium,,today,call mom,,today,
+Help me fit 30 minutes of meditation tomorrow,suggest_times,meditation,30,,,medium,,tomorrow,meditation,30 minutes,tomorrow,
+Can you suggest a time to pay rent by 2026-07-01?,suggest_times,pay rent,,2026-07-01,,medium,,,pay rent,,2026-07-01,
+Where can I put a 6 hour study block this week?,suggest_times,study block,360,,,medium,,this week,study block,6 hour,this week,
+I need free time for laundry saturday morning,suggest_times,laundry,,,,medium,morning,saturday,laundry,,saturday,
+Find the best slot for coding practice sunday,suggest_times,coding practice,,,,medium,,sunday,coding practice,,sunday,
+When can I work on frontend redesign this afternoon?,suggest_times,frontend redesign,,,,medium,afternoon,today,frontend redesign,,,this afternoon = today
+Please suggest times for job applications next week,suggest_times,job applications,,,,medium,,next week,job applications,,next week,
+Can you fit a 10 hour study plan before friday?,suggest_times,study plan,600,,,medium,,friday,study plan,10 hour,friday,
+Find time urgently for report writing today,suggest_times,report writing,,,,high,,today,report writing,,today,urgent/high priority
+ASAP find a time for MongoDB fix tomorrow,suggest_times,MongoDB fix,,,,high,,tomorrow,MongoDB fix,,tomorrow,ASAP/high priority
+Important: when can I prep for interview this week?,suggest_times,interview prep,,,,high,,this week,,,this week,important/high priority
+"Low priority, find time for cleaning next week",suggest_times,cleaning,,,,low,,next week,cleaning,,next week,explicit low priority
+Can you fit groceries around my schedule today?,suggest_times,buy groceries,,,,medium,,today,,,today,
+Where is a free 2 hour window tomorrow evening?,suggest_times,free 2 hour window,120,,,medium,evening,tomorrow,free 2 hour window,2 hour,tomorrow,task title generic because no activity specified
+Find me time to study monday morning,suggest_times,study,,,,medium,morning,monday,study,,monday,
+When can I do a 3hr gym session this week,suggest_times,gym,180,,,medium,,this week,gym,3hr,this week,
+Suggest when to email professor before wednesday,suggest_times,email professor,,,,medium,,wednesday,email professor,,wednesday,
+Can I fit reading on thursday night?,suggest_times,reading,,,,medium,evening,thursday,reading,,thursday,night treated as evening
+Where should I schedule 90 min for IELTS speaking?,suggest_times,IELTS speaking,90,,,medium,,,IELTS speaking,90 min,,no date
+find me a study slot,suggest_times,study,,,,medium,,,study,,,no date/duration
+when can i do laundry,suggest_times,laundry,,,,medium,,,laundry,,,no date/duration
+where can I put gym,suggest_times,gym,,,,medium,,,gym,,,no date/duration
+can you help me find free time for the essay,suggest_times,essay,,,,medium,,,essay,,,no date/duration
+fit call mom tonight if possible,suggest_times,call mom,,,,medium,evening,today,call mom,,tonight,tonight
+When can I work on AI task manager after today?,suggest_times,AI task manager,,,,medium,,today,AI task manager,,today,after today; date_reference uses today
+Find time for presentation practice 1 hour sunday evening,suggest_times,presentation practice,60,,,medium,evening,sunday,presentation practice,1 hour,sunday,
+Suggest a slot for lecture review this week,suggest_times,lecture review,,,,medium,,this week,lecture review,,this week,
+When can I squeeze in paying bills tomorrow?,suggest_times,pay bills,,,,medium,,tomorrow,,,tomorrow,
+Find a free afternoon for the group project next week,suggest_times,group project,,,,medium,afternoon,next week,group project,,next week,
+Can you suggest the earliest time for studying today?,suggest_times,studying,,,,medium,,today,studying,,today,
+when should i do 20 minutes of flashcards friday,suggest_times,flashcards,20,,,medium,,friday,flashcards,20 minutes,friday,
+need help fitting an hour of reading tomorrow morning,suggest_times,reading,60,,,medium,morning,tomorrow,reading,an hour,tomorrow,
+Find any free slot for a dentist appointment on July 9,suggest_times,dentist appointment,,2026-07-09,,medium,,,dentist appointment,,July 9,resolved from July 9 using current year 2026
+Can you find time for 4 hours of backend work by 2026-07-06,suggest_times,backend work,240,2026-07-06,,medium,,,backend work,4 hours,2026-07-06,
+what's the weather today,unknown,,,,,,,,,,today,weather/off-topic
+tell me a joke,unknown,,,,,,,,,,,off-topic
+who is the prime minister of Canada,unknown,,,,,,,,,,,general knowledge/off-topic
+open youtube,unknown,,,,,,,,,,,not scheduling
+I love pizza,unknown,,,,,,,,,,,statement/off-topic
+what does stochastic mean,unknown,,,,,,,,,,,learning question/off-topic
+translate this sentence to Vietnamese,unknown,,,,,,,,,,,translation/off-topic
+make me a recipe for pasta,unknown,,,,,,,,,,,recipe/off-topic
+what is 2 plus 2,unknown,,,,,,,,,,,math/off-topic
+can you explain JWT,unknown,,,,,,,,,,,coding question/off-topic
+write a poem about school,unknown,,,,,,,,,,,creative writing/off-topic
+how do I clone a GitHub repo,unknown,,,,,,,,,,,coding help/off-topic
+what time is it in Tokyo,unknown,,,,,,,,,,,time query/off-topic
+give me IELTS tips,unknown,,,,,,,,,,,advice but not scheduling
+is MongoDB free,unknown,,,,,,,,,,,tech question/off-topic
+my laptop is slow,unknown,,,,,,,,,,,tech support/off-topic
+what should I wear today,unknown,,,,,,,,,,today,advice/off-topic
+summarize this paragraph,unknown,,,,,,,,,,,summarization/off-topic
+generate a logo idea,unknown,,,,,,,,,,,design request/off-topic
+what is the difference between DFS and BFS,unknown,,,,,,,,,,,learning/off-topic
+can you check my grammar,unknown,,,,,,,,,,,writing help/off-topic
+I am bored,unknown,,,,,,,,,,,off-topic
+recommend a movie,unknown,,,,,,,,,,,recommendation/off-topic
+how to create a JWT on terminal,unknown,,,,,,,,,,,coding/off-topic
+what is a belief state,unknown,,,,,,,,,,,AI concept/off-topic
+draw a cat,unknown,,,,,,,,,,,image request/off-topic
+what does this error mean,unknown,,,,,,,,,,,debugging/off-topic unless schedule is involved
+can you forecast IELTS topics,unknown,,,,,,,,,,,forecast/off-topic
+I want to go to the gym today at 5pm,create_task,gym,,,17:00,medium,,today,gym,,today,
+I got quizz must be done before tuesday,create_task,quiz,,,,medium,,tuesday,quiz,,tuesday,typo: quizz
+There are the exam i must review before i took it on friday,create_task,review exam,,,,medium,,friday,,,friday,grammar is natural user-style
+I have the assignment and i must done it before midnight 19/7,create_task,assignment,,2026-07-19,23:59,medium,,,assignment,,19/7,assuming 19/7 means July 19
+I must make a reminder for my girlfriend to register for summer course in 2/7 (2/september),create_task,reminder for girlfriend to register for summer course,,,,medium,,,,,2/7,ambiguous date left empty; user should clarify July 2 vs September 2
+Add gym for tomorrow morning,create_task,gym,,,,medium,morning,tomorrow,gym,,tomorrow,
+block 2 hours tomorrow for gym,create_task,gym,120,,,medium,,tomorrow,gym,2 hours,tomorrow,
+gonna workout 1hr tonight,create_task,workout,60,,,medium,evening,today,workout,1hr,tonight,casual spelling
+I need to study COMP 348 for 3 hours this week,create_task,study COMP 348,180,,,medium,,this week,study COMP 348,3 hours,this week,
+Schedule 90 minutes for reading tonight,create_task,reading,90,,,medium,evening,today,reading,90 minutes,tonight,
+Remind me to email my professor by Friday,create_task,email my professor,,,,medium,,friday,email my professor,,Friday,
+I must finish the backend before monday,create_task,finish the backend,,,,medium,,monday,finish the backend,,monday,
+Need to review my exam before Friday,create_task,review my exam,,,,medium,,friday,review my exam,,Friday,
+Put assignment work tomorrow afternoon,create_task,assignment work,,,,medium,afternoon,tomorrow,assignment work,,tomorrow,
+I need 2hrs to fix frontend bugs,create_task,fix frontend bugs,120,,,medium,,,fix frontend bugs,2hrs,,
+Add a task to clean my room today,create_task,clean my room,,,,medium,,today,clean my room,,today,
+I have quiz due Tuesday,create_task,quiz,,,,medium,,tuesday,quiz,,Tuesday,
+Create task for laundry tonight,create_task,laundry,,,,medium,evening,today,laundry,,tonight,
+I need to prepare presentation by Thursday 3pm,create_task,prepare presentation,,,15:00,medium,,thursday,prepare presentation,,Thursday,
+Schedule study session for tomorrow 9am,create_task,study session,,,09:00,medium,,tomorrow,study session,,tomorrow,
+I need to finish report by 2026-07-10,create_task,finish report,,2026-07-10,,medium,,,finish report,,2026-07-10,
+Add dentist appointment on 2026-07-15 at 10am,create_task,dentist appointment,,2026-07-15,10:00,medium,,,dentist appointment,,2026-07-15,
+I need to submit my assignment before midnight 19/7,create_task,assignment,,2026-07-19,23:59,medium,,,assignment,,19/7,assuming dd/mm based on user style
+Set high priority for project demo tomorrow,create_task,project demo,,,,high,,tomorrow,project demo,,tomorrow,
+urgent finish database setup tonight,create_task,finish database setup,,,,high,evening,today,finish database setup,,tonight,
+ASAP fix login page,create_task,fix login page,,,,high,,,fix login page,,,asap means high priority
+low priority organize my folders this week,create_task,organize my folders,,,,low,,this week,organize my folders,,this week,
+I need to practice speaking for 30 minutes every evening,create_task,practice speaking,30,,,medium,evening,,practice speaking,30 minutes,,recurring not directly modeled
+add 45 min for IELTS listening today,create_task,IELTS listening,45,,,medium,,today,IELTS listening,45 min,today,
+I must do grocery shopping tomorrow,create_task,grocery shopping,,,,medium,,tomorrow,grocery shopping,,tomorrow,
+Put 1.5 hours for coding practice on Saturday,create_task,coding practice,90,,,medium,,saturday,coding practice,1.5 hours,Saturday,
+Book 3hrs for AI project this week,create_task,AI project,180,,,medium,,this week,AI project,3hrs,this week,
+Need to pay rent by 2026-07-01,create_task,pay rent,,2026-07-01,,medium,,,pay rent,,2026-07-01,
+Remind me to drink water,create_task,drink water,,,,medium,,,drink water,,,no deadline
+I need to text my teammate today,create_task,text my teammate,,,,medium,,today,text my teammate,,today,
+Schedule 20 minutes to review vocabulary tonight,create_task,review vocabulary,20,,,medium,evening,today,review vocabulary,20 minutes,tonight,
+I should revise my essay before Sunday,create_task,revise my essay,,,,medium,,sunday,revise my essay,,Sunday,
+Create a reminder to register for summer course on 2026-09-02,create_task,register for summer course,,2026-09-02,,medium,,,register for summer course,,2026-09-02,
+I must make a reminder for my girlfriend to register summer course in 2/7,create_task,reminder for girlfriend to register summer course,,,,medium,,,,,2/7,ambiguous date format; ask user to clarify date
+Need to finish application by Monday 5pm,create_task,finish application,,,17:00,medium,,monday,finish application,,Monday,
+I have to send resume before 11pm tonight,create_task,send resume,,,23:00,medium,evening,today,send resume,,tonight,
+Add meeting prep for tomorrow morning 1 hour,create_task,meeting prep,60,,,medium,morning,tomorrow,meeting prep,1 hour,tomorrow,
+I need 4 hours for system design doc before Friday,create_task,system design doc,240,,,medium,,friday,system design doc,4 hours,Friday,
+set task: update README by tonight,create_task,update README,,,,medium,evening,today,update README,,tonight,
+I need to do my English homework today,create_task,English homework,,,,medium,,today,English homework,,today,
+finish math questions tomorrow evening,create_task,math questions,,,,medium,evening,tomorrow,math questions,,tomorrow,
+I need to review slides for 25 minutes,create_task,review slides,25,,,medium,,,review slides,25 minutes,,
+make time for breakfast tomorrow morning,create_task,breakfast,,,,medium,morning,tomorrow,breakfast,,tomorrow,
+I want to nap for 30 mins this afternoon,create_task,nap,30,,,medium,afternoon,today,nap,30 mins,,
+Add 2 hour block for Java assignment on Wednesday,create_task,Java assignment,120,,,medium,,wednesday,Java assignment,2 hour,Wednesday,
+I need to prepare interview answers next week,create_task,prepare interview answers,,,,medium,,next week,prepare interview answers,,next week,
+Schedule 15 minutes to reply emails today,create_task,reply emails,15,,,medium,,today,reply emails,15 minutes,today,
+Need to finish mongo setup before tomorrow,create_task,mongo setup,,,,medium,,tomorrow,mongo setup,,tomorrow,
+I have to upload my document by Thursday noon,create_task,upload my document,,,12:00,medium,,thursday,upload my document,,Thursday,
+Add coding review at 8pm today,create_task,coding review,,,20:00,medium,,today,coding review,,today,
+I need 10 hours to train the model before next week,create_task,train the model,600,,,medium,,next week,train the model,10 hours,next week,
+Put a reminder to call dad on Sunday,create_task,call dad,,,,medium,,sunday,call dad,,Sunday,
+I want to study algorithms monday morning,create_task,study algorithms,,,,medium,morning,monday,study algorithms,,monday,
+Can you add task for cleaning kitchen tomorrow,create_task,cleaning kitchen,,,,medium,,tomorrow,cleaning kitchen,,tomorrow,
+Remind me to renew my bus pass by 2026-07-31,create_task,renew my bus pass,,2026-07-31,,medium,,,renew my bus pass,,2026-07-31,
+I need to do dishes tonight,create_task,do dishes,,,,medium,evening,today,do dishes,,tonight,
+Plan 2 hours for database homework Friday,create_task,database homework,120,,,medium,,friday,database homework,2 hours,Friday,
+Put project testing on my schedule tomorrow,create_task,project testing,,,,medium,,tomorrow,project testing,,tomorrow,
+Need to write conclusion before midnight,create_task,write conclusion,,,23:59,medium,,,write conclusion,,,no date mentioned
+I must review chapter 5 for 1 hour tonight,create_task,review chapter 5,60,,,medium,evening,today,review chapter 5,1 hour,tonight,
+Add a reminder for vaccine appointment on 2026-08-03 at 14:30,create_task,vaccine appointment,,2026-08-03,14:30,medium,,,vaccine appointment,,2026-08-03,
+I want to run for 40 minutes tomorrow morning,create_task,run,40,,,medium,morning,tomorrow,run,40 minutes,tomorrow,
+Schedule 3 hours for final project this weekend,create_task,final project,180,,,medium,,,final project,3 hours,,unsupported date reference: weekend
+I have to practice piano today evening,create_task,practice piano,,,,medium,evening,today,practice piano,,today,
+Add 50 minutes for statistics review Thursday,create_task,statistics review,50,,,medium,,thursday,statistics review,50 minutes,Thursday,
+Need to print documents before 4pm tomorrow,create_task,print documents,,,16:00,medium,,tomorrow,print documents,,tomorrow,
+Please add lunch with Alex on 2026-07-05 at 12:30,create_task,lunch with Alex,,2026-07-05,12:30,medium,,,lunch with Alex,,2026-07-05,
+I need to work on my resume this afternoon,create_task,work on my resume,,,,medium,afternoon,today,work on my resume,,,
+Put 2hrs for building chatbot tonight,create_task,building chatbot,120,,,medium,evening,today,building chatbot,2hrs,tonight,
+I must do research for 3 hrs before Friday,create_task,research,180,,,medium,,friday,research,3 hrs,Friday,
+Need to finish quiz asap,create_task,finish quiz,,,,high,,,finish quiz,,,asap means high priority
+Add low priority task to read AI article this week,create_task,read AI article,,,,low,,this week,read AI article,,this week,
+I need to submit tax form by 2026-07-20 at 18:00,create_task,submit tax form,,2026-07-20,18:00,medium,,,submit tax form,,2026-07-20,
+Schedule 1 hour for grocery list tomorrow,create_task,grocery list,60,,,medium,,tomorrow,grocery list,1 hour,tomorrow,
+I should call bank Monday morning,create_task,call bank,,,,medium,morning,monday,call bank,,Monday,
+Add task to test API before Tuesday,create_task,test API,,,,medium,,tuesday,test API,,Tuesday,
+Need to check deployment logs today at 7pm,create_task,check deployment logs,,,19:00,medium,,today,check deployment logs,,today,
+I have to clean my desk before tonight,create_task,clean my desk,,,,medium,evening,today,clean my desk,,tonight,
+Put 30 mins for stretching tonight,create_task,stretching,30,,,medium,evening,today,stretching,30 mins,tonight,
+I must buy groceries after class tomorrow,create_task,buy groceries,,,,medium,,tomorrow,buy groceries,,tomorrow,
+Create task for dentist form next week,create_task,dentist form,,,,medium,,next week,dentist form,,next week,
+I want to study React for 2 hours Saturday morning,create_task,study React,120,,,medium,morning,saturday,study React,2 hours,Saturday,
+Need to review pull request by 2026-07-08,create_task,review pull request,,2026-07-08,,medium,,,review pull request,,2026-07-08,
+Add 75 minutes for writing practice today,create_task,writing practice,75,,,medium,,today,writing practice,75 minutes,today,
+I need to finish slides before friday 17:00,create_task,finish slides,,,17:00,medium,,friday,finish slides,,friday,
+please schedule laundry for sunday evening,create_task,laundry,,,,medium,evening,sunday,laundry,,sunday,
+I have to send message to mentor tomorrow morning,create_task,send message to mentor,,,,medium,morning,tomorrow,send message to mentor,,tomorrow,
+Add urgent task: fix payment bug by today,create_task,fix payment bug,,,,high,,today,fix payment bug,,today,
+I need to backup my files this week,create_task,backup my files,,,,medium,,this week,backup my files,,this week,
+Remind me to check email at 09:30 tomorrow,create_task,check email,,,09:30,medium,,tomorrow,check email,,tomorrow,
+I want to do 2 hours of IELTS reading before Thursday,create_task,IELTS reading,120,,,medium,,thursday,IELTS reading,2 hours,Thursday,
+Set task to prepare lunch today,create_task,prepare lunch,,,,medium,,today,prepare lunch,,today,
+I must complete onboarding form by 2026-07-12,create_task,complete onboarding form,,2026-07-12,,medium,,,complete onboarding form,,2026-07-12,
+need 5hrs for machine learning assignment next week,create_task,machine learning assignment,300,,,medium,,next week,machine learning assignment,5hrs,next week,
+what am i doing tomorrow,list_schedule,,,,,,,tomorrow,,,tomorrow,
+show my plan for monday,list_schedule,,,,,,,monday,,,monday,
+Do I have anything on Tuesday?,list_schedule,,,,,,,tuesday,,,Tuesday,
+What's my schedule this week?,list_schedule,,,,,,,this week,,,this week,
+tell me what I have tonight,list_schedule,,,,,,,tonight,,,tonight,
+what do i have planned for friday,list_schedule,,,,,,,friday,,,friday,
+Any tasks today?,list_schedule,,,,,,,today,,,today,
+Can you show tomorrow tasks?,list_schedule,,,,,,,tomorrow,,,tomorrow,
+what's my day looking like,list_schedule,,,,,,,,,,,no date mentioned
+show me all tasks for next week,list_schedule,,,,,,,next week,,,next week,
+Do I have gym today?,list_schedule,,,,,,,today,,,today,task name appears but title left empty for list_schedule
+what assignment do i have this week,list_schedule,,,,,,,this week,,,this week,title left empty because asking schedule
+Am I free today?,list_schedule,,,,,,,today,,,today,
+what is on calendar Wednesday,list_schedule,,,,,,,wednesday,,,Wednesday,
+check my schedule for Thursday,list_schedule,,,,,,,thursday,,,Thursday,
+Do I have something due Sunday?,list_schedule,,,,,,,sunday,,,Sunday,
+What tasks are due before Friday?,list_schedule,,,,,,,friday,,,Friday,
+show my evening plan tonight,list_schedule,,,,,,evening,today,,,tonight,
+what is planned tomorrow morning,list_schedule,,,,,,morning,tomorrow,,,tomorrow,
+anything important today?,list_schedule,,,,,high,,today,,,today,important implies high but list intent
+what do I need to finish today,list_schedule,,,,,,,today,,,today,
+list my tasks for saturday,list_schedule,,,,,,,saturday,,,saturday,
+What is happening next week?,list_schedule,,,,,,,next week,,,next week,
+check today schedule pls,list_schedule,,,,,,,today,,,today,casual
+what i need do tmrw,list_schedule,,,,,,,tomorrow,,,,casual abbreviation tmrw
+what am i doing tonite,list_schedule,,,,,,evening,today,,,,typo: tonite
+Show deadlines for this week,list_schedule,,,,,,,this week,,,this week,
+Do I have any meeting tomorrow?,list_schedule,,,,,,,tomorrow,,,tomorrow,
+what time is my study session today,list_schedule,,,,,,,today,,,today,
+Can you list everything for Monday?,list_schedule,,,,,,,monday,,,Monday,
+Any reminders for today?,list_schedule,,,,,,,today,,,today,
+show my schedule for 2026-07-10,list_schedule,,,2026-07-10,,,,,,,2026-07-10,exact date
+what do i have on 2026-07-15,list_schedule,,,2026-07-15,,,,,,,2026-07-15,exact date
+tell me my tasks due at 5pm today,list_schedule,,,,17:00,,,today,,,today,
+What did I plan for afternoon?,list_schedule,,,,,,afternoon,,,,,preferred time without date
+Do I have a deadline tonight?,list_schedule,,,,,,evening,today,,,tonight,
+show me urgent tasks for this week,list_schedule,,,,,high,,this week,,,this week,
+What are my low priority tasks?,list_schedule,,,,,low,,,,,,priority filter
+Can you open my schedule?,list_schedule,,,,,,,,,,,general list request
+Find me time to study tomorrow,suggest_times,study,,,,medium,,tomorrow,study,,tomorrow,
+Where can I put a 2 hour coding session this week?,suggest_times,coding session,120,,,medium,,this week,coding session,2 hour,this week,
+Can you help me schedule reading tonight?,suggest_times,reading,,,,medium,evening,today,reading,,tonight,
+I need a free slot for laundry tomorrow,suggest_times,laundry,,,,medium,,tomorrow,laundry,,tomorrow,
+When should I do my assignment before Friday?,suggest_times,assignment,,,,medium,,friday,assignment,,Friday,
+Find a morning time for IELTS speaking,suggest_times,IELTS speaking,,,,medium,morning,,IELTS speaking,,,
+Do I have time for gym today?,suggest_times,gym,,,,medium,,today,gym,,today,
+Fit in 90 minutes of React practice this week,suggest_times,React practice,90,,,medium,,this week,React practice,90 minutes,this week,
+Suggest a time to call mom tomorrow,suggest_times,call mom,,,,medium,,tomorrow,call mom,,tomorrow,
+When can I work on the backend next week?,suggest_times,backend,,,,medium,,next week,backend,,next week,
+Can you find a 30 min slot for vocabulary tonight?,suggest_times,vocabulary,30,,,medium,evening,today,vocabulary,30 min,tonight,
+Where should I place my study block on Wednesday?,suggest_times,study block,,,,medium,,wednesday,study block,,Wednesday,
+Find me free time before Thursday for slides,suggest_times,slides,,,,medium,,thursday,slides,,Thursday,
+Can I fit project testing today?,suggest_times,project testing,,,,medium,,today,project testing,,today,
+Suggest when to do groceries tomorrow afternoon,suggest_times,groceries,,,,medium,afternoon,tomorrow,groceries,,tomorrow,
+Where can I add 1 hour for interview prep this week?,suggest_times,interview prep,60,,,medium,,this week,interview prep,1 hour,this week,
+I need help finding time for database homework,suggest_times,database homework,,,,medium,,,database homework,,,no date or duration
+When is the best time to review exam before Friday?,suggest_times,review exam,,,,medium,,friday,review exam,,Friday,
+Fit my workout somewhere tonight,suggest_times,workout,,,,medium,evening,today,workout,,tonight,
+Can you find time for lunch with Alex on Sunday?,suggest_times,lunch with Alex,,,,medium,,sunday,lunch with Alex,,Sunday,
+Where can I put 45 mins of reading today?,suggest_times,reading,45,,,medium,,today,reading,45 mins,today,
+Find me a free evening for cleaning this week,suggest_times,cleaning,,,,medium,evening,this week,cleaning,,this week,
+When should I do my resume update next week?,suggest_times,resume update,,,,medium,,next week,resume update,,next week,
+Can you suggest time for API testing tomorrow?,suggest_times,API testing,,,,medium,,tomorrow,API testing,,tomorrow,
+I need to fit in 3hrs of ML assignment before Tuesday,suggest_times,ML assignment,180,,,medium,,tuesday,ML assignment,3hrs,Tuesday,
+When can I practice piano this week?,suggest_times,practice piano,,,,medium,,this week,practice piano,,this week,
+Help me find time to send applications today,suggest_times,send applications,,,,medium,,today,send applications,,today,
+Can you place a 20 minute break this afternoon?,suggest_times,break,20,,,medium,afternoon,today,break,20 minute,,
+Where can I fit a quick nap today?,suggest_times,nap,,,,medium,,today,nap,,today,
+Suggest a slot for studying algorithms Monday morning,suggest_times,studying algorithms,,,,medium,morning,monday,studying algorithms,,Monday,
+I want to fit gym before 5pm today,suggest_times,gym,,,17:00,medium,,today,gym,,today,deadline_time acts as before-time constraint
+Find time for group meeting on 2026-07-09,suggest_times,group meeting,,2026-07-09,,medium,,,group meeting,,2026-07-09,exact date
+can you explain how this app works,unknown,,,,,,,,,,,app question not scheduling intent
+what is the weather today,unknown,,,,,,,,,,today,off-topic weather
+I am tired today,unknown,,,,,,,,,,today,small talk
+I don't understand,unknown,,,,,,,,,,,too vague
+why is my task missing,unknown,,,,,,,,,,,support question not one of supported intents
+delete my task,unknown,,,,,,,,,,,unsupported intent: delete task
+edit my gym task,unknown,,,,,,,,,,,unsupported intent: update task
+mark assignment as done,unknown,,,,,,,,,,,unsupported intent: complete task
+change the app color,unknown,,,,,,,,,,,off-topic settings
+open settings,unknown,,,,,,,,,,,off-topic settings
+my name is Tuan,unknown,,,,,,,,,,,"personal info, no scheduling"
+are you working,unknown,,,,,,,,,,,app status question
+teach me JavaScript,unknown,,,,,,,,,,,off-topic learning request
+summarize my notes,unknown,,,,,,,,,,,off-topic summarization
+I want pizza,unknown,,,,,,,,,,,off-topic food desire
+nothing,unknown,,,,,,,,,,,empty/irrelevant answer
+I got quizz of comp 348 tommorow at 6h30pm,create_task,quizz of comp 348,,2026-07-18,,medium,,,quizz of comp 348,,2026-07-18,auto from failed-parses (logged as clarify; suggested create_task)
+i dont need time,create_task,i dont need time,,,,medium,,,i dont need time,,,auto from failed-parses (logged as clarify; suggested create_task)
+no time needed,create_task,no time needed,,,,medium,,,no time needed,,,auto from failed-parses (logged as clarify; suggested create_task)
+I got an exam tommorow at 6h30 pm,create_task,I got exam tommorow at 6h30 pm,,,,medium,,,I got exam tommorow at 6h30 pm,,,auto from failed-parses (logged as clarify; suggested create_task)
+What is my plan of 20 september,list_schedule,,,,,,,2026-09-20,,,20 september,day-month plan lookup
+what is my plan for tomorrow,list_schedule,,,,,,,tomorrow,,,tomorrow,plan = list schedule
+show my agenda for Monday,list_schedule,,,,,,,monday,,,Monday,agenda = list schedule
+what do I have on Friday,list_schedule,,,,,,,friday,,,Friday,
+what's my plan on 2026-09-20,list_schedule,,,,,,,,,,2026-09-20,ISO date plan lookup
+any plans for saturday?,list_schedule,,,,,,,saturday,,,saturday,

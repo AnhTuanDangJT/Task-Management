@@ -1,0 +1,49 @@
+{
+  "accuracy": 0.8333,
+  "correct": 65,
+  "total": 78,
+  "confusion": {
+    "create_task": {
+      "create_task": 29
+    },
+    "small_talk": {
+      "goodbye": 2,
+      "greeting": 1,
+      "small_talk": 1,
+      "list_schedule": 1
+    },
+    "list_schedule": {
+      "list_schedule": 10
+    },
+    "goodbye": {
+      "goodbye": 2,
+      "suggest_times": 1
+    },
+    "suggest_times": {
+      "suggest_times": 10
+    },
+    "greeting": {
+      "greeting": 3,
+      "goodbye": 1
+    },
+    "unknown": {
+      "unknown": 3,
+      "list_schedule": 1,
+      "create_task": 1
+    },
+    "bot_capabilities": {
+      "small_talk": 1,
+      "bot_capabilities": 2
+    },
+    "how_to": {
+      "suggest_times": 1,
+      "small_talk": 1,
+      "how_to": 2,
+      "unknown": 1
+    },
+    "thanks": {
+      "thanks": 3,
+      "goodbye": 1
+    }
+  }
+}

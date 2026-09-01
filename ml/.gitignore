@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+models/schedule-nlu-best/
+data/failed-parses.jsonl
+data/failed-parses-for-labeling.csv

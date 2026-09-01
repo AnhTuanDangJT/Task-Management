@@ -1,0 +1,189 @@
+text,intent,title,estimated_minutes,deadline_date,deadline_time,priority,preferred_time,date_reference,notes
+hi,greeting,,,,,,,,short
+hello,greeting,,,,,,,,short
+hey,greeting,,,,,,,,casual
+hey there,greeting,,,,,,,,casual
+hi there,greeting,,,,,,,,casual
+hello there,greeting,,,,,,,,casual
+good morning,greeting,,,,,,,,time of day
+good afternoon,greeting,,,,,,,,time of day
+good evening,greeting,,,,,,,,time of day
+morning,greeting,,,,,,,,short
+yo,greeting,,,,,,,,casual
+sup,greeting,,,,,,,,casual
+what's up,greeting,,,,,,,,casual
+hiya,greeting,,,,,,,,casual
+helo,greeting,,,,,,,,typo
+hii,greeting,,,,,,,,typo
+hello!,greeting,,,,,,,,punctuation
+hey buddy,greeting,,,,,,,,friendly
+hi schedule companion,greeting,,,,,,,,app-aware
+hello again,greeting,,,,,,,,returning user
+good day,greeting,,,,,,,,formal
+greetings,greeting,,,,,,,,formal
+hi how are you,greeting,,,,,,,,combo
+hey I'm back,greeting,,,,,,,,returning
+hi team,greeting,,,,,,,,casual
+hello friend,greeting,,,,,,,,friendly
+hey schedule app,greeting,,,,,,,,app-aware
+hi SR,greeting,,,,,,,,app nickname
+good morning everyone,greeting,,,,,,,,group
+hey what's good,greeting,,,,,,,,slang
+hi u there,greeting,,,,,,,,casual typo
+hello hello,greeting,,,,,,,,repeat
+hey hey,greeting,,,,,,,,repeat
+hi :),greeting,,,,,,,,emoji
+hello 👋,greeting,,,,,,,,emoji
+thanks,thanks,,,,,,,,short
+thank you,thanks,,,,,,,,polite
+thank you so much,thanks,,,,,,,,polite
+thanks a lot,thanks,,,,,,,,polite
+thanks bro,thanks,,,,,,,,casual
+thanks man,thanks,,,,,,,,casual
+thx,thanks,,,,,,,,abbrev
+ty,thanks,,,,,,,,abbrev
+tysm,thanks,,,,,,,,slang
+much appreciated,thanks,,,,,,,,formal
+appreciate it,thanks,,,,,,,,casual
+thanks for that,thanks,,,,,,,,follow-up
+thanks for helping,thanks,,,,,,,,follow-up
+thank you very much,thanks,,,,,,,,formal
+thanks a bunch,thanks,,,,,,,,friendly
+cheers,thanks,,,,,,,,casual
+thanks!,thanks,,,,,,,,punctuation
+thnx,thanks,,,,,,,,typo
+thank u,thanks,,,,,,,,typo
+thanks schedule companion,thanks,,,,,,,,app-aware
+ok thanks,thanks,,,,,,,,combo
+alright thanks,thanks,,,,,,,,combo
+perfect thanks,thanks,,,,,,,,combo
+great thanks,thanks,,,,,,,,combo
+thanks that helps,thanks,,,,,,,,follow-up
+really appreciate it,thanks,,,,,,,,emphasis
+thanks for the help,thanks,,,,,,,,follow-up
+thank you kindly,thanks,,,,,,,,formal
+thanks mate,thanks,,,,,,,,casual
+tyvm,thanks,,,,,,,,abbrev
+thanks again,thanks,,,,,,,,repeat visit
+bye,goodbye,,,,,,,,short
+goodbye,goodbye,,,,,,,,standard
+see you,goodbye,,,,,,,,casual
+see you later,goodbye,,,,,,,,casual
+see ya,goodbye,,,,,,,,slang
+talk later,goodbye,,,,,,,,casual
+good night,goodbye,,,,,,,,time of day
+night,goodbye,,,,,,,,short
+gotta go,goodbye,,,,,,,,casual
+I'm leaving,goodbye,,,,,,,,casual
+catch you later,goodbye,,,,,,,,casual
+bye bye,goodbye,,,,,,,,repeat
+later,goodbye,,,,,,,,slang
+signing off,goodbye,,,,,,,,casual
+that's all for now,goodbye,,,,,,,,wrap up
+ok bye,goodbye,,,,,,,,combo
+thanks bye,goodbye,,,,,,,,combo
+goodbye for now,goodbye,,,,,,,,soft exit
+see you tomorrow,goodbye,,,,,,,,with time
+have a good one,goodbye,,,,,,,,friendly
+take care,goodbye,,,,,,,,friendly
+cya,goodbye,,,,,,,,abbrev
+peace out,goodbye,,,,,,,,slang
+I'm done for today,goodbye,,,,,,,,wrap up
+logging off,goodbye,,,,,,,,casual
+what can you do,bot_capabilities,,,,,,,,capabilities
+what do you do,bot_capabilities,,,,,,,,capabilities
+how does this work,how_to,,,,,,,,onboarding
+how does this app work,how_to,,,,,,,,onboarding
+how do I use this,how_to,,,,,,,,onboarding
+help,bot_capabilities,,,,,,,,short
+help me understand,how_to,,,,,,,,onboarding
+what should I say,how_to,,,,,,,,hints
+give me examples,how_to,,,,,,,,hints
+what can I ask,bot_capabilities,,,,,,,,hints
+how can you help me,bot_capabilities,,,,,,,,capabilities
+what are you for,bot_capabilities,,,,,,,,capabilities
+explain what you do,bot_capabilities,,,,,,,,onboarding
+show me what you can do,bot_capabilities,,,,,,,,capabilities
+I need help using this,how_to,,,,,,,,onboarding
+how do I schedule something,how_to,,,,,,,,scheduling hint
+what commands work,bot_capabilities,,,,,,,,hints
+any tips for using this,bot_capabilities,,,,,,,,hints
+I'm new here,how_to,,,,,,,,onboarding
+first time using this,how_to,,,,,,,,onboarding
+not sure what to type,how_to,,,,,,,,hints
+what is this app,bot_capabilities,,,,,,,,onboarding
+can you explain yourself,bot_capabilities,,,,,,,,capabilities
+how should I talk to you,how_to,,,,,,,,hints
+what kind of messages work,bot_capabilities,,,,,,,,hints
+guide me,how_to,,,,,,,,onboarding
+instructions please,how_to,,,,,,,,formal
+I don't know how to start,how_to,,,,,,,,onboarding
+hello how are you,small_talk,,,,,,,,greeting question
+how are you,small_talk,,,,,,,,classic
+how are you doing,small_talk,,,,,,,,casual
+how's it going,small_talk,,,,,,,,casual
+how you doing,small_talk,,,,,,,,casual grammar
+I'm good thanks,small_talk,,,,,,,,response style
+doing fine,small_talk,,,,,,,,short
+not bad,small_talk,,,,,,,,short
+I'm bored,small_talk,,,,,,,,mood
+this is cool,small_talk,,,,,,,,compliment
+nice app,small_talk,,,,,,,,compliment
+I like this,small_talk,,,,,,,,compliment
+you're helpful,small_talk,,,,,,,,compliment
+that was easy,small_talk,,,,,,,,feedback
+lol,small_talk,,,,,,,,reaction
+haha,small_talk,,,,,,,,reaction
+ok cool,small_talk,,,,,,,,reaction
+sounds good,small_talk,,,,,,,,agreement
+got it,small_talk,,,,,,,,acknowledgment
+makes sense,small_talk,,,,,,,,acknowledgment
+fair enough,small_talk,,,,,,,,acknowledgment
+I'm tired today,small_talk,,,,,,,,mood
+long day,small_talk,,,,,,,,mood
+busy week,small_talk,,,,,,,,mood
+just checking in,small_talk,,,,,,,,casual
+nothing much,small_talk,,,,,,,,casual
+all good here,small_talk,,,,,,,,casual
+pretty good,small_talk,,,,,,,,casual
+I'm okay,small_talk,,,,,,,,casual
+feeling stressed,small_talk,,,,,,,,mood
+need a break,small_talk,,,,,,,,mood
+you there?,small_talk,,,,,,,,ping
+are you there,small_talk,,,,,,,,ping
+hello anyone there,small_talk,,,,,,,,ping
+can you help me,bot_capabilities,,,,,,,,vague help request
+ok got it,small_talk,,,,,,,,acknowledgment
+I like this chatbot,small_talk,,,,,,,,compliment
+who are you,bot_capabilities,,,,,,,,identity / capabilities
+what features do you have,bot_capabilities,,,,,,,,feature list
+what do you support,bot_capabilities,,,,,,,,support overview
+tell me your capabilities,bot_capabilities,,,,,,,,capabilities
+what can this bot do,bot_capabilities,,,,,,,,capabilities
+how can you support me,bot_capabilities,,,,,,,,support
+what scheduling features exist,bot_capabilities,,,,,,,,features
+list what you can help with,bot_capabilities,,,,,,,,list capabilities
+what are you able to do,bot_capabilities,,,,,,,,capabilities
+help me understand what you support,bot_capabilities,,,,,,,,support
+what is this chatbot for,bot_capabilities,,,,,,,,purpose
+how do I create a task,how_to,,,,,,,,create task steps
+how to create a task,how_to,,,,,,,,create task steps
+how do I add a task,how_to,,,,,,,,create task steps
+show me how to schedule,how_to,,,,,,,,schedule steps
+walk me through scheduling,how_to,,,,,,,,walkthrough
+step by step how to use this,how_to,,,,,,,,tutorial
+how do I view my schedule,how_to,,,,,,,,view schedule
+how to check my calendar,how_to,,,,,,,,view schedule
+how do I find free time,how_to,,,,,,,,suggest times
+how to find open slots,how_to,,,,,,,,suggest times
+how do I reschedule a task,how_to,,,,,,,,reschedule
+how to move a task to another day,how_to,,,,,,,,reschedule
+how do I change my timezone,how_to,,,,,,,,settings
+how to update my profile,how_to,,,,,,,,settings
+getting started guide,how_to,,,,,,,,onboarding
+tutorial please,how_to,,,,,,,,tutorial
+teach me how to use the app,how_to,,,,,,,,tutorial
+show me how this works step by step,how_to,,,,,,,,walkthrough
+how should I create my first task,how_to,,,,,,,,first task
+instructions for scheduling,how_to,,,,,,,,scheduling instructions
+how do I use chat to plan my week,how_to,,,,,,,,planning

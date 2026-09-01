@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "intents": [
+    {
+      "id": "create_task",
+      "description": "User wants to add a task and optionally schedule it",
+      "examples": [
+        "I need to study COMP 348 for 10 hours before next Friday",
+        "Block 2 hours tomorrow for gym",
+        "Remind me to finish the report by Monday 5pm"
+      ]
+    },
+    {
+      "id": "clarify",
+      "description": "System asks for missing task duration, deadline, or title",
+      "examples": []
+    },
+    {
+      "id": "list_schedule",
+      "description": "User asks what is on their calendar",
+      "examples": [
+        "What's on my schedule today?",
+        "What am I doing tomorrow?",
+        "Show my calendar for this week"
+      ]
+    },
+    {
+      "id": "suggest_times",
+      "description": "User wants help finding free time slots",
+      "examples": [
+        "When can I fit gym this week?",
+        "Find time for 2 hours of studying",
+        "Any openings tomorrow morning?"
+      ]
+    },
+    {
+      "id": "greeting",
+      "description": "User says hello or opens the conversation",
+      "examples": ["hi", "hello", "good morning", "hey there"]
+    },
+    {
+      "id": "thanks",
+      "description": "User expresses gratitude",
+      "examples": ["thanks", "thank you", "appreciate it", "thanks bro"]
+    },
+    {
+      "id": "goodbye",
+      "description": "User ends the conversation",
+      "examples": ["bye", "see you later", "good night"]
+    },
+    {
+      "id": "bot_capabilities",
+      "description": "User asks what the assistant can do or what it supports",
+      "examples": ["what can you do", "what do you support", "what features do you have"]
+    },
+    {
+      "id": "how_to",
+      "description": "User wants step-by-step instructions for using the app",
+      "examples": ["how do I create a task", "walk me through scheduling", "step by step guide"]
+    },
+    {
+      "id": "small_talk",
+      "description": "Casual chat that is not scheduling or off-topic",
+      "examples": ["how are you", "I'm bored", "nice app"]
+    },
+    {
+      "id": "unknown",
+      "description": "Message not understood or off-topic",
+      "examples": []
+    }
+  ],
+  "slots": [
+    "title",
+    "estimatedMinutes",
+    "deadlineDate",
+    "deadlineTime",
+    "priority",
+    "preferredTime",
+    "dateReference"
+  ],
+  "datasets": [
+    {
+      "file": "labeling-template.csv",
+      "purpose": "Scheduling intents (create_task, list_schedule, suggest_times, unknown)"
+    },
+    {
+      "file": "conversation-template.csv",
+      "purpose": "Daily conversation intents (greeting, thanks, goodbye, bot_capabilities, how_to, small_talk)"
+    }
+  ]
+}
