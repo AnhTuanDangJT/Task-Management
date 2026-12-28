@@ -1,6 +1,6 @@
-const ScheduleBlock = require('../models/ScheduleBlock');
-const Task = require('../models/Task');
-const UserPreference = require('../models/UserPreference');
+const ScheduleBlock = require('../../storage/models/ScheduleBlock');
+const Task = require('../../storage/models/Task');
+const UserPreference = require('../../storage/models/UserPreference');
 const {
   isDeadlineDayEvent,
 } = require('./parser.service');

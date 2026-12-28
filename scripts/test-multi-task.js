@@ -1,10 +1,10 @@
 /**
  * Multi-task list parsing — run with: node scripts/test-multi-task.js
  */
-const { parseMultipleTasks } = require('../src/services/multi-task-parser.service');
-const { parseUserMessage } = require('../src/services/nlu.service');
-const { normalizeLlmResult } = require('../src/services/llm-nlu.service');
-const { INTENTS } = require('../src/nlu/schema');
+const { parseMultipleTasks } = require('../logic/services/multi-task-parser.service');
+const { parseUserMessage } = require('../logic/services/nlu.service');
+const { normalizeLlmResult } = require('../logic/services/llm-nlu.service');
+const { INTENTS } = require('../logic/nlu/schema');
 
 const REFERENCE_DATE = new Date('2026-07-01T12:00:00.000Z');
 const TODAY_REF = new Date('2026-08-21T12:00:00.000');

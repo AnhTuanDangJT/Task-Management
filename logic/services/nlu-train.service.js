@@ -9,7 +9,7 @@ const {
   resolveTrainingIntent,
 } = require('./nlu-failure-log.service');
 
-const ML_DIR = path.join(__dirname, '../../ml');
+const ML_DIR = path.join(__dirname, '../ml');
 const LABELING_CSV = path.join(ML_DIR, 'data/labeling-template.csv');
 const CONVERSATION_CSV = path.join(ML_DIR, 'data/conversation-template.csv');
 const PYTHON = process.env.ML_PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
@@ -297,7 +297,7 @@ async function trainFromQueue() {
     throw err;
   }
 
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
   cancelRequested = false;
   activeChild = null;
   queueSnapshot = [];

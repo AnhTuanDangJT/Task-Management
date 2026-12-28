@@ -5,7 +5,7 @@ const readline = require('readline');
 const { extractSlotsFromText } = require('./parser.service');
 const { INTENTS } = require('../nlu/schema');
 
-const ML_DIR = path.join(__dirname, '../../ml');
+const ML_DIR = path.join(__dirname, '../ml');
 const MODEL_DIR = path.join(ML_DIR, 'models/schedule-nlu');
 const WORKER_SCRIPT = path.join(ML_DIR, 'inference_worker.py');
 const CLI_SCRIPT = path.join(ML_DIR, 'inference.py');

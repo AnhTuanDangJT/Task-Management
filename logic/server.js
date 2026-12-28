@@ -3,7 +3,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
-const connectDB = require('./config/db');
+const connectDB = require('../storage/db');
 const errorHandler = require('./middleware/errorHandler');
 const { sendError } = require('./utils/response.utils');
 

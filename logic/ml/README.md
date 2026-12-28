@@ -22,7 +22,7 @@
 ## Quick start
 
 ```bash
-cd ml
+cd logic/ml
 python -m venv venv
 # Windows:
 venv\Scripts\activate
@@ -105,7 +105,7 @@ NLU_MODE=hybrid
 | `model` | spaCy intent only; unknown if model unavailable |
 | `hybrid` | Model intent + rule slot filling; falls back to rules if model fails |
 
-The Node app spawns `ml/inference_worker.py` (persistent Python process) for fast inference.
+The Node app spawns `logic/ml/inference_worker.py` (persistent Python process) for fast inference.
 Requires Python with spaCy and the trained model at `models/schedule-nlu/`.
 
 Optional env vars: `ML_PYTHON`, `NLU_MODEL_MIN_CONFIDENCE` (default `0.65`), `ML_USE_CLI=1` to use one-shot CLI instead of worker.

@@ -2,7 +2,7 @@
  * Spot-check title + duration extraction on common free-form phrases.
  * Run: node scripts/test-slot-coverage.js
  */
-const { extractSlotsFromText } = require('../src/services/parser.service');
+const { extractSlotsFromText } = require('../logic/services/parser.service');
 
 const REFERENCE_DATE = new Date('2026-06-30T12:00:00.000Z');
 

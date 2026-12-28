@@ -112,7 +112,7 @@ router.post('/confirm-schedule', auth, chatLimiter, async (req, res, next) => {
     const { conversationId, messageId, action, slotIndex, deleteTask, userMessage } =
       confirmScheduleSchema.parse(req.body);
 
-    const ChatMessage = require('../models/ChatMessage');
+    const ChatMessage = require('../../storage/models/ChatMessage');
 
     if (userMessage) {
       await ChatMessage.create({
@@ -151,7 +151,7 @@ router.post('/confirm-task', auth, chatLimiter, async (req, res, next) => {
     const { conversationId, messageId, action, taskIds, userMessage } =
       confirmTaskSchema.parse(req.body);
 
-    const ChatMessage = require('../models/ChatMessage');
+    const ChatMessage = require('../../storage/models/ChatMessage');
 
     if (userMessage) {
       await ChatMessage.create({

@@ -1,6 +1,6 @@
 const express = require('express');
-const ScheduleBlock = require('../models/ScheduleBlock');
-const UserPreference = require('../models/UserPreference');
+const ScheduleBlock = require('../../storage/models/ScheduleBlock');
+const UserPreference = require('../../storage/models/UserPreference');
 const auth = require('../middleware/auth');
 const { regenerateSchedule } = require('../services/scheduler.service');
 const { getTodayInTimezone, getWeekRange } = require('../utils/date.utils');

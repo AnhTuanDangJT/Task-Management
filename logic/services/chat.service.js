@@ -1,9 +1,9 @@
 const mongoose = require('mongoose');
-const ChatMessage = require('../models/ChatMessage');
-const Conversation = require('../models/Conversation');
-const Task = require('../models/Task');
-const ScheduleBlock = require('../models/ScheduleBlock');
-const UserPreference = require('../models/UserPreference');
+const ChatMessage = require('../../storage/models/ChatMessage');
+const Conversation = require('../../storage/models/Conversation');
+const Task = require('../../storage/models/Task');
+const ScheduleBlock = require('../../storage/models/ScheduleBlock');
+const UserPreference = require('../../storage/models/UserPreference');
 const { parseUserMessage } = require('./nlu.service');
 const {
   generateSchedule,

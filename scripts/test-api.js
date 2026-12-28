@@ -2,8 +2,8 @@ require('dotenv').config();
 
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const mongoose = require('mongoose');
-const connectDB = require('../src/config/db');
-const app = require('../src/server');
+const connectDB = require('../storage/db');
+const app = require('../logic/server');
 
 const PORT = 5099;
 const BASE = `http://127.0.0.1:${PORT}`;

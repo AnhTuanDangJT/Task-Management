@@ -1,4 +1,4 @@
-const User = require('../models/User');
+const User = require('../../storage/models/User');
 const { sendError } = require('../utils/response.utils');
 
 /**

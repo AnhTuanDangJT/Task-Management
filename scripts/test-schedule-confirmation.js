@@ -1,13 +1,13 @@
 /**
  * Schedule confirmation tests — run with: node scripts/test-schedule-confirmation.js
  */
-const { parseScheduleConfirmation } = require('../src/services/schedule-confirmation.service');
+const { parseScheduleConfirmation } = require('../logic/services/schedule-confirmation.service');
 const {
   buildAssistantReply,
   buildConfirmScheduleReply,
   buildRejectScheduleReply,
-} = require('../src/services/chat.service');
-const { INTENTS, ACTIONS } = require('../src/nlu/schema');
+} = require('../logic/services/chat.service');
+const { INTENTS, ACTIONS } = require('../logic/nlu/schema');
 
 let passed = 0;
 let failed = 0;

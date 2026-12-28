@@ -1,6 +1,6 @@
 /**
  * NLU intent and slot schema for Schedule Companion.
- * Used by nlu.service.js and future ML training (ml/data/intents.json).
+ * Used by nlu.service.js and future ML training (logic/ml/data/intents.json).
  */
 
 const INTENTS = Object.freeze({

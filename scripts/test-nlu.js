@@ -1,9 +1,9 @@
 /**
  * NLU unit tests — run with: npm run test:nlu
  */
-const { parseUserMessage } = require('../src/services/nlu.service');
-const { isModelAvailable, shutdownWorker } = require('../src/services/ml-parser.service');
-const { INTENTS, SLOTS } = require('../src/nlu/schema');
+const { parseUserMessage } = require('../logic/services/nlu.service');
+const { isModelAvailable, shutdownWorker } = require('../logic/services/ml-parser.service');
+const { INTENTS, SLOTS } = require('../logic/nlu/schema');
 
 const REFERENCE_DATE = new Date('2026-06-30T12:00:00.000Z');
 
@@ -235,7 +235,7 @@ async function runRuleTests() {
 
 async function runHybridTests() {
   if (!isModelAvailable()) {
-    console.log('\nSkipping hybrid model tests (no trained model at ml/models/schedule-nlu/)');
+    console.log('\nSkipping hybrid model tests (no trained model at logic/ml/models/schedule-nlu/)');
     return;
   }
 

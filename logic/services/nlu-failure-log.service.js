@@ -4,7 +4,7 @@ const { INTENTS } = require('../nlu/schema');
 
 const LOG_PATH =
   process.env.NLU_FAILURE_LOG_PATH ||
-  path.join(__dirname, '../../ml/data/failed-parses.jsonl');
+  path.join(__dirname, '../ml/data/failed-parses.jsonl');
 
 const FAILURE_INTENTS = new Set([INTENTS.UNKNOWN, INTENTS.CLARIFY]);
 
@@ -77,7 +77,7 @@ function persistToDb(entry) {
     const mongoose = require('mongoose');
     if (mongoose.connection.readyState !== 1) return;
 
-    const NluFailure = require('../models/NluFailure');
+    const NluFailure = require('../../storage/models/NluFailure');
     const doc = {
       text: entry.text,
       intent: entry.intent,
@@ -217,7 +217,7 @@ function resolveTrainingIntent(doc) {
  * Rows safe for auto-training: confirmed label or heuristic suggestion ≠ unknown.
  */
 async function countSafeForAutoTrain() {
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
   const pending = await NluFailure.find({ status: 'pending' }).lean();
   let safe = 0;
   for (const doc of pending) {
@@ -288,7 +288,7 @@ async function backfillFromJsonlIfNeeded() {
     const mongoose = require('mongoose');
     if (mongoose.connection.readyState !== 1) return;
 
-    const NluFailure = require('../models/NluFailure');
+    const NluFailure = require('../../storage/models/NluFailure');
     const existing = await NluFailure.countDocuments();
     if (existing > 0) return;
     if (!fs.existsSync(LOG_PATH)) return;
@@ -344,7 +344,7 @@ async function listNluFailures({
 } = {}) {
   await backfillFromJsonlIfNeeded();
 
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
   const filter = {};
 
   if (status && status !== 'all') {
@@ -391,7 +391,7 @@ async function listNluFailures({
 }
 
 async function updateNluFailureStatus(id, status) {
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
   if (!['pending', 'labeled', 'ignored'].includes(status)) {
     const err = new Error('Invalid status');
     err.status = 400;
@@ -413,7 +413,7 @@ async function updateNluFailureStatus(id, status) {
 }
 
 async function updateNluFailureLabel(id, { labeledIntent, labeledSlots, status } = {}) {
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
 
   if (labeledIntent && !TRAINING_INTENTS.includes(labeledIntent)) {
     const err = new Error('Invalid labeledIntent');
@@ -450,7 +450,7 @@ async function updateNluFailureLabel(id, { labeledIntent, labeledSlots, status }
 
 async function prelabelNluFailures({ limit = 25 } = {}) {
   const { suggestLabelForText, isLlmAvailable } = require('./llm-nlu.service');
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
 
   if (!isLlmAvailable()) {
     const err = new Error('LLM is not configured. Set NLU_LLM_ENABLED=1 and OPENAI_API_KEY.');
@@ -483,7 +483,7 @@ async function prelabelNluFailures({ limit = 25 } = {}) {
 }
 
 async function exportNluFailuresCsv({ status = 'pending' } = {}) {
-  const NluFailure = require('../models/NluFailure');
+  const NluFailure = require('../../storage/models/NluFailure');
   const filter = status && status !== 'all' ? { status } : {};
   const docs = await NluFailure.find(filter).sort({ createdAt: -1 }).lean();
   return buildLabelingCsv(docs);

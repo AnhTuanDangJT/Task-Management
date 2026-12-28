@@ -4,13 +4,13 @@
 const {
   buildAssistantReply,
   shouldAskConfirmation,
-} = require('../src/services/chat.service');
+} = require('../logic/services/chat.service');
 const {
   applyConversationContext,
   isRescheduleFollowUp,
-} = require('../src/services/conversation-context.service');
-const { resolveSuggestDateRange } = require('../src/services/scheduler.service');
-const { INTENTS, ACTIONS } = require('../src/nlu/schema');
+} = require('../logic/services/conversation-context.service');
+const { resolveSuggestDateRange } = require('../logic/services/scheduler.service');
+const { INTENTS, ACTIONS } = require('../logic/nlu/schema');
 
 const REFERENCE_DATE = new Date('2026-06-30T12:00:00.000Z');
 const preferences = { timezone: 'America/Montreal' };

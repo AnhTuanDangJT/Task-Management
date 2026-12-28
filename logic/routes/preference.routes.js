@@ -1,6 +1,6 @@
 const express = require('express');
 const { z } = require('zod');
-const UserPreference = require('../models/UserPreference');
+const UserPreference = require('../../storage/models/UserPreference');
 const auth = require('../middleware/auth');
 const { sendSuccess } = require('../utils/response.utils');
 

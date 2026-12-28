@@ -9,8 +9,8 @@ const path = require('path');
 const tmpLog = path.join(os.tmpdir(), `nlu-failures-${Date.now()}.jsonl`);
 process.env.NLU_FAILURE_LOG_PATH = tmpLog;
 
-const { logNluFailure } = require('../src/services/nlu-failure-log.service');
-const { INTENTS } = require('../src/nlu/schema');
+const { logNluFailure } = require('../logic/services/nlu-failure-log.service');
+const { INTENTS } = require('../logic/nlu/schema');
 
 let passed = 0;
 let failed = 0;
@@ -61,7 +61,7 @@ assert(
   'should not log successful create_task'
 );
 
-const { isAcceptableRescueIntent } = require('../src/services/nlu-rescue.service');
+const { isAcceptableRescueIntent } = require('../logic/services/nlu-rescue.service');
 assert(
   isAcceptableRescueIntent(INTENTS.HOW_TO, 'how do I create a task'),
   'real how-to is an acceptable conversation rescue'

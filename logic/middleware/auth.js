@@ -1,5 +1,5 @@
 const jwt = require('jsonwebtoken');
-const User = require('../models/User');
+const User = require('../../storage/models/User');
 const { sendError } = require('../utils/response.utils');
 
 async function auth(req, res, next) {

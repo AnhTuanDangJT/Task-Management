@@ -1,7 +1,7 @@
 const express = require('express');
 const { z } = require('zod');
-const Task = require('../models/Task');
-const UserPreference = require('../models/UserPreference');
+const Task = require('../../storage/models/Task');
+const UserPreference = require('../../storage/models/UserPreference');
 const auth = require('../middleware/auth');
 const { generateSchedule, shouldAutoScheduleTask } = require('../services/scheduler.service');
 const { sendSuccess, sendError } = require('../utils/response.utils');
@@ -112,8 +112,8 @@ router.delete('/:id', auth, async (req, res, next) => {
       return sendError(res, 'Task not found', 'Task not found', 404);
     }
 
-    const ScheduleBlock = require('../models/ScheduleBlock');
-    const ChatMessage = require('../models/ChatMessage');
+    const ScheduleBlock = require('../../storage/models/ScheduleBlock');
+    const ChatMessage = require('../../storage/models/ChatMessage');
 
     await ScheduleBlock.deleteMany({ taskId: task._id, userId: req.user.id });
 

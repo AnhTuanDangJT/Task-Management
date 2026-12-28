@@ -6,9 +6,9 @@ require('dotenv').config();
 
 const bcrypt = require('bcrypt');
 const mongoose = require('mongoose');
-const connectDB = require('../src/config/db');
-const User = require('../src/models/User');
-const UserPreference = require('../src/models/UserPreference');
+const connectDB = require('../storage/db');
+const User = require('../storage/models/User');
+const UserPreference = require('../storage/models/UserPreference');
 
 const ADMIN_EMAIL = 'dganhtuan.2k5@gmail.com';
 const ADMIN_PASSWORD = 'admin123';

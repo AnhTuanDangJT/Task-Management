@@ -1,5 +1,5 @@
-const ChatMessage = require('../models/ChatMessage');
-const Task = require('../models/Task');
+const ChatMessage = require('../../storage/models/ChatMessage');
+const Task = require('../../storage/models/Task');
 const { extractSlotsFromText, isSkipDuration, inferDurationFromTitle, isDeadlineDayEvent } = require('./parser.service');
 const { INTENTS, ACTIONS, SLOTS, buildEmptySlots } = require('../nlu/schema');
 const { DEFAULT_DURATION_MINUTES, findMissingSlots } = require('./nlu.service');

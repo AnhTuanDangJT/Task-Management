@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { INTENTS } = require('../nlu/schema');
 
-const TRAIN_JSON = path.join(__dirname, '../../ml/data/train.json');
+const TRAIN_JSON = path.join(__dirname, '../ml/data/train.json');
 const MIN_SIMILARITY = parseFloat(process.env.NLU_SIMILARITY_THRESHOLD || '0.72', 10);
 const MAX_CORPUS = parseInt(process.env.NLU_SIMILARITY_MAX_CORPUS || '2000', 10);
 

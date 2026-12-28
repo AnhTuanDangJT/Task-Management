@@ -3,24 +3,24 @@ node_modules/
 *.log
 
 # Build / cache
-frontend/.next/
-frontend/out/
-frontend/build/
+interface/.next/
+interface/out/
+interface/build/
 
 # Python ML
-ml/venv/
-ml/__pycache__/
-ml/models/
+logic/ml/venv/
+logic/ml/__pycache__/
+logic/ml/models/
 
 # ML data artifacts
-ml/data/failed-parses.jsonl
-ml/data/failed-parses-for-labeling.csv
+logic/ml/data/failed-parses.jsonl
+logic/ml/data/failed-parses-for-labeling.csv
 
 # Cursor / AI tooling (not part of the app)
 .agents/
 .cursor/
 AGENTS.md
-frontend/AGENTS.md
+interface/AGENTS.md
 CLAUDE.md
-frontend/CLAUDE.md
+interface/CLAUDE.md
 skills-lock.json

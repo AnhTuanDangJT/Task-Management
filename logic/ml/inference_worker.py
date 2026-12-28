@@ -6,6 +6,8 @@ from inference import load_model, predict
 
 
 def main():
+    # Node sends UTF-8; on Windows, Python would otherwise read the pipe as cp1252.
+    sys.stdin.reconfigure(encoding="utf-8")
     nlp = load_model()
     sys.stdout.write(json.dumps({"status": "ready"}) + "\n")
     sys.stdout.flush()

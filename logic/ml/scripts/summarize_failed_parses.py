@@ -1,8 +1,8 @@
 """Summarize failed NLU parses and optionally export rows for labeling.
 
 Usage:
-  python ml/scripts/summarize_failed_parses.py
-  python ml/scripts/summarize_failed_parses.py --export
+  python logic/ml/scripts/summarize_failed_parses.py
+  python logic/ml/scripts/summarize_failed_parses.py --export
 """
 from __future__ import annotations
 

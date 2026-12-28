@@ -1,7 +1,7 @@
 /**
  * Help intent reply tests — run with: node scripts/test-help-intents.js
  */
-const { buildCapabilitiesReply, buildHowToReply } = require('../src/services/help-content.service');
+const { buildCapabilitiesReply, buildHowToReply } = require('../logic/services/help-content.service');
 
 let passed = 0;
 let failed = 0;
