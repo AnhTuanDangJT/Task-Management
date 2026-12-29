@@ -1,0 +1,142 @@
+{"text": "fine", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "fine", "intent": "chat", "tags": {}, "pending": false}
+{"text": "Fine.", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "Fine.", "intent": "chat", "tags": {}, "pending": false}
+{"text": "alright", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "alright", "intent": "chat", "tags": {}, "pending": false}
+{"text": "Alright", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "Alright", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ok", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ok", "intent": "chat", "tags": {}, "pending": false}
+{"text": "okay", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "okay", "intent": "chat", "tags": {}, "pending": false}
+{"text": "Ok!", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "Ok!", "intent": "chat", "tags": {}, "pending": false}
+{"text": "k", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "k", "intent": "chat", "tags": {}, "pending": false}
+{"text": "kk", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "kk", "intent": "chat", "tags": {}, "pending": false}
+{"text": "okay then", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "okay then", "intent": "chat", "tags": {}, "pending": false}
+{"text": "alright then", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "alright then", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ok bro", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ok bro", "intent": "chat", "tags": {}, "pending": false}
+{"text": "okay bro", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "okay bro", "intent": "chat", "tags": {}, "pending": false}
+{"text": "fine bro", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "fine bro", "intent": "chat", "tags": {}, "pending": false}
+{"text": "cool", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "cool", "intent": "chat", "tags": {}, "pending": false}
+{"text": "Cool", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "Cool", "intent": "chat", "tags": {}, "pending": false}
+{"text": "nice", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "nice", "intent": "chat", "tags": {}, "pending": false}
+{"text": "great", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "great", "intent": "chat", "tags": {}, "pending": false}
+{"text": "sure", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "sure", "intent": "chat", "tags": {}, "pending": false}
+{"text": "sure bro", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "sure bro", "intent": "chat", "tags": {}, "pending": false}
+{"text": "good", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "good", "intent": "chat", "tags": {}, "pending": false}
+{"text": "sounds good", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "sounds good", "intent": "chat", "tags": {}, "pending": false}
+{"text": "all good", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "all good", "intent": "chat", "tags": {}, "pending": false}
+{"text": "alright man", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "alright man", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ok man", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ok man", "intent": "chat", "tags": {}, "pending": false}
+{"text": "aight", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "aight", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ight", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ight", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ok sure", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ok sure", "intent": "chat", "tags": {}, "pending": false}
+{"text": "yeah ok", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "yeah ok", "intent": "chat", "tags": {}, "pending": false}
+{"text": "mhm", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "mhm", "intent": "chat", "tags": {}, "pending": false}
+{"text": "yep", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "yep", "intent": "chat", "tags": {}, "pending": false}
+{"text": "yup", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "yup", "intent": "chat", "tags": {}, "pending": false}
+{"text": "yeah", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "yeah", "intent": "chat", "tags": {}, "pending": false}
+{"text": "Yes", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "Yes", "intent": "chat", "tags": {}, "pending": false}
+{"text": "good with me", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "good with me", "intent": "chat", "tags": {}, "pending": false}
+{"text": "ok fine", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "ok fine", "intent": "chat", "tags": {}, "pending": false}
+{"text": "fine then", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "fine then", "intent": "chat", "tags": {}, "pending": false}
+{"text": "cool cool", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "cool cool", "intent": "chat", "tags": {}, "pending": false}
+{"text": "okok", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "okok", "intent": "chat", "tags": {}, "pending": false}
+{"text": "oki", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "oki", "intent": "chat", "tags": {}, "pending": false}
+{"text": "alr", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "alr", "intent": "chat", "tags": {}, "pending": false}
+{"text": "aj", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "asdfhjklj jlkjhfdsa", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "bqwerrtyum", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "der", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "dpi", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "ejklbnm", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "fos", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "ghjkbnm mnbkjhg", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "ghjkla", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "ghjkoyuiop", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "ghjkq", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "ghjkuiopsdfg", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "gzxcvghjk", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "hfajkl", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "hjkllbnm", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "hjklqwerqn", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "hser resh", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "hshjklasdf", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "ir", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "jbnm", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "jklghjk", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "jklrtyu", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "jtuiopu", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "kghjk", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "leo", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "ll", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "lqwer", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "mghjk", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "mrtyu uytrm", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "ou uo", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "owi iwo", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "pqwerasdfw", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "qwerqwerc crewqrewq", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "qwerujhjkl lkjhjurewq", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "qwerzxcv", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "rtyuasdfzxcv", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "rtyughjk kjhguytr", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "sdfgasdf fdsagfds", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "sdfgsdfg", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "sdfguiopv", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "sghjkzhjkl", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "tqweruiop", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "tsdfg", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "uiopa", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "uiopjkld", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "uiopmud", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "uiopsbnm mnbspoiu", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "uioptsh", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "uirx", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "ujkl", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "wsc", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "wt", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "wuiopghjk", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "wzxcv", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "xwhjkljkl", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "yghjk", "intent": "unknown", "tags": {}, "pending": true}
+{"text": "zvhjklh", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "zxcvcpc", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "zxcvjklzt", "intent": "unknown", "tags": {}, "pending": false}
+{"text": "zxcvnbnm", "intent": "unknown", "tags": {}, "pending": false}

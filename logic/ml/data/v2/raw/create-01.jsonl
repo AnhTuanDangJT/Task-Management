@@ -1,0 +1,40 @@
+{"text":"Remind me to call the dentist tomorrow.","intent":"create","tags":{"task":"call the dentist","date":"tomorrow"}}
+{"text":"team sync next Monday 9am","intent":"create","tags":{"task":"team sync","date":"next Monday","time":"9am"}}
+{"text":"Add grocery shopping to my list.","intent":"create","tags":{"task":"grocery shopping"}}
+{"text":"Need to finish my history essay by Friday, super urgent.","intent":"create","tags":{"task":"finish my history essay","date":"Friday","priority":"super urgent"}}
+{"text":"dentist appt tmr at 2pm","intent":"create","tags":{"task":"dentist appt","date":"tmr","time":"2pm"}}
+{"text":"Schedule a 30 minute yoga session every morning at 7.","intent":"create","tags":{"task":"yoga session","duration":"30 minute","repeat":"every morning","time":"7"}}
+{"text":"Pay electricity bill before January 15.","intent":"create","tags":{"task":"Pay electricity bill","date":"January 15"}}
+{"text":"hey can u put laundry on my schedule for tonight?","intent":"create","tags":{"task":"laundry","date":"tonight"}}
+{"text":"Quarterly budget review on March 31 at 10:00 AM, duration 2 hours.","intent":"create","tags":{"task":"Quarterly budget review","date":"March 31","time":"10:00 AM","duration":"2 hours"}}
+{"text":"walk dog every evening","intent":"create","tags":{"task":"walk dog","repeat":"every evening"}}
+{"text":"IMPORTANT submit scholarship application by next Wednesday","intent":"create","tags":{"task":"submit scholarship application","date":"next Wednesday","priority":"IMPORTANT"}}
+{"text":"Can you set up a meeting with Sarah for this Thursday at 3:30 PM? We probably need about 45 minutes.","intent":"create","tags":{"task":"meeting with Sarah","date":"this Thursday","time":"3:30 PM","duration":"45 minutes"}}
+{"text":"gym mon wed fri 6pm","intent":"create","tags":{"task":"gym","repeat":"mon wed fri","time":"6pm"}}
+{"text":"I have a parent-teacher conference on February 12 at 4pm.","intent":"create","tags":{"task":"parent-teacher conference","date":"February 12","time":"4pm"}}
+{"text":"pls remind me to water the plants every 3 days","intent":"create","tags":{"task":"water the plants","repeat":"every 3 days"}}
+{"text":"Final exam December 18, 8:30 AM, high priority.","intent":"create","tags":{"task":"Final exam","date":"December 18","time":"8:30 AM","priority":"high priority"}}
+{"text":"Book flight tickets this weekend.","intent":"create","tags":{"task":"Book flight tickets","date":"this weekend"}}
+{"text":"so i need to pick up my sister from school tomorrow around 3ish and i really can't forget this time","intent":"create","tags":{"task":"pick up my sister from school","date":"tomorrow","time":"3ish"}}
+{"text":"Weekly staff briefing every Tuesday at 11am for 1 hour.","intent":"create","tags":{"task":"staff briefing","repeat":"every Tuesday","time":"11am","duration":"1 hour"}}
+{"text":"Tax filing deadline April 30.","intent":"create","tags":{"task":"Tax filing","date":"April 30"}}
+{"text":"put study french in my routine every night","intent":"create","tags":{"task":"study french","repeat":"every night"}}
+{"text":"I would like to arrange a consultation with Dr. Nguyen on January 22 at 14:00.","intent":"create","tags":{"task":"consultation with Dr. Nguyen","date":"January 22","time":"14:00"}}
+{"text":"car oil change saturday morning","intent":"create","tags":{"task":"car oil change","date":"saturday","time":"morning"}}
+{"text":"URGENT!!! send revised contract to client today before 5pm","intent":"create","tags":{"task":"send revised contract to client","date":"today","time":"5pm","priority":"URGENT"}}
+{"text":"Every second Sunday, spend 2 hours cleaning the apartment.","intent":"create","tags":{"task":"cleaning the apartment","repeat":"Every second Sunday","duration":"2 hours"}}
+{"text":"Mom's birthday on May 9, buy flowers.","intent":"create","tags":{"task":"buy flowers","date":"May 9"}}
+{"text":"can u schedule 20 mins for meditation daily at 6:30am","intent":"create","tags":{"task":"meditation","duration":"20 mins","repeat":"daily","time":"6:30am"}}
+{"text":"Project proposal submission due next Friday, priority critical.","intent":"create","tags":{"task":"Project proposal submission","date":"next Friday","priority":"critical"}}
+{"text":"haircut tmrw 11:45","intent":"create","tags":{"task":"haircut","date":"tmrw","time":"11:45"}}
+{"text":"Please arrange a 90-minute onboarding session for the new employees on February 5 at 1pm.","intent":"create","tags":{"task":"onboarding session for the new employees","duration":"90-minute","date":"February 5","time":"1pm"}}
+{"text":"I keep forgetting to take out the trash, so make that a recurring thing every Thursday night please.","intent":"create","tags":{"task":"take out the trash","repeat":"every Thursday night"}}
+{"text":"Finish reading chapter 7 by midnight.","intent":"create","tags":{"task":"Finish reading chapter 7","time":"midnight"}}
+{"text":"set up a biweekly check-in with my mentor starting next month","intent":"create","tags":{"task":"check-in with my mentor","repeat":"biweekly","date":"next month"}}
+{"text":"My driving test is on June 4 at 8:15 in the morning, and it's really important.","intent":"create","tags":{"task":"driving test","date":"June 4","time":"8:15 in the morning","priority":"really important"}}
+{"text":"need to renew passport asap","intent":"create","tags":{"task":"renew passport","priority":"asap"}}
+{"text":"Schedule piano practice every weekday after dinner for 40 minutes.","intent":"create","tags":{"task":"piano practice","repeat":"every weekday","time":"after dinner","duration":"40 minutes"}}
+{"text":"friday 2pm interview with hr 1 hour","intent":"create","tags":{"task":"interview with hr","date":"friday","time":"2pm","duration":"1 hour"}}
+{"text":"Just remembered that I promised to help James move next Saturday, probably gonna take 4 hours, so please put that somewhere in my calendar.","intent":"create","tags":{"task":"help James move","date":"next Saturday","duration":"4 hours"}}
+{"text":"Create a recurring reminder to back up the database on the first day of every month at 02:00.","intent":"create","tags":{"task":"back up the database","repeat":"the first day of every month","time":"02:00"}}
+{"text":"oh shoot gotta email the professor about my thesis by tomorrow morning, HIGH priority, dont let me forget","intent":"create","tags":{"task":"email the professor about my thesis","date":"tomorrow","time":"morning","priority":"HIGH priority"}}

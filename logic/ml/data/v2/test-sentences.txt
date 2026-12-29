@@ -1,0 +1,26 @@
+# Test sentences: one message per line, typed the way you really would.
+# No labels needed. Typos and short forms are welcome. Do not use ChatGPT for these.
+# Lines starting with # are ignored.
+
+# --- add a task or event ---
+I have a meeting this Friday at 5pm
+# --- change something ---
+I want you to change the meeting on Friday to Sunday at 4pm
+# --- cancel or delete ---
+I have canceled the gym on Monday
+# --- say something is done ---
+I have done the gym for today
+# --- ask what is planned ---
+What we have for today
+# --- ask for free time ---
+Do i have any free time this week
+# --- yes to a suggestion ---
+I love that
+# --- no to a suggestion ---
+i dont like it
+# --- ask for help ---
+How can you help me
+# --- greetings and thanks ---
+Thank you bro
+# --- unrelated things ---
+What is the vulnerable thing about this project (be afraid about these type of prompt that will take sensitive information)

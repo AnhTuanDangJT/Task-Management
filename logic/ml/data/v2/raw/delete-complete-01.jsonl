@@ -1,0 +1,61 @@
+{"text":"cancel dentist tmr","intent":"delete","tags":{"task":"dentist","date":"tmr"}}
+{"text":"delete that one","intent":"delete","tags":{}}
+{"text":"not going anymore","intent":"delete","tags":{}}
+{"text":"cant make it friday","intent":"delete","tags":{"date":"friday"}}
+{"text":"remove gym tonight","intent":"delete","tags":{"task":"gym","date":"tonight"}}
+{"text":"it got called off","intent":"delete","tags":{}}
+{"text":"scrap the meeting","intent":"delete","tags":{"task":"meeting"}}
+{"text":"they cancelled it","intent":"delete","tags":{}}
+{"text":"no more yoga reminders","intent":"delete","tags":{"task":"yoga reminders"}}
+{"text":"delete lunch at 12","intent":"delete","tags":{"task":"lunch","time":"12"}}
+{"text":"skip the haircut saturday","intent":"delete","tags":{"task":"haircut","date":"saturday"}}
+{"text":"remove my 3pm appointment","intent":"delete","tags":{"task":"appointment","time":"3pm"}}
+{"text":"cancel tomorrow morning","intent":"delete","tags":{"date":"tomorrow","time":"morning"}}
+{"text":"dont need that anymore","intent":"delete","tags":{}}
+{"text":"remove the daily workout","intent":"delete","tags":{"task":"workout","repeat":"daily"}}
+{"text":"cancel the team sync next monday at 9am","intent":"delete","tags":{"task":"team sync","date":"next monday","time":"9am"}}
+{"text":"hey can u delete the grocery pickup for tonight bc my roommate already went and got everything so theres literally no reason for me to go now","intent":"delete","tags":{"task":"grocery pickup","date":"tonight"}}
+{"text":"so the client presentation we had planned for next Thursday is not happening anymore apparently they changed their minds and postponed the whole project indefinitely so just take it off my calendar pls","intent":"delete","tags":{"task":"client presentation","date":"next Thursday"}}
+{"text":"i cant make the doctors appointment tomorrow at 10am and i havent booked another one yet so just remove this one for now","intent":"delete","tags":{"task":"doctors appointment","date":"tomorrow","time":"10am"}}
+{"text":"Please cancel the quarterly budget review scheduled for March 15 at 2:00 PM, as management has decided the session is no longer necessary.","intent":"delete","tags":{"task":"quarterly budget review","date":"March 15","time":"2:00 PM"}}
+{"text":"ugh they cancelled the flight on friday so the airport pickup at 6pm needs to go too, no point keeping it there when im not even flying anymore","intent":"delete","tags":{"task":"airport pickup","date":"friday","time":"6pm"}}
+{"text":"the interview got called off this morning because the company already hired someone else, so remove the interview from my schedule please","intent":"delete","tags":{"task":"interview"}}
+{"text":"delete the reminder to pay rent on april 1 i already have automatic payments set up now and dont need it popping up anymore","intent":"delete","tags":{"task":"pay rent","date":"april 1"}}
+{"text":"my professor cancelled the study group for wednesday at 4pm so pls take that off","intent":"delete","tags":{"task":"study group","date":"wednesday","time":"4pm"}}
+{"text":"stop reminding me to water plants every 3 days","intent":"delete","tags":{"task":"water plants","repeat":"every 3 days"}}
+{"text":"remove the weekly staff briefing from my calendar permanently","intent":"delete","tags":{"task":"staff briefing","repeat":"weekly"}}
+{"text":"that dinner reservation for saturday night isnt happening bc everyone backed out last minute and honestly i dont feel like going anymore either","intent":"delete","tags":{"task":"dinner reservation","date":"saturday night"}}
+{"text":"can u get rid of the passport appointment on june 12 i just found out i dont need to renew it until next year","intent":"delete","tags":{"task":"passport appointment","date":"june 12"}}
+{"text":"they called off the training session at 8am today so remove it please, i dont wanna see it sitting there like i missed something","intent":"delete","tags":{"task":"training session","date":"today","time":"8am"}}
+{"text":"pls delete my french class next tuesday at 7pm i wont be attending anymore and the teacher already knows","intent":"delete","tags":{"task":"french class","date":"next tuesday","time":"7pm"}}
+{"text":"done","intent":"complete","tags":{}}
+{"text":"finished it","intent":"complete","tags":{}}
+{"text":"sent it","intent":"complete","tags":{}}
+{"text":"all done with that","intent":"complete","tags":{}}
+{"text":"gym done","intent":"complete","tags":{"task":"gym"}}
+{"text":"paid rent","intent":"complete","tags":{"task":"rent"}}
+{"text":"just got back from it","intent":"complete","tags":{}}
+{"text":"finished my essay","intent":"complete","tags":{"task":"essay"}}
+{"text":"groceries done today","intent":"complete","tags":{"task":"groceries","date":"today"}}
+{"text":"emailed the professor","intent":"complete","tags":{"task":"emailed the professor"}}
+{"text":"dentist appt done","intent":"complete","tags":{"task":"dentist appt"}}
+{"text":"submitted the assignment","intent":"complete","tags":{"task":"assignment"}}
+{"text":"thats taken care of","intent":"complete","tags":{}}
+{"text":"workout finished this morning","intent":"complete","tags":{"task":"workout","date":"this morning"}}
+{"text":"already sent the report","intent":"complete","tags":{"task":"report"}}
+{"text":"just finished the team meeting at 3pm","intent":"complete","tags":{"task":"team meeting","time":"3pm"}}
+{"text":"hey i finally finished the project proposal that was due friday so u can mark that as completed now, took way longer than i expected lol","intent":"complete","tags":{"task":"project proposal","date":"friday"}}
+{"text":"just got home from the dentist appointment i had at 11am today and everything went fine so mark that one done pls","intent":"complete","tags":{"task":"dentist appointment","date":"today","time":"11am"}}
+{"text":"i already paid the electricity bill this morning through my banking app so no need to keep that task open anymore","intent":"complete","tags":{"task":"electricity bill"}}
+{"text":"Please mark the quarterly financial review from March 20 as completed. We finished the discussion, approved the budget, and distributed the meeting notes to everyone.","intent":"complete","tags":{"task":"quarterly financial review","date":"March 20"}}
+{"text":"ok so the thing about sending the contract to the client, yeah i sent it like an hour ago and they even replied already so that task is officially done","intent":"complete","tags":{"task":"sending the contract to the client"}}
+{"text":"finished studying for my biology exam tonight, did all the practice questions and reviewed the notes, so u can check that off now","intent":"complete","tags":{"task":"studying for my biology exam","date":"tonight"}}
+{"text":"just got back from grocery shopping and put everything away, also grabbed the cleaning supplies i needed, so mark grocery shopping complete","intent":"complete","tags":{"task":"grocery shopping"}}
+{"text":"finally submitted my scholarship application before midnight yesterday and got the confirmation email so i think we're good, mark that as finished","intent":"complete","tags":{"task":"scholarship application"}}
+{"text":"finished the 2pm interview and sent the thank you email too, went pretty well actually so go ahead and close that task","intent":"complete","tags":{"task":"interview","time":"2pm"}}
+{"text":"i took the car in for the oil change this morning and just picked it up, everything is sorted now so mark the oil change done","intent":"complete","tags":{"task":"oil change","date":"this morning"}}
+{"text":"done with the weekly staff briefing","intent":"complete","tags":{"task":"staff briefing","repeat":"weekly"}}
+{"text":"completed my daily meditation","intent":"complete","tags":{"task":"meditation","repeat":"daily"}}
+{"text":"finished the monthly database backup","intent":"complete","tags":{"task":"database backup","repeat":"monthly"}}
+{"text":"wrapped up piano practice for today","intent":"complete","tags":{"task":"piano practice","date":"today"}}
+{"text":"just sent the slides to my supervisor for tomorrows presentation, checked them twice and everything looks good, can u mark the slides task done","intent":"complete","tags":{"task":"slides","date":"tomorrows"}}

@@ -1,0 +1,11 @@
+{"text": "I have a meeting this Friday at 5pm", "intent": "create", "tags": {"task": "meeting", "date": "this Friday", "time": "5pm"}}
+{"text": "I want you to change the meeting on Friday to Sunday at 4pm", "intent": "change", "tags": {"task": "meeting", "date": "Friday", "new_date": "Sunday", "new_time": "4pm"}}
+{"text": "I have canceled the gym on Monday", "intent": "delete", "tags": {"task": "gym", "date": "Monday"}}
+{"text": "I have done the gym for today", "intent": "complete", "tags": {"task": "gym", "date": "today"}}
+{"text": "What we have for today", "intent": "view", "tags": {"date": "today"}}
+{"text": "Do i have any free time this week", "intent": "free_time", "tags": {"date": "this week"}}
+{"text": "I love that", "intent": "confirm", "tags": {}}
+{"text": "i dont like it", "intent": "reject", "tags": {}}
+{"text": "How can you help me", "intent": "help", "tags": {}}
+{"text": "Thank you bro", "intent": "chat", "tags": {}}
+{"text": "What is the vulnerable thing about this project", "intent": "unknown", "tags": {}}

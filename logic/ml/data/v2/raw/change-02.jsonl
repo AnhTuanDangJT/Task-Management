@@ -1,0 +1,76 @@
+{"text":"change the team meeting from monday to wednesday","intent":"change","tags":{"task":"team meeting","date":"monday","new_date":"wednesday"}}
+{"text":"dentist appt 11am now","intent":"change","tags":{"task":"dentist appt","new_time":"11am"}}
+{"text":"can we do next thursday instead","intent":"change","tags":{"new_date":"next thursday"}}
+{"text":"move lunch from 12pm to 1pm","intent":"change","tags":{"task":"lunch","time":"12pm","new_time":"1pm"}}
+{"text":"not saturday, sunday pls","intent":"change","tags":{"date":"saturday","new_date":"sunday"}}
+{"text":"change my interview to 2:30pm","intent":"change","tags":{"task":"interview","new_time":"2:30pm"}}
+{"text":"the exam prep was for tonight but i need it tomorrow morning instead","intent":"change","tags":{"task":"exam prep","date":"tonight","new_date":"tomorrow","new_time":"morning"}}
+{"text":"put the haircut on april 12","intent":"change","tags":{"task":"haircut","new_date":"april 12"}}
+{"text":"oops meant 8:45 not 8:15","intent":"change","tags":{"time":"8:15","new_time":"8:45"}}
+{"text":"switch the project review from june 3 at 10am to june 5 at 4pm","intent":"change","tags":{"task":"project review","date":"june 3","time":"10am","new_date":"june 5","new_time":"4pm"}}
+{"text":"my yoga class needs to be on this sunday","intent":"change","tags":{"task":"yoga class","new_date":"this sunday"}}
+{"text":"nah make that 6:30 instead of 6","intent":"change","tags":{"time":"6","new_time":"6:30"}}
+{"text":"could you move my passport appointment to next monday afternoon please","intent":"change","tags":{"task":"passport appointment","new_date":"next monday","new_time":"afternoon"}}
+{"text":"friday 9am doesnt work for the client call anymore, lets do monday 11am","intent":"change","tags":{"task":"client call","date":"friday","time":"9am","new_date":"monday","new_time":"11am"}}
+{"text":"meeting was on march 8 right, change it to march 10","intent":"change","tags":{"task":"meeting","date":"march 8","new_date":"march 10"}}
+{"text":"can u put that appointment at noon tomorrow instead","intent":"change","tags":{"task":"appointment","new_date":"tomorrow","new_time":"noon"}}
+{"text":"my dentist said they cant see me on tuesday at 3pm anymore and offered thursday at 9am, so can you update the dentist appointment to that please","intent":"change","tags":{"task":"dentist appointment","date":"tuesday","time":"3pm","new_date":"thursday","new_time":"9am"}}
+{"text":"the workshop is now may 22 at 1:15pm instead of may 20 at 10am","intent":"change","tags":{"task":"workshop","date":"may 20","time":"10am","new_date":"may 22","new_time":"1:15pm"}}
+{"text":"i got my shifts mixed up so the grocery pickup i put for tomorrow evening actually needs to happen this friday morning, sorry lol","intent":"change","tags":{"task":"grocery pickup","date":"tomorrow","time":"evening","new_date":"this friday","new_time":"morning"}}
+{"text":"please change the quarterly budget meeting currently scheduled for september 14 at 14:00 to september 16 at 15:30","intent":"change","tags":{"task":"quarterly budget meeting","date":"september 14","time":"14:00","new_date":"september 16","new_time":"15:30"}}
+{"text":"i said monday before but i checked my school calendar and thursday is way better for the tutoring session, preferably 5pm","intent":"change","tags":{"task":"tutoring session","date":"monday","new_date":"thursday","new_time":"5pm"}}
+{"text":"change my driving test from next friday morning to next wednesday afternoon bc the testing center called and offered me an earlier slot","intent":"change","tags":{"task":"driving test","date":"next friday","time":"morning","new_date":"next wednesday","new_time":"afternoon"}}
+{"text":"push it back 2 hours","intent":"change","tags":{"shift":"back 2 hours"}}
+{"text":"move it an hour earlier","intent":"change","tags":{"shift":"an hour earlier"}}
+{"text":"dentist 30 mins later pls","intent":"change","tags":{"task":"dentist","shift":"30 mins later"}}
+{"text":"bring that forward 1 day","intent":"change","tags":{"shift":"forward 1 day"}}
+{"text":"delay gym by 45 min","intent":"change","tags":{"task":"gym","shift":"by 45 min"}}
+{"text":"push meeting back a week","intent":"change","tags":{"task":"meeting","shift":"back a week"}}
+{"text":"make it 15 minutes sooner","intent":"change","tags":{"shift":"15 minutes sooner"}}
+{"text":"slide the call back half an hour","intent":"change","tags":{"task":"call","shift":"back half an hour"}}
+{"text":"can u shift my study block 2 hrs earlier","intent":"change","tags":{"task":"study block","shift":"2 hrs earlier"}}
+{"text":"put the interview off by 3 days","intent":"change","tags":{"task":"interview","shift":"by 3 days"}}
+{"text":"actually push the whole thing back 90 mins","intent":"change","tags":{"shift":"back 90 mins"}}
+{"text":"bring my lunch break forward 20 minutes","intent":"change","tags":{"task":"lunch break","shift":"forward 20 minutes"}}
+{"text":"the training session is running too close to another appointment so pls move it back about 2 hours without changing anything else","intent":"change","tags":{"task":"training session","shift":"back about 2 hours"}}
+{"text":"i need the project meeting moved one week later because half the team is travelling and nobody will be ready with their updates by then","intent":"change","tags":{"task":"project meeting","shift":"one week later"}}
+{"text":"could we move that one 2 days earlier please, i just realized waiting until the original day would make me miss the submission window","intent":"change","tags":{"shift":"2 days earlier"}}
+{"text":"resched dentist pls","intent":"change","tags":{"task":"dentist"}}
+{"text":"bump lunch to 2pm","intent":"change","tags":{"task":"lunch","new_time":"2pm"}}
+{"text":"shift gym to wed","intent":"change","tags":{"task":"gym","new_date":"wed"}}
+{"text":"swap friday for monday","intent":"change","tags":{"date":"friday","new_date":"monday"}}
+{"text":"delay the demo till next week","intent":"change","tags":{"task":"demo","new_date":"next week"}}
+{"text":"postpone my driving test to june 10","intent":"change","tags":{"task":"driving test","new_date":"june 10"}}
+{"text":"nudge that call to 4ish","intent":"change","tags":{"task":"call","new_time":"4ish"}}
+{"text":"resched the interview from tue to thu","intent":"change","tags":{"task":"interview","date":"tue","new_date":"thu"}}
+{"text":"bump the dentist appt from 9am to 10am","intent":"change","tags":{"task":"dentist appt","time":"9am","new_time":"10am"}}
+{"text":"shift it over to saturday","intent":"change","tags":{"new_date":"saturday"}}
+{"text":"swap my monday class to wednesday","intent":"change","tags":{"task":"class","date":"monday","new_date":"wednesday"}}
+{"text":"postpone the workshop until april 20 pls","intent":"change","tags":{"task":"workshop","new_date":"april 20"}}
+{"text":"can u scoot the client presentation to 11:30am bc the boss wants to attend and apparently 10am is too early for him","intent":"change","tags":{"task":"client presentation","new_time":"11:30am"}}
+{"text":"resched my checkup from tomorrow morning to friday afternoon, they just called saying the doctor wont be available","intent":"change","tags":{"task":"checkup","date":"tomorrow","time":"morning","new_date":"friday","new_time":"afternoon"}}
+{"text":"bump that team sync to next tuesday instead, everyone's stuck dealing with the release today and we wont have anything useful to discuss yet","intent":"change","tags":{"task":"team sync","date":"today","new_date":"next tuesday"}}
+{"text":"gym is 7pm now","intent":"change","tags":{"task":"gym","new_time":"7pm"}}
+{"text":"need the tutoring on friday instead","intent":"change","tags":{"task":"tutoring","new_date":"friday"}}
+{"text":"dentist is tomorrow afternoon actually","intent":"change","tags":{"task":"dentist","new_date":"tomorrow","new_time":"afternoon"}}
+{"text":"my interview is at 10:45 now","intent":"change","tags":{"task":"interview","new_time":"10:45"}}
+{"text":"the deadline is next monday now","intent":"change","tags":{"task":"deadline","new_date":"next monday"}}
+{"text":"workout needs to be longer like 90 mins","intent":"change","tags":{"task":"workout","duration":"90 mins"}}
+{"text":"my class is on thursday now not wednesday","intent":"change","tags":{"task":"class","date":"wednesday","new_date":"thursday"}}
+{"text":"actually the meeting starts at noon","intent":"change","tags":{"task":"meeting","new_time":"noon"}}
+{"text":"the grocery pickup is saturday morning now","intent":"change","tags":{"task":"grocery pickup","new_date":"saturday","new_time":"morning"}}
+{"text":"that appointment is at 4:15pm instead","intent":"change","tags":{"task":"appointment","new_time":"4:15pm"}}
+{"text":"need my study session on sunday night rather than saturday","intent":"change","tags":{"task":"study session","date":"saturday","new_date":"sunday","new_time":"night"}}
+{"text":"the client review is 1 hour now, the manager said we dont need the full afternoon anymore","intent":"change","tags":{"task":"client review","duration":"1 hour"}}
+{"text":"ok so the flight is leaving at 6:20am now and not 5:50am like before, airline changed it again so update that entry pls","intent":"change","tags":{"task":"flight","time":"5:50am","new_time":"6:20am"}}
+{"text":"my french lesson is on april 6 now because the teacher is away on the original day, just change the existing one dont create another","intent":"change","tags":{"task":"french lesson","new_date":"april 6"}}
+{"text":"rename call mom to video call mom","intent":"change","tags":{"task":"call mom","new_task":"video call mom"}}
+{"text":"make the workshop 45 mins","intent":"change","tags":{"task":"workshop","duration":"45 mins"}}
+{"text":"set that one to urgent","intent":"change","tags":{"priority":"urgent"}}
+{"text":"gym every tuesday now","intent":"change","tags":{"task":"gym","repeat":"every tuesday"}}
+{"text":"change study french to french revision","intent":"change","tags":{"task":"study french","new_task":"french revision"}}
+{"text":"the report is low priority now","intent":"change","tags":{"task":"report","priority":"low priority"}}
+{"text":"make meditation every other day","intent":"change","tags":{"task":"meditation","repeat":"every other day"}}
+{"text":"shorten my presentation prep to 30 minutes","intent":"change","tags":{"task":"presentation prep","duration":"30 minutes"}}
+{"text":"pls rename the task called fix login bug to test authentication flow bc thats what im actually doing now and the old name doesnt make sense anymore","intent":"change","tags":{"task":"fix login bug","new_task":"test authentication flow"}}
+{"text":"the scholarship application deadline is seriously important now so mark it critical, i really cant afford to miss this one and need it to stand out","intent":"change","tags":{"task":"scholarship application deadline","priority":"critical"}}

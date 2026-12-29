@@ -1,6 +1,7 @@
 /**
  * Upsert the project admin account.
  * Run: node scripts/seed-admin.js
+ * Needs ADMIN_PASSWORD in .env (at least 12 characters).
  */
 require('dotenv').config();
 
@@ -11,10 +12,14 @@ const User = require('../storage/models/User');
 const UserPreference = require('../storage/models/UserPreference');
 
 const ADMIN_EMAIL = 'dganhtuan.2k5@gmail.com';
-const ADMIN_PASSWORD = 'admin123';
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
 const ADMIN_NAME = 'Admin';
 
 async function seedAdmin() {
+  if (!ADMIN_PASSWORD || ADMIN_PASSWORD.length < 12) {
+    throw new Error('Set ADMIN_PASSWORD in .env (at least 12 characters)');
+  }
+
   await connectDB();
 
   const passwordHash = await bcrypt.hash(ADMIN_PASSWORD, 10);

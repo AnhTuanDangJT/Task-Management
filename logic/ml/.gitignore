@@ -4,3 +4,4 @@ __pycache__/
 models/schedule-nlu-best/
 data/failed-parses.jsonl
 data/failed-parses-for-labeling.csv
+data/v2/tried.jsonl

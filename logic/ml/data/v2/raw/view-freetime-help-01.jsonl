@@ -1,0 +1,90 @@
+{"text":"whats on today","intent":"view","tags":{"date":"today"}}
+{"text":"when is my exam","intent":"view","tags":{"task":"exam"}}
+{"text":"show tmr schedule","intent":"view","tags":{"date":"tmr"}}
+{"text":"any meetings friday","intent":"view","tags":{"task":"meetings","date":"friday"}}
+{"text":"what time is dentist","intent":"view","tags":{"task":"dentist"}}
+{"text":"my plans this weekend?","intent":"view","tags":{"date":"this weekend"}}
+{"text":"show everything next monday","intent":"view","tags":{"date":"next monday"}}
+{"text":"when's that thing","intent":"view","tags":{}}
+{"text":"appointments tomorrow morning?","intent":"view","tags":{"task":"appointments","date":"tomorrow","time":"morning"}}
+{"text":"check my calendar pls","intent":"view","tags":{}}
+{"text":"wats planned tonight","intent":"view","tags":{"date":"tonight"}}
+{"text":"when is the interview","intent":"view","tags":{"task":"interview"}}
+{"text":"anything at 3pm","intent":"view","tags":{"time":"3pm"}}
+{"text":"show next week's deadlines","intent":"view","tags":{"task":"deadlines","date":"next week"}}
+{"text":"do i have class tmrw","intent":"view","tags":{"task":"class","date":"tmrw"}}
+{"text":"hey can u check what i have scheduled for this thursday bc i feel like i forgot something important and i dont wanna double book myself again","intent":"view","tags":{"date":"this thursday"}}
+{"text":"what time did we put the team meeting on friday i remember changing it but honestly cant remember if it ended up being 10 or 11","intent":"view","tags":{"task":"team meeting","date":"friday"}}
+{"text":"Please display all appointments scheduled for March 18, including their start times and durations, so I can review my commitments for that day.","intent":"view","tags":{"task":"appointments","date":"March 18"}}
+{"text":"i know i added a dentist appt sometime next week but i completely forgot which day it was, can u find it for me","intent":"view","tags":{"task":"dentist appt","date":"next week"}}
+{"text":"show me what ive got going on tomorrow morning and also anything in the afternoon because my boss might ask me to cover another shift","intent":"view","tags":{"date":"tomorrow","time":"morning"}}
+{"text":"is my flight still scheduled for saturday at 6am or did we move it when the airline changed the departure time","intent":"view","tags":{"task":"flight","date":"saturday","time":"6am"}}
+{"text":"what's the date for my passport renewal appointment again i cant find the confirmation email anywhere","intent":"view","tags":{"task":"passport renewal appointment"}}
+{"text":"can you pull up my schedule for december 31 i need to see if that family dinner is actually in there","intent":"view","tags":{"task":"family dinner","date":"december 31"}}
+{"text":"did i put grocery shopping on sunday or was that for monday i swear i entered it yesterday but now im not sure","intent":"view","tags":{"task":"grocery shopping"}}
+{"text":"list all my tasks due before friday please i want to know what i still need to finish before the weekend starts","intent":"view","tags":{"date":"before friday"}}
+{"text":"what was that 2pm appointment","intent":"view","tags":{"task":"appointment","time":"2pm"}}
+{"text":"is there a presentation on april 9","intent":"view","tags":{"task":"presentation","date":"april 9"}}
+{"text":"show the 1 hour training session i booked for next tuesday","intent":"view","tags":{"task":"training session","duration":"1 hour","date":"next tuesday"}}
+{"text":"whens my driving test supposed to happen i forgot to write it down somewhere else","intent":"view","tags":{"task":"driving test"}}
+{"text":"can u tell me everything on my calendar between 9am and noon tomorrow i need to know whats happening before lunch","intent":"view","tags":{"date":"tomorrow","time":"between 9am and noon"}}
+{"text":"when am i free","intent":"free_time","tags":{}}
+{"text":"free time today?","intent":"free_time","tags":{"date":"today"}}
+{"text":"any gaps tmr","intent":"free_time","tags":{"date":"tmr"}}
+{"text":"when can i study","intent":"free_time","tags":{"task":"study"}}
+{"text":"best time for gym?","intent":"free_time","tags":{"task":"gym"}}
+{"text":"free after 5pm?","intent":"free_time","tags":{"time":"after 5pm"}}
+{"text":"got 30 mins today?","intent":"free_time","tags":{"duration":"30 mins","date":"today"}}
+{"text":"when can we meet","intent":"free_time","tags":{"task":"meet"}}
+{"text":"any openings friday","intent":"free_time","tags":{"date":"friday"}}
+{"text":"find me 1 hour","intent":"free_time","tags":{"duration":"1 hour"}}
+{"text":"free tomorrow morning?","intent":"free_time","tags":{"date":"tomorrow","time":"morning"}}
+{"text":"time for lunch today?","intent":"free_time","tags":{"task":"lunch","date":"today"}}
+{"text":"when can i study for my exam","intent":"free_time","tags":{"task":"study for my exam"}}
+{"text":"any 45 minute gaps?","intent":"free_time","tags":{"duration":"45 minute"}}
+{"text":"best slot next week","intent":"free_time","tags":{"date":"next week"}}
+{"text":"i need to squeeze in a workout sometime tomorrow but my schedule looks pretty packed so can u find me like 40 mins where nothing else is happening","intent":"free_time","tags":{"task":"workout","date":"tomorrow","duration":"40 mins"}}
+{"text":"hey can u look at my calendar and figure out when i could do grocery shopping this saturday preferably before the afternoon bc the store gets crazy busy later","intent":"free_time","tags":{"task":"grocery shopping","date":"this saturday"}}
+{"text":"Please identify an available 90 minute block on Wednesday afternoon for preparing the quarterly report, ideally without interfering with any existing meetings.","intent":"free_time","tags":{"task":"preparing the quarterly report","duration":"90 minute","date":"Wednesday","time":"afternoon"}}
+{"text":"so i have to call the bank and theyre only open during business hours but i have no idea when i actually have a free moment this week, can you check","intent":"free_time","tags":{"task":"call the bank","date":"this week"}}
+{"text":"my friend wants to grab coffee next thursday and i said probably yes but i should really check my schedule first, whats a good time when im not busy","intent":"free_time","tags":{"task":"grab coffee","date":"next thursday"}}
+{"text":"can you find a 2 hour window for coding practice sometime this weekend because i keep putting it off and i need a decent chunk of uninterrupted time","intent":"free_time","tags":{"task":"coding practice","duration":"2 hour","date":"this weekend"}}
+{"text":"im trying to schedule a dentist appointment on april 14 but i dont know what time would work best around my classes, can u suggest a gap","intent":"free_time","tags":{"task":"dentist appointment","date":"april 14"}}
+{"text":"do i have enough room for a 30 min walk after 6pm tonight or am i already booked with something","intent":"free_time","tags":{"task":"walk","duration":"30 min","time":"after 6pm","date":"tonight"}}
+{"text":"find a good time for the project meeting tomorrow morning pls somewhere we can fit an hour without bumping into my other calls","intent":"free_time","tags":{"task":"project meeting","date":"tomorrow","time":"morning","duration":"an hour"}}
+{"text":"i need to do laundry before friday and it usually takes 2 hours, when would be the least busy time in my schedule to fit that in","intent":"free_time","tags":{"task":"laundry","date":"before friday","duration":"2 hours"}}
+{"text":"any free slots between 10am and 2pm on monday for a quick catch up with sarah","intent":"free_time","tags":{"task":"catch up with sarah","date":"monday","time":"between 10am and 2pm"}}
+{"text":"could i fit a 15 minute break somewhere this afternoon without missing any meetings","intent":"free_time","tags":{"task":"break","duration":"15 minute","date":"this afternoon"}}
+{"text":"whens the next available evening where i can work on my thesis for 3 hours straight","intent":"free_time","tags":{"task":"work on my thesis","duration":"3 hours"}}
+{"text":"look for some open time this friday after lunch so i can finish the slides before going home","intent":"free_time","tags":{"task":"finish the slides","date":"this friday","time":"after lunch"}}
+{"text":"my manager asked when i could do a one hour training session next week and i honestly have no clue because everything keeps moving around, can u find the best opening","intent":"free_time","tags":{"task":"training session","duration":"one hour","date":"next week"}}
+{"text":"help","intent":"help","tags":{}}
+{"text":"what can u do","intent":"help","tags":{}}
+{"text":"how does this work","intent":"help","tags":{}}
+{"text":"show commands pls","intent":"help","tags":{}}
+{"text":"how to use this","intent":"help","tags":{}}
+{"text":"what r ur features","intent":"help","tags":{}}
+{"text":"im confused help","intent":"help","tags":{}}
+{"text":"instructions?","intent":"help","tags":{}}
+{"text":"what can i ask","intent":"help","tags":{}}
+{"text":"how do i start","intent":"help","tags":{}}
+{"text":"can u manage tasks","intent":"help","tags":{}}
+{"text":"explain ur functions","intent":"help","tags":{}}
+{"text":"how to add stuff","intent":"help","tags":{}}
+{"text":"what does this bot do","intent":"help","tags":{}}
+{"text":"need a tutorial pls","intent":"help","tags":{}}
+{"text":"hey i just started using this thing and honestly have no idea what im supposed to type, can u explain how to create tasks and see my schedule","intent":"help","tags":{}}
+{"text":"so are you like a calendar app or a reminder app or both because i wanna know what kinds of things i can actually ask you to do","intent":"help","tags":{}}
+{"text":"Please provide an overview of the scheduling assistant's available capabilities, including creating appointments, modifying existing events, and managing recurring reminders.","intent":"help","tags":{}}
+{"text":"i accidentally added something wrong earlier and im not sure how to change it, do i need to type a special command or can i just tell u normally","intent":"help","tags":{}}
+{"text":"can you explain how deleting tasks works because i dont wanna accidentally remove my entire schedule when im only trying to cancel one appointment","intent":"help","tags":{}}
+{"text":"whats the difference between marking a task complete and deleting it, like does one keep a record and the other completely erase it","intent":"help","tags":{}}
+{"text":"im new here and my friend said i could use this to organize my whole week but i dont understand how it knows what i mean, can u give examples","intent":"help","tags":{}}
+{"text":"do i have to say remind me every time or can i just type something like dentist friday 2pm and youll understand what im trying to do","intent":"help","tags":{}}
+{"text":"what happens if i dont give an exact date when creating a task, does it ask me or just put it somewhere automatically","intent":"help","tags":{}}
+{"text":"could u walk me through how to set up repeating tasks because i want to use that feature but i dont know the correct wording","intent":"help","tags":{}}
+{"text":"is there a list of supported commands or examples i can look at so i stop guessing what to type","intent":"help","tags":{}}
+{"text":"how do priorities work in this assistant and what words should i use to make something more important than everything else","intent":"help","tags":{}}
+{"text":"can you explain if this assistant checks my calendar before suggesting free time or if i need to manually tell it when im busy","intent":"help","tags":{}}
+{"text":"i keep typing random stuff and sometimes it understands me and sometimes it doesnt, whats the best way to phrase my requests so it gets them right","intent":"help","tags":{}}
+{"text":"before i start putting all my appointments in here can u tell me what this assistant can and cannot do and whether i need to configure anything first","intent":"help","tags":{}}
