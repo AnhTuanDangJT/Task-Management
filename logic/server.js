@@ -13,6 +13,7 @@ const taskRoutes = require('./routes/task.routes');
 const scheduleRoutes = require('./routes/schedule.routes');
 const chatRoutes = require('./routes/chat.routes');
 const adminRoutes = require('./routes/admin.routes');
+const announcementRoutes = require('./routes/announcement.routes');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -36,6 +37,7 @@ app.use('/api/tasks', taskRoutes);
 app.use('/api/schedule', scheduleRoutes);
 app.use('/api/chat', chatRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/announcements', announcementRoutes);
 
 app.use((_req, res) => {
   sendError(res, 'Route not found', 'The requested endpoint does not exist', 404);

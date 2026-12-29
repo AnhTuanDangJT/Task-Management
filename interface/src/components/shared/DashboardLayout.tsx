@@ -19,7 +19,9 @@ import {
   Shield
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import ThemeToggle from '@/components/shared/ThemeToggle';
 import Logo from '@/components/shared/Logo';
+import NotificationBell from '@/components/shared/NotificationBell';
 
 const DESKTOP_NAV_ITEMS = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
@@ -111,7 +113,7 @@ export default function DashboardLayout({ children, noPadding = false }: { child
                     } ${
                       isActive
                         ? 'bg-blue-600 text-white shadow-md shadow-blue-500/10'
-                        : 'bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:bg-white/10 hover:border-blue-500/30'
+                        : 'bg-[#fff]/5 border border-white/10 text-slate-300 hover:text-white hover:bg-[#fff]/10 hover:border-blue-500/30'
                     }`}
                   >
                     <Icon className={`h-5 w-5 shrink-0 ${
@@ -148,7 +150,7 @@ export default function DashboardLayout({ children, noPadding = false }: { child
           </div>
 
           {/* Divider */}
-          <div className="h-px bg-white/5 w-4/5 my-3 shrink-0" />
+          <div className="h-px bg-[#fff]/5 w-4/5 my-3 shrink-0" />
 
           {/* Workspace Sections */}
           <div className="w-full px-2 flex-1 flex flex-col gap-1">
@@ -173,8 +175,8 @@ export default function DashboardLayout({ children, noPadding = false }: { child
                         sidebarExpanded ? 'px-3 py-2.5 gap-3' : 'justify-center py-2.5'
                       } ${
                         isActive
-                          ? 'bg-white/10 text-white'
-                          : 'text-slate-400 hover:text-white hover:bg-white/5'
+                          ? 'bg-[#fff]/10 text-white'
+                          : 'text-slate-400 hover:text-white hover:bg-[#fff]/5'
                       }`}
                     >
                       <Icon className={`h-5 w-5 shrink-0 ${
@@ -212,10 +214,12 @@ export default function DashboardLayout({ children, noPadding = false }: { child
         </nav>
 
         {/* Collapse Toggle */}
-        <div className="flex justify-center py-2 border-t border-white/5">
+        <div className={`flex items-center justify-center gap-1 py-2 border-t border-white/5 ${sidebarExpanded ? '' : 'flex-col'}`}>
+          <NotificationBell className="text-slate-400 hover:bg-[#fff]/5 hover:text-white" />
+          <ThemeToggle className="text-slate-400 hover:bg-[#fff]/5 hover:text-white" />
           <button 
             onClick={() => setSidebarExpanded(!sidebarExpanded)}
-            className="p-2 rounded-lg text-slate-500 hover:text-slate-300 hover:bg-white/5 transition-all"
+            className="p-2 rounded-lg text-slate-500 hover:text-slate-300 hover:bg-[#fff]/5 transition-all"
             title={sidebarExpanded ? 'Collapse sidebar' : 'Expand sidebar'}
           >
             {sidebarExpanded ? <ChevronLeft className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}
@@ -249,7 +253,7 @@ export default function DashboardLayout({ children, noPadding = false }: { child
                   exit={{ opacity: 0 }}
                   onClick={logout}
                   title="Logout"
-                  className="p-1.5 rounded-lg text-slate-500 hover:text-red-400 hover:bg-white/5 transition-all shrink-0"
+                  className="p-1.5 rounded-lg text-slate-500 hover:text-red-400 hover:bg-[#fff]/5 transition-all shrink-0"
                 >
                   <LogOut className="h-3.5 w-3.5" />
                 </motion.button>
@@ -272,7 +276,9 @@ export default function DashboardLayout({ children, noPadding = false }: { child
             <span className="font-sans font-bold text-sm text-white">Schedule Resp.</span>
           </Link>
           <div className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded-lg bg-white/10 flex items-center justify-center text-blue-500 font-bold text-xs">
+            <NotificationBell className="text-slate-400 hover:text-white" />
+            <ThemeToggle className="text-slate-400 hover:text-white" />
+            <div className="h-8 w-8 rounded-lg bg-[#fff]/10 flex items-center justify-center text-blue-500 font-bold text-xs">
               {userInitial}
             </div>
             <button
@@ -335,7 +341,7 @@ export default function DashboardLayout({ children, noPadding = false }: { child
                       <div
                         className={`p-2 rounded-xl transition-all duration-200 ${
                           isActive 
-                            ? 'bg-white/10 text-white' 
+                            ? 'bg-[#fff]/10 text-white' 
                             : 'text-slate-400'
                         }`}
                       >

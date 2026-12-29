@@ -377,6 +377,11 @@ function ChatContent() {
   const [sessionBlocks, setSessionBlocks] = useState<ScheduleBlock[]>([]);
   const [previewTab, setPreviewTab] = useState<'today' | 'session'>('today');
   const [loadingTimeline, setLoadingTimeline] = useState(false);
+  // A red dot on "New Scheduled" until the user opens it.
+  const [hasUnseenBlocks, setHasUnseenBlocks] = useState(false);
+  useEffect(() => {
+    if (previewTab === 'session' && hasUnseenBlocks) setHasUnseenBlocks(false);
+  }, [previewTab, hasUnseenBlocks]);
   const [updatingPriorityId, setUpdatingPriorityId] = useState<string | null>(null);
   const [showSidebar, setShowSidebar] = useState(true);
   
@@ -561,7 +566,8 @@ function ChatContent() {
 
     const today = timelineDate;
     const anyForToday = today ? prepared.some((b) => b.date === today) : false;
-    setPreviewTab(anyForToday ? 'today' : 'session');
+    if (anyForToday) setPreviewTab('today');
+    else setHasUnseenBlocks(true);
   };
 
   const handleCompleteBlock = async (id: string) => {
@@ -1113,7 +1119,7 @@ function ChatContent() {
         </AnimatePresence>
 
         {/* LEFT COLUMN: Main Chat Assistant Interface */}
-        <div className="flex-1 flex flex-col min-w-0 h-full relative p-4 md:p-6 bg-slate-50 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:24px_24px] overflow-hidden border-r border-slate-200/80">
+        <div className="flex-1 flex flex-col min-w-0 h-full relative p-4 md:p-6 bg-slate-50 bg-[radial-gradient(var(--dot,#e2e8f0)_1px,transparent_1px)] [background-size:24px_24px] overflow-hidden border-r border-slate-200/80">
           
           {/* Ambient background glows around the chat box */}
           <div className="absolute top-[10%] left-[20%] w-[300px] h-[300px] rounded-full bg-blue-100/20 blur-[100px] pointer-events-none z-0" />
@@ -1305,12 +1311,6 @@ function ChatContent() {
                       ) : (
                         /* Assistant Bubble on the Left */
                         <div className="max-w-[92%] md:max-w-[88%] flex gap-3.5 items-start">
-                          {/* Avatar */}
-                          <div className="shrink-0 h-9 w-9 relative">
-                            <Logo className="h-full w-full" />
-                            <span className="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full bg-emerald-500 border-2 border-white animate-pulse" />
-                          </div>
-                          
                           <div className="flex-1 space-y-3">
                             <div className="flex flex-col items-start">
                               <div className="bg-white border border-slate-200/80 text-slate-900 px-5 py-4 rounded-2xl rounded-tl-xs shadow-sm text-sm leading-relaxed whitespace-pre-wrap relative overflow-hidden">
@@ -1632,9 +1632,6 @@ function ChatContent() {
                       exit={{ opacity: 0, y: -4 }}
                       className="flex justify-start py-2 gap-3"
                     >
-                      <div className="shrink-0 h-8.5 w-8.5">
-                        <Logo className="h-full w-full" />
-                      </div>
                       <div className="flex items-center gap-2.5 px-4.5 py-3 bg-white border border-slate-200 rounded-2xl rounded-tl-xs shadow-sm">
                         <div className="flex gap-1">
                           <span className="h-2 w-2 rounded-full bg-blue-500/60 animate-bounce" style={{ animationDelay: '0ms' }} />
@@ -1679,7 +1676,7 @@ function ChatContent() {
           </AnimatePresence>
 
           {/* Sticky Input Bar — pinned to bottom */}
-          <div className="sticky bottom-0 bg-gradient-to-t from-slate-50 via-slate-50 to-slate-50/0 pt-6 pb-4 px-4 md:px-6 z-10">
+          <div className="sticky bottom-0 bg-gradient-to-t from-slate-50 via-slate-50 to-slate-50/0 dark:from-[#0b1220] dark:via-[#0b1220] dark:to-transparent pt-6 pb-4 px-4 md:px-6 z-10">
             <div className="w-full">
               {/* Input Form */}
               <form
@@ -1772,8 +1769,8 @@ function ChatContent() {
                   }`}
                 >
                   New Scheduled
-                  {sessionBlocks.length > 0 && (
-                    <span className="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-blue-500 ring-2 ring-white animate-ping" />
+                  {hasUnseenBlocks && sessionBlocks.length > 0 && (
+                    <span className="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-red-500" role="status" aria-label="New schedule" />
                   )}
                 </button>
               </div>

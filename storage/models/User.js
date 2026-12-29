@@ -25,6 +25,7 @@ const userSchema = new mongoose.Schema(
       default: 'user',
       index: true,
     },
+    readAnnouncements: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Announcement' }],
     onboardingCompleted: {
       type: Boolean,
       default: false,

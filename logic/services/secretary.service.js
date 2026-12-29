@@ -463,4 +463,4 @@ async function respond({ userId, text, conversationId, lastAssistantMessage, pre
   return { ...result, understood: { engine: 'xlmr', intent, confidence, tags, logId } };
 }
 
-module.exports = { respond };
+module.exports = { respond, MIN_CONFIDENCE };

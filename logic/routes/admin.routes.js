@@ -8,6 +8,7 @@ const UserPreference = require('../../storage/models/UserPreference');
 const ChatMessage = require('../../storage/models/ChatMessage');
 const Conversation = require('../../storage/models/Conversation');
 const NluFailure = require('../../storage/models/NluFailure');
+const { MIN_CONFIDENCE } = require('../services/secretary.service');
 const auth = require('../middleware/auth');
 const requireAdmin = require('../middleware/requireAdmin');
 const { sendSuccess, sendError } = require('../utils/response.utils');
@@ -32,6 +33,28 @@ const CORRECT_INTENTS = [
   'create', 'change', 'delete', 'complete', 'view', 'free_time',
   'confirm', 'reject', 'help', 'chat', 'unknown',
 ];
+
+// The messages the model was tested with, newest first, for the admin panel.
+router.get('/nlu-logs', async (req, res, next) => {
+  try {
+    const wrong = { 'correction.intent': { $ne: null } };
+    const unsure = { 'correction.intent': null, confidence: { $lt: MIN_CONFIDENCE } };
+    const filters = { wrong, unsure, all: {} };
+    const filter = Object.hasOwn(filters, req.query.show) ? filters[req.query.show] : wrong;
+    const [items, wrongCount, unsureCount, allCount] = await Promise.all([
+      NluLog.find(filter).sort({ createdAt: -1 }).limit(500).lean(),
+      NluLog.countDocuments(wrong),
+      NluLog.countDocuments(unsure),
+      NluLog.countDocuments(),
+    ]);
+    return sendSuccess(res, 'Messages retrieved', {
+      items,
+      counts: { wrong: wrongCount, unsure: unsureCount, all: allCount },
+    });
+  } catch (error) {
+    next(error);
+  }
+});
 
 // "That's wrong" on a chat reply: what the message really meant.
 router.post('/nlu-logs/:id/correction', async (req, res, next) => {

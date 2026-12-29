@@ -74,7 +74,7 @@ export default function DashboardPage() {
   // Chart data
   const chartData = [
     { name: 'Completed', value: stats.completed, color: '#2563eb' },
-    { name: 'Pending', value: Math.max(0, stats.total - stats.completed), color: '#e2e8f0' }
+    { name: 'Pending', value: Math.max(0, stats.total - stats.completed), color: 'var(--dot, #e2e8f0)' }
   ];
 
   if (loading) {

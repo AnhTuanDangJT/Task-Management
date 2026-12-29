@@ -18,7 +18,7 @@ const MEANINGS = [
 ];
 
 /** Admin only: records that the assistant misunderstood, and what was meant. */
-export default function WrongAnswerButton({ logId }: { logId: string }) {
+export default function WrongAnswerButton({ logId, onSaved }: { logId: string; onSaved?: () => void }) {
   const [open, setOpen] = useState(false);
   const [intent, setIntent] = useState('');
   const [note, setNote] = useState('');
@@ -30,6 +30,7 @@ export default function WrongAnswerButton({ logId }: { logId: string }) {
       await api.post(`/admin/nlu-logs/${logId}/correction`, { intent, note });
       setState('saved');
       setOpen(false);
+      onSaved?.();
     } catch {
       setState('failed');
     }

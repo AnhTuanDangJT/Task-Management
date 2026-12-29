@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { CornerThemeToggle } from "@/components/shared/ThemeToggle";
 import { AuthProvider } from "@/lib/auth";
 import { ToastProvider } from "@/components/shared/ToastProvider";
 
@@ -33,6 +34,9 @@ export const metadata: Metadata = {
   },
 };
 
+// Runs before first paint so a dark page never flashes white.
+const themeScript = `try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -40,9 +44,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full scroll-smooth" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className="min-h-full flex flex-col bg-slate-50 text-slate-900 antialiased">
         <ToastProvider>
           <AuthProvider>{children}</AuthProvider>
+          <CornerThemeToggle />
         </ToastProvider>
       </body>
     </html>
