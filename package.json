@@ -21,6 +21,8 @@
     "ml:failures": "python logic/ml/scripts/summarize_failed_parses.py",
     "ml:failures:export": "python logic/ml/scripts/summarize_failed_parses.py --export",
     "seed:admin": "node scripts/seed-admin.js",
+    "messages:export": "node scripts/export-messages.js",
+    "test:secretary": "node scripts/test-secretary.js",
     "test:slots": "node scripts/test-slot-coverage.js"
   },
   "keywords": [

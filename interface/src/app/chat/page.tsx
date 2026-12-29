@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import DashboardLayout from '@/components/shared/DashboardLayout';
 import ConfirmDialog from '@/components/shared/ConfirmDialog';
+import WrongAnswerButton from '@/components/chat/WrongAnswerButton';
+import { useAuth } from '@/lib/auth';
 import { useToast } from '@/components/shared/ToastProvider';
 import api from '@/lib/api';
 import { formatBlockTime } from '@/lib/schedule';
@@ -361,6 +363,7 @@ function ChatContent() {
   const [isDeletingBlock, setIsDeletingBlock] = useState(false);
   const [undoingTaskId, setUndoingTaskId] = useState<string | null>(null);
   const [inputValue, setInputValue] = useState('');
+  const isAdmin = useAuth().user?.role === 'admin';
   const [isSending, setIsSending] = useState(false);
   const [confirmingScheduleId, setConfirmingScheduleId] = useState<string | null>(null);
   const [confirmingTaskId, setConfirmingTaskId] = useState<string | null>(null);
@@ -1319,6 +1322,9 @@ function ChatContent() {
                               <span className="text-[9px] font-bold text-slate-400 mt-1.5 ml-1.5 uppercase tracking-widest">
                                 Schedule Companion
                               </span>
+                              {isAdmin && msg.parsedIntent?.logId && (
+                                <WrongAnswerButton logId={msg.parsedIntent.logId} />
+                              )}
                             </div>
 
                             {/* Low-confidence confirmation */}

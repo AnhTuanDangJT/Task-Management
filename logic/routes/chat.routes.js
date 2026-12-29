@@ -82,7 +82,9 @@ const confirmTaskSchema = z.object({
 router.post('/message', auth, chatLimiter, async (req, res, next) => {
   try {
     const { content, conversationId } = messageSchema.parse(req.body);
-    const result = await processMessage(req.user.id, content, conversationId);
+    const result = await processMessage(req.user.id, content, conversationId, {
+      isAdmin: req.user.role === 'admin',
+    });
 
     return sendSuccess(res, 'Message processed', {
       assistantMessage: result.assistantMessage,

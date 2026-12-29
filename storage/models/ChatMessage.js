@@ -48,6 +48,11 @@ const chatMessageSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.Mixed,
       default: null,
     },
+    // A question the secretary is waiting on, such as "delete this?".
+    pendingAction: {
+      type: mongoose.Schema.Types.Mixed,
+      default: null,
+    },
     quickActions: {
       type: [mongoose.Schema.Types.Mixed],
       default: [],

@@ -46,6 +46,14 @@ app.use(errorHandler);
 async function start() {
   await connectDB();
 
+  if (process.env.NLU_MODE === 'xlmr') {
+    // Load the model now, so the first message does not wait for it.
+    require('./services/xlmr.service')
+      .start()
+      .then(() => console.log('Language model loaded'))
+      .catch((error) => console.error('Language model failed to load:', error.message));
+  }
+
   const server = app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
   });

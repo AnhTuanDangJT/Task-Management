@@ -1,4 +1,6 @@
 const express = require('express');
+const mongoose = require('mongoose');
+const NluLog = require('../../storage/models/NluLog');
 const User = require('../../storage/models/User');
 const Task = require('../../storage/models/Task');
 const ScheduleBlock = require('../../storage/models/ScheduleBlock');
@@ -26,6 +28,30 @@ router.use(auth);
 router.use(requireAdmin);
 
 // GET /api/admin/stats
+const CORRECT_INTENTS = [
+  'create', 'change', 'delete', 'complete', 'view', 'free_time',
+  'confirm', 'reject', 'help', 'chat', 'unknown',
+];
+
+// "That's wrong" on a chat reply: what the message really meant.
+router.post('/nlu-logs/:id/correction', async (req, res, next) => {
+  try {
+    const { intent, note = '' } = req.body || {};
+    if (!CORRECT_INTENTS.includes(intent) || !mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return sendError(res, 'Invalid correction', 'Choose what the message meant', 400);
+    }
+    const log = await NluLog.findByIdAndUpdate(
+      req.params.id,
+      { correction: { intent, note: String(note).slice(0, 500), at: new Date() } },
+      { new: true }
+    );
+    if (!log) return sendError(res, 'Not found', 'That message was not saved', 404);
+    return sendSuccess(res, 'Correction saved', { correction: log.correction });
+  } catch (error) {
+    next(error);
+  }
+});
+
 router.get('/stats', async (req, res, next) => {
   try {
     const [

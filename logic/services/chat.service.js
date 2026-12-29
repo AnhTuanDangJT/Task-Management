@@ -17,6 +17,7 @@ const { isDeadlineDayEvent } = require('./parser.service');
 const { buildCapabilitiesReply, buildHowToReply, buildTaskFormatHint } = require('./help-content.service');
 const { parseScheduleConfirmation } = require('./schedule-confirmation.service');
 const { logNluFailure } = require('./nlu-failure-log.service');
+const secretary = require('./secretary.service');
 const {
   loadConversationContext,
   applyConversationContext,
@@ -93,7 +94,7 @@ async function deleteConversation(userId, conversationId) {
   return conversation;
 }
 
-async function processMessage(userId, content, conversationId) {
+async function processMessage(userId, content, conversationId, options = {}) {
   const conversation = await getConversation(userId, conversationId);
 
   const preferences = await UserPreference.getOrCreate(userId);
@@ -116,6 +117,14 @@ async function processMessage(userId, content, conversationId) {
   } else {
     conversation.updatedAt = new Date();
     await conversation.save();
+  }
+
+  if (process.env.NLU_MODE === 'xlmr') {
+    return processWithSecretary(userId, content, conversation, {
+      preferences,
+      lastAssistantMessage: conversationContext.lastAssistantMessage,
+      isAdmin: options.isAdmin,
+    });
   }
 
   const nluContext = {
@@ -274,6 +283,49 @@ async function processMessage(userId, content, conversationId) {
     parsedIntent: parsed,
     actionTaken,
     quickActions,
+    conversation,
+  };
+}
+
+async function processWithSecretary(userId, content, conversation, context) {
+  let result;
+  try {
+    result = await secretary.respond({
+      userId,
+      text: content,
+      conversationId: conversation._id,
+      ...context,
+    });
+  } catch (error) {
+    console.error('[secretary]', error);
+    result = { content: "Sorry, something went wrong and I couldn't handle that. Please try again." };
+  }
+
+  const assistantMessage = await ChatMessage.create({
+    userId,
+    conversationId: conversation._id,
+    role: 'assistant',
+    content: result.content,
+    parsedIntent: result.understood || null,
+    actionTaken: result.action || null,
+    taskId: result.taskId || null,
+    pendingAction: result.pending || null,
+    quickActions: result.quickActions || [],
+  });
+
+  return {
+    assistantMessage,
+    task: result.task || null,
+    tasks: [],
+    scheduleBlocks: result.blocks || [],
+    suggestedSlots: [],
+    warning: null,
+    needsConfirmation: false,
+    pendingScheduleConfirmation: false,
+    pendingSchedule: null,
+    parsedIntent: result.understood || null,
+    actionTaken: result.action || null,
+    quickActions: result.quickActions || [],
     conversation,
   };
 }

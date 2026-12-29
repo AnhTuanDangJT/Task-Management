@@ -1,3 +1,4 @@
+process.env.NLU_MODE = process.env.NLU_MODE || 'hybrid'; // this test is for the old engine
 require('dotenv').config();
 
 const { MongoMemoryServer } = require('mongodb-memory-server');

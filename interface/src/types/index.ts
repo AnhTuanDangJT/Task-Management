@@ -113,6 +113,7 @@ export interface ChatMessage {
     deadlineTime?: string;
     actionTaken?: string;
     taskTitle?: string;
+    logId?: string | null;
     duration?: number;
     deadline?: string;
   } | null;
