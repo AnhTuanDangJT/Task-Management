@@ -38,6 +38,7 @@ import {
 import { motion, AnimatePresence } from 'framer-motion';
 import { formatDistanceToNow } from 'date-fns';
 import { Conversation } from '@/types';
+import Logo from '@/components/shared/Logo';
 
 const SUGGESTIONS = [
   { label: "Plan my study week", icon: BookOpen },
@@ -1132,8 +1133,8 @@ function ChatContent() {
                 {showConvSidebar ? <PanelLeftClose className="h-4 w-4" /> : <PanelLeft className="h-4 w-4" />}
               </button>
               <div className="relative shrink-0">
-                <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-bold text-sm shadow-md shadow-blue-500/20 border border-blue-400/10">
-                  SR
+                <div className="h-9 w-9">
+                  <Logo className="h-full w-full" />
                 </div>
                 <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-emerald-500 border-2 border-white animate-pulse" />
               </div>
@@ -1305,8 +1306,8 @@ function ChatContent() {
                         /* Assistant Bubble on the Left */
                         <div className="max-w-[92%] md:max-w-[88%] flex gap-3.5 items-start">
                           {/* Avatar */}
-                          <div className="shrink-0 h-9 w-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/20 flex items-center justify-center text-xs font-bold font-sans border border-blue-400/10 relative">
-                            SR
+                          <div className="shrink-0 h-9 w-9 relative">
+                            <Logo className="h-full w-full" />
                             <span className="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full bg-emerald-500 border-2 border-white animate-pulse" />
                           </div>
                           
@@ -1631,8 +1632,8 @@ function ChatContent() {
                       exit={{ opacity: 0, y: -4 }}
                       className="flex justify-start py-2 gap-3"
                     >
-                      <div className="shrink-0 h-8.5 w-8.5 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/20 flex items-center justify-center text-xs font-bold font-sans border border-blue-400/10">
-                        SR
+                      <div className="shrink-0 h-8.5 w-8.5">
+                        <Logo className="h-full w-full" />
                       </div>
                       <div className="flex items-center gap-2.5 px-4.5 py-3 bg-white border border-slate-200 rounded-2xl rounded-tl-xs shadow-sm">
                         <div className="flex gap-1">

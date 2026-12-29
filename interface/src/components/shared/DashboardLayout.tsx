@@ -19,6 +19,7 @@ import {
   Shield
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import Logo from '@/components/shared/Logo';
 
 const DESKTOP_NAV_ITEMS = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
@@ -71,8 +72,8 @@ export default function DashboardLayout({ children, noPadding = false }: { child
         {/* Brand area */}
         <div className="flex items-center justify-center h-16 border-b border-white/5">
           <Link href="/dashboard" className="flex items-center gap-2.5 overflow-hidden">
-            <div className="h-9 w-9 shrink-0 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-extrabold text-sm shadow-md">
-              SR
+            <div className="h-9 w-9 shrink-0">
+              <Logo className="h-full w-full" />
             </div>
             <AnimatePresence>
               {sidebarExpanded && (
@@ -265,8 +266,8 @@ export default function DashboardLayout({ children, noPadding = false }: { child
         {/* Mobile Top Bar */}
         <header className="md:hidden flex items-center justify-between h-14 px-4 bg-slate-900 sticky top-0 z-40">
           <Link href="/dashboard" className="flex items-center gap-2.5">
-            <div className="h-8 w-8 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-extrabold text-xs shadow-md">
-              SR
+            <div className="h-8 w-8">
+              <Logo className="h-full w-full" />
             </div>
             <span className="font-sans font-bold text-sm text-white">Schedule Resp.</span>
           </Link>

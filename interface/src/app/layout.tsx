@@ -31,9 +31,6 @@ export const metadata: Metadata = {
     description:
       "Chat or create tasks manually — get a schedule that respects your hours and deadlines.",
   },
-  icons: {
-    icon: "/favicon.ico",
-  },
 };
 
 export default function RootLayout({

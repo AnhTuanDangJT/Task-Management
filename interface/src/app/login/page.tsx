@@ -6,6 +6,7 @@ import { useForm } from 'react-hook-form';
 import { useAuth } from '@/lib/auth';
 import { Eye, EyeOff, Loader2, Smile, ArrowLeft } from 'lucide-react';
 import { motion } from 'framer-motion';
+import Logo from '@/components/shared/Logo';
 
 export default function LoginPage() {
   const { login } = useAuth();
@@ -50,8 +51,8 @@ export default function LoginPage() {
       </div>
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10 text-center space-y-4">
-        <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-extrabold text-xl shadow-sm mx-auto">
-          SR
+        <div className="h-12 w-12 mx-auto">
+          <Logo className="h-full w-full" />
         </div>
         <h2 className="font-sans text-3xl font-extrabold tracking-tight text-slate-900">
           Welcome back

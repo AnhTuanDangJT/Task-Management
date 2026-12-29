@@ -25,6 +25,7 @@ import {
   Shield,
   Bell
 } from 'lucide-react';
+import Logo from '@/components/shared/Logo';
 
 /* ─── Constants ─── */
 const SUGGESTIONS = [
@@ -373,7 +374,7 @@ export default function LandingPage() {
           ──────────────────────────────────────────────────── */}
       <header className="relative z-10 max-w-7xl mx-auto w-full px-6 h-18 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 select-none">
-          <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-bold text-sm shadow-md">SR</div>
+          <div className="h-9 w-9"><Logo className="h-full w-full" /></div>
           <div>
             <h1 className="font-sans font-bold text-sm leading-tight tracking-tight text-slate-900">Schedule Responsibility</h1>
             <p className="text-[9px] text-blue-600 font-sans tracking-[0.2em] uppercase font-semibold">AI-Powered Planner</p>
@@ -485,8 +486,8 @@ export default function LandingPage() {
                   <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
                     className="flex gap-3">
                     <div className={`shrink-0 h-7 w-7 rounded-lg flex items-center justify-center text-[10px] font-bold ${
-                      isUser ? 'bg-slate-800 text-white' : 'bg-gradient-to-br from-blue-600 to-indigo-600 text-white'
-                    }`}>{isUser ? 'You' : 'SR'}</div>
+                      isUser ? 'bg-slate-800 text-white' : ''
+                    }`}>{isUser ? 'You' : <Logo className="h-full w-full" />}</div>
                     <div className="flex-1 min-w-0 space-y-2.5">
                       <p className={`text-[11px] font-semibold ${isUser ? 'text-slate-800' : 'text-blue-700'}`}>
                         {isUser ? 'You' : 'Schedule Companion'}
@@ -546,7 +547,7 @@ export default function LandingPage() {
 
               {isSending && (
                 <div className="flex gap-3">
-                  <div className="shrink-0 h-7 w-7 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white text-[10px] font-bold">SR</div>
+                  <div className="shrink-0 h-7 w-7"><Logo className="h-full w-full" /></div>
                   <div className="flex items-center gap-2 px-3.5 py-2.5 bg-slate-100 border border-slate-200 rounded-xl">
                     <div className="flex gap-1">
                       <span className="h-1.5 w-1.5 rounded-full bg-blue-600/60 animate-bounce" style={{ animationDelay: '0ms' }} />
@@ -616,7 +617,7 @@ export default function LandingPage() {
                 </div>
                 {/* AI bubble */}
                 <div className="flex gap-2.5">
-                  <div className="shrink-0 h-6 w-6 rounded-md bg-blue-600 text-white flex items-center justify-center text-[9px] font-bold mt-0.5">SR</div>
+                  <div className="shrink-0 h-6 w-6 mt-0.5"><Logo className="h-full w-full" /></div>
                   <div className="bg-blue-600 text-white p-3.5 rounded-2xl rounded-tl-sm shadow-sm leading-relaxed">
                     {preview.aiMsg}
                   </div>
@@ -840,8 +841,8 @@ export default function LandingPage() {
 
                   {/* Pulsing Center Core */}
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 flex items-center justify-center">
-                    <div className="w-24 h-24 rounded-full bg-gradient-to-br from-blue-600 via-indigo-600 to-violet-600 flex items-center justify-center shadow-lg text-white font-sans font-bold text-xl border-[4px] border-white relative select-none">
-                      SR
+                    <div className="w-24 h-24 rounded-full flex items-center justify-center relative select-none">
+                      <Logo className="h-full w-full" />
                       {/* Ambient ripples */}
                       <div className="absolute -inset-3 rounded-full bg-blue-500/20 blur-sm animate-pulse" />
                       <div className="absolute inset-0 rounded-full bg-blue-600/30 animate-ping opacity-75 pointer-events-none" />
@@ -960,7 +961,7 @@ export default function LandingPage() {
       <footer className="border-t border-slate-200 bg-slate-50 py-8 relative z-10">
         <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <div className="flex items-center gap-2">
-            <div className="h-6 w-6 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white font-sans font-bold text-[9px]">SR</div>
+            <div className="h-6 w-6"><Logo className="h-full w-full" /></div>
             <span className="font-semibold text-slate-900">Schedule Responsibility</span>
           </div>
           <div className="flex items-center gap-4">
