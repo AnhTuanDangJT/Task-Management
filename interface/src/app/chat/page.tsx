@@ -616,6 +616,20 @@ function ChatContent() {
             String(msg.pendingSchedule?.taskId || '') === String(taskId) ||
             msg.tasks?.some((t) => t._id === taskId))
       );
+
+      // An older card can outlive its task's first version. Undo deletes, so
+      // refuse once the task has been moved, renamed, completed or otherwise changed.
+      const card =
+        sourceMsg?.tasks?.find((t) => t._id === taskId) ||
+        (sourceMsg?.task?._id === taskId ? sourceMsg.task : undefined);
+      if (card) {
+        const current = (await api.get(`/tasks/${taskId}`)).data.data.task;
+        const fields = ['title', 'deadlineDate', 'deadlineTime', 'estimatedMinutes', 'priority', 'status'] as const;
+        if (fields.some((f) => (current[f] ?? null) !== (card[f] ?? null))) {
+          toastError('Not undone', 'This task has changed since it was added, so it was kept.');
+          return;
+        }
+      }
       const messageId = sourceMsg ? getConfirmMessageId(sourceMsg) : undefined;
       const hasPendingProposal =
         !!sourceMsg &&
