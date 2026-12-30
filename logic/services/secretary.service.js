@@ -12,6 +12,7 @@ const { understand } = require('./xlmr.service');
 const { findFreeSlots } = require('./scheduler.service');
 const { getTodayInTimezone } = require('../utils/date.utils');
 const when = require('./when.service');
+const { findTwoRequests } = require('./split.service');
 
 const MIN_CONFIDENCE = 0.5; // below this, say "I didn't catch that"
 const SURE_ENOUGH = 0.75; // below this, ask before adding a task
@@ -229,7 +230,7 @@ async function carryOut(userId, pending) {
 
 // ---------- one handler per intent ----------
 
-async function handleCreate({ userId, tags, text, today, now, confidence }) {
+function draftFrom(tags, text, today, now) {
   const draft = {
     title: tags.task || tags.new_task,
     date: when.parseDate(tags.date, today),
@@ -238,13 +239,18 @@ async function handleCreate({ userId, tags, text, today, now, confidence }) {
     priority: tags.priority ? priorityOf(tags.priority) : undefined,
     repeat: tags.repeat,
   };
-  if (!draft.title) {
-    return ask('What should I call it?', { type: 'need_title', draft });
-  }
-  draft.title = draft.title.charAt(0).toUpperCase() + draft.title.slice(1);
+  if (draft.title) draft.title = draft.title.charAt(0).toUpperCase() + draft.title.slice(1);
   // "at 5pm" with no day means the next 5pm.
   if (draft.time && !tags.date) {
     draft.date = draft.time > now ? today : when.addISO(today, 1);
+  }
+  return draft;
+}
+
+async function handleCreate({ userId, tags, text, today, now, confidence }) {
+  const draft = draftFrom(tags, text, today, now);
+  if (!draft.title) {
+    return ask('What should I call it?', { type: 'need_title', draft });
   }
   if (tags.date && !draft.date) {
     return ask(`I couldn't work out the date from '${tags.date}'. Which day do you mean?`, { type: 'need_date', draft });
@@ -257,6 +263,32 @@ async function handleCreate({ userId, tags, text, today, now, confidence }) {
     );
   }
   return addTask(userId, draft);
+}
+
+/** Two new tasks in one message: always asked about first, so a wrong split does no harm. */
+function proposeTwo([first, second], { today, now }) {
+  // "tomorrow gym at 6 and dinner at 8": the second is on the same day.
+  const secondTags = second.tags.date || !first.tags.date
+    ? second.tags
+    : { ...second.tags, date: first.tags.date };
+  const parts = [[first.tags, first.text], [secondTags, second.text]];
+  const drafts = parts.map(([tags, text]) => draftFrom(tags, text, today, now));
+  if (parts.some(([tags], i) => tags.date && !drafts[i].date)) {
+    return reply("I couldn't work out one of the dates. Please send the two tasks one at a time.");
+  }
+  const list = drafts.map((d) => `'${d.title}' (${whenLabel(d.date, d.time)})`).join(' and ');
+  return ask(`Should I add ${list}?`, { type: 'confirm', op: 'create_many', drafts }, YES_NO);
+}
+
+async function addMany(userId, drafts) {
+  const added = [];
+  for (const draft of drafts) added.push(await addTask(userId, draft));
+  return reply(added.map((r) => r.content).join('\n'), {
+    tasks: added.map((r) => r.task),
+    blocks: added.flatMap((r) => r.blocks || []),
+    taskId: added[added.length - 1].taskId,
+    action: 'create_task',
+  });
 }
 
 async function handleTarget(op, { userId, tags, text, today, lastTaskId }) {
@@ -375,6 +407,7 @@ async function answerPending(pending, ctx) {
 
   if (pending.type === 'confirm') {
     if (plain === 'yes' || (intent === 'confirm' && confidence >= SURE_ENOUGH)) {
+      if (pending.op === 'create_many') return addMany(userId, pending.drafts);
       return pending.op === 'create' ? addTask(userId, pending.draft) : carryOut(userId, pending);
     }
     if (saysNo) return reply("Okay, I didn't change anything.");
@@ -439,6 +472,12 @@ async function respond({ userId, text, conversationId, lastAssistantMessage, pre
   };
 
   let result = pending ? await answerPending(pending, ctx) : null;
+  if (!result) {
+    const two = await findTwoRequests(text, understand, MIN_CONFIDENCE);
+    if (two?.kind === 'two') result = proposeTwo(two.parts, ctx);
+    else if (two?.kind === 'mixed') result = reply('One thing at a time, please. Which should I do first?');
+    else if (two?.kind === 'too_many') result = reply('I can add two tasks at a time. Please send the rest separately.');
+  }
   if (!result) {
     const sure = confidence >= MIN_CONFIDENCE;
     result = await (sure ? HANDLERS[intent] : HANDLERS.unknown)(ctx);

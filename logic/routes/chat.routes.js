@@ -1,7 +1,6 @@
 const express = require('express');
 const { z } = require('zod');
 const auth = require('../middleware/auth');
-const { chatLimiter } = require('../middleware/rateLimit');
 const {
   processMessage,
   confirmScheduleProposal,
@@ -79,7 +78,7 @@ const confirmTaskSchema = z.object({
   userMessage: z.string().trim().max(200).optional(),
 });
 
-router.post('/message', auth, chatLimiter, async (req, res, next) => {
+router.post('/message', auth, async (req, res, next) => {
   try {
     const { content, conversationId } = messageSchema.parse(req.body);
     const result = await processMessage(req.user.id, content, conversationId, {
@@ -109,7 +108,7 @@ router.post('/message', auth, chatLimiter, async (req, res, next) => {
   }
 });
 
-router.post('/confirm-schedule', auth, chatLimiter, async (req, res, next) => {
+router.post('/confirm-schedule', auth, async (req, res, next) => {
   try {
     const { conversationId, messageId, action, slotIndex, deleteTask, userMessage } =
       confirmScheduleSchema.parse(req.body);
@@ -148,7 +147,7 @@ router.post('/confirm-schedule', auth, chatLimiter, async (req, res, next) => {
   }
 });
 
-router.post('/confirm-task', auth, chatLimiter, async (req, res, next) => {
+router.post('/confirm-task', auth, async (req, res, next) => {
   try {
     const { conversationId, messageId, action, taskIds, userMessage } =
       confirmTaskSchema.parse(req.body);

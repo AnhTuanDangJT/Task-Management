@@ -12,16 +12,4 @@ const authLimiter = rateLimit({
   legacyHeaders: false,
 });
 
-const chatLimiter = rateLimit({
-  windowMs: 15 * 60 * 1000,
-  max: 30,
-  message: {
-    success: false,
-    message: 'Too many chat requests',
-    error: 'Please try again after 15 minutes',
-  },
-  standardHeaders: true,
-  legacyHeaders: false,
-});
-
-module.exports = { authLimiter, chatLimiter };
+module.exports = { authLimiter };

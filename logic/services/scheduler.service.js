@@ -320,6 +320,8 @@ async function findFreeSlots({
     });
 
     for (const block of existing) {
+      // A task with a day but no time takes no particular hours.
+      if (!block.startTime) continue;
       const blockStart = parseTimeString(block.startTime);
       const blockEnd = block.endTime
         ? parseTimeString(block.endTime)

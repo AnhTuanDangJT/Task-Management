@@ -100,6 +100,30 @@ async function testChat() {
   await say('yes');
   assert.strictEqual((await gym()).deadlineTime, '15:00');
 
+  // Two tasks in one message: asked about first, then both added.
+  const count = () => Task.countDocuments({ userId });
+  let had = await count();
+  const two = await say('pop in a call with grandma friday 6pm and also a haircut saturday at noon');
+  assert.match(two.assistantMessage.content, /^Should I add .* and /);
+  assert.strictEqual(await count(), had, 'nothing added before yes');
+  await say('yes');
+  assert.strictEqual(await count(), had + 2, 'both added after yes');
+
+  had = await count();
+  const mixed = await say('scrap the haircut and jot down water the plants tmrw at 8pm');
+  assert.match(mixed.assistantMessage.content, /One thing at a time/);
+  assert.strictEqual(await count(), had, 'a mix changes nothing');
+
+  for (const whole of ['lunch with Tom and Anna friday at 1pm', 'gym every monday and wednesday at 7am']) {
+    const one = await say(whole);
+    assert.doesNotMatch(one.assistantMessage.content, / and '|One thing at a time|two tasks at a time/, whole);
+  }
+
+  // A booking with a day but no time must not break the search for free time.
+  await say('submit the report next tuesday');
+  const gap = await say('find me a 90 min gap next week for studying');
+  assert.match(gap.assistantMessage.content, /^Free for /);
+
   await say('how can you help me');
   await say('thank you bro');
 

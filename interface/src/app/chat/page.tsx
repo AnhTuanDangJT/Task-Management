@@ -277,6 +277,11 @@ function clearProposalForTask(msg: ChatMessage, taskId: string): ChatMessage {
   });
 }
 
+/** Undo deletes the task, so it is offered only when the reply did not change an existing one. */
+function canUndo(msg: ChatMessage): boolean {
+  return msg.actionTaken !== 'reschedule_task' && msg.actionTaken !== 'complete_task';
+}
+
 function hasSuggestedTask(msg: ChatMessage): boolean {
   return Boolean(msg.task || msg.tasks?.length);
 }
@@ -1304,9 +1309,6 @@ function ChatContent() {
                           <div className="bg-blue-600 text-white px-5 py-3.5 rounded-2xl rounded-tr-xs shadow-md text-sm leading-relaxed whitespace-pre-wrap font-normal hover:shadow-lg transition-all duration-200">
                             {msg.content}
                           </div>
-                          <span className="text-[9px] font-bold text-slate-400 mt-1.5 mr-1.5 uppercase tracking-widest">
-                            You
-                          </span>
                         </div>
                       ) : (
                         /* Assistant Bubble on the Left */
@@ -1320,9 +1322,6 @@ function ChatContent() {
                                   {msg.content}
                                 </div>
                               </div>
-                              <span className="text-[9px] font-bold text-slate-400 mt-1.5 ml-1.5 uppercase tracking-widest">
-                                Schedule Companion
-                              </span>
                               {isAdmin && msg.parsedIntent?.logId && (
                                 <WrongAnswerButton logId={msg.parsedIntent.logId} />
                               )}
@@ -1576,15 +1575,17 @@ function ChatContent() {
                                       >
                                         <Pencil className="h-3 w-3" /> Edit task
                                       </Link>
-                                      <button
-                                        type="button"
-                                        disabled={undoingTaskId === msg.task._id}
-                                        onClick={() => handleUndoTask(msg.task!._id)}
-                                        className="inline-flex items-center gap-1.5 rounded-full border border-slate-700 bg-slate-950 px-3 py-1.5 text-[10px] font-semibold text-slate-200 hover:border-red-500/40 hover:text-white disabled:opacity-50 cursor-pointer"
-                                      >
-                                        <Undo2 className="h-3 w-3" />
-                                        {undoingTaskId === msg.task._id ? 'Undoing…' : 'Undo create'}
-                                      </button>
+                                      {canUndo(msg) && (
+                                        <button
+                                          type="button"
+                                          disabled={undoingTaskId === msg.task._id}
+                                          onClick={() => handleUndoTask(msg.task!._id)}
+                                          className="inline-flex items-center gap-1.5 rounded-full border border-slate-700 bg-slate-950 px-3 py-1.5 text-[10px] font-semibold text-slate-200 hover:border-red-500/40 hover:text-white disabled:opacity-50 cursor-pointer"
+                                        >
+                                          <Undo2 className="h-3 w-3" />
+                                          {undoingTaskId === msg.task._id ? 'Undoing…' : 'Undo create'}
+                                        </button>
+                                      )}
                                     </div>
                                   </div>
                                 )}

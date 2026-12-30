@@ -316,7 +316,7 @@ async function processWithSecretary(userId, content, conversation, context) {
   return {
     assistantMessage,
     task: result.task || null,
-    tasks: [],
+    tasks: result.tasks || [],
     scheduleBlocks: result.blocks || [],
     suggestedSlots: [],
     warning: null,
