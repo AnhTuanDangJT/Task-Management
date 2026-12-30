@@ -20,6 +20,8 @@
     "ml:evaluate": "python logic/ml/evaluate.py",
     "ml:failures": "python logic/ml/scripts/summarize_failed_parses.py",
     "ml:failures:export": "python logic/ml/scripts/summarize_failed_parses.py --export",
+    "control": "node control/server.js",
+    "control:setup": "node control/setup.js",
     "seed:admin": "node scripts/seed-admin.js",
     "messages:export": "node scripts/export-messages.js",
     "test:secretary": "node scripts/test-secretary.js",

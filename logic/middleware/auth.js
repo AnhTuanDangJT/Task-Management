@@ -22,6 +22,10 @@ async function auth(req, res, next) {
       return sendError(res, 'Authentication failed', 'User not found', 401);
     }
 
+    if ((decoded.v || 0) !== (user.sessionVersion || 0)) {
+      return sendError(res, 'Authentication failed', 'Please log in again', 401);
+    }
+
     req.user = {
       id: user._id.toString(),
       email: user.email,

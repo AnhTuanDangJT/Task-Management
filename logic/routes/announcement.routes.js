@@ -3,6 +3,7 @@ const mongoose = require('mongoose');
 const Announcement = require('../../storage/models/Announcement');
 const User = require('../../storage/models/User');
 const auth = require('../middleware/auth');
+const { logAdminAction } = require('../services/admin-log.service');
 const requireAdmin = require('../middleware/requireAdmin');
 const { sendSuccess, sendError } = require('../utils/response.utils');
 
@@ -45,6 +46,7 @@ router.post('/', requireAdmin, async (req, res, next) => {
       return sendError(res, 'Invalid announcement', 'Write a title (up to 120 characters) and a message (up to 4000)', 400);
     }
     const announcement = await Announcement.create({ title, body });
+    await logAdminAction(req, req.user, 'Published an announcement', title);
     return sendSuccess(res, 'Announcement published', { announcement });
   } catch (error) {
     next(error);
@@ -56,6 +58,7 @@ router.delete('/:id', requireAdmin, async (req, res, next) => {
     const found = mongoose.Types.ObjectId.isValid(req.params.id)
       && (await Announcement.findByIdAndDelete(req.params.id));
     if (!found) return sendError(res, 'Not found', 'No such announcement', 404);
+    await logAdminAction(req, req.user, 'Deleted an announcement', found.title);
     return sendSuccess(res, 'Announcement deleted', {});
   } catch (error) {
     next(error);

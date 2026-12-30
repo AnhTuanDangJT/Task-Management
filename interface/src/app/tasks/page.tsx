@@ -581,7 +581,7 @@ function TasksPageContent() {
                         setFormData((prev) => ({ ...prev, description: e.target.value }))
                       }
                       rows={2}
-                      className="mt-1 block w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none bg-slate-50/50 focus:bg-white"
+                      className="mt-1 block w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:border-blue-500 focus:outline-none bg-slate-50/50 focus:bg-white resize-y"
                       placeholder="Optional notes or details..."
                     />
                   </div>

@@ -9,6 +9,7 @@ import DashboardLayout from '@/components/shared/DashboardLayout';
 import ConfirmDialog from '@/components/shared/ConfirmDialog';
 import WrongAnswerButton from '@/components/chat/WrongAnswerButton';
 import AnnouncementsTab from './AnnouncementsTab';
+import ActivityTab from './ActivityTab';
 
 interface UserData {
   _id: string;
@@ -78,7 +79,7 @@ export default function AdminPage() {
   const { success, error } = useToast();
   const isAdmin = user?.role === 'admin';
 
-  const [view, setView] = useState<'messages' | 'users' | 'news'>('messages');
+  const [view, setView] = useState<'messages' | 'users' | 'news' | 'activity'>('messages');
   const [stats, setStats] = useState<AdminStats | null>(null);
   const [users, setUsers] = useState<UserData[]>([]);
   const [messages, setMessages] = useState<MessageLog[]>([]);
@@ -210,7 +211,7 @@ export default function AdminPage() {
           </button>
         </header>
 
-        <nav className="flex gap-2" aria-label="Admin sections">
+        <nav className="flex flex-wrap gap-2" aria-label="Admin sections">
           <button type="button" onClick={() => setView('messages')} aria-pressed={view === 'messages'} className={pill(view === 'messages')}>
             Messages
           </button>
@@ -220,9 +221,14 @@ export default function AdminPage() {
           <button type="button" onClick={() => setView('news')} aria-pressed={view === 'news'} className={pill(view === 'news')}>
             Announcements
           </button>
+          <button type="button" onClick={() => setView('activity')} aria-pressed={view === 'activity'} className={pill(view === 'activity')}>
+            Activity
+          </button>
         </nav>
 
-        {view === 'news' ? (
+        {view === 'activity' ? (
+          <ActivityTab />
+        ) : view === 'news' ? (
           <AnnouncementsTab />
         ) : view === 'messages' ? (
           <section className={panel}>

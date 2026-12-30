@@ -1,3 +1,4 @@
+import MaintenanceScreen from '@/components/shared/MaintenanceScreen';
 import type { Metadata } from "next";
 import "./globals.css";
 import { CornerThemeToggle } from "@/components/shared/ThemeToggle";
@@ -51,6 +52,7 @@ export default function RootLayout({
         <ToastProvider>
           <AuthProvider>{children}</AuthProvider>
           <CornerThemeToggle />
+        <MaintenanceScreen />
         </ToastProvider>
       </body>
     </html>

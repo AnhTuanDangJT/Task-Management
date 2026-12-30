@@ -26,6 +26,8 @@ const userSchema = new mongoose.Schema(
       index: true,
     },
     readAnnouncements: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Announcement' }],
+    // Raised when the password or email changes, which signs out every older login.
+    sessionVersion: { type: Number, default: 0 },
     onboardingCompleted: {
       type: Boolean,
       default: false,

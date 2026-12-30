@@ -6,6 +6,7 @@ const helmet = require('helmet');
 const connectDB = require('../storage/db');
 const errorHandler = require('./middleware/errorHandler');
 const { sendError } = require('./utils/response.utils');
+const { isInMaintenance, maintenanceGate } = require('./middleware/maintenance');
 
 const authRoutes = require('./routes/auth.routes');
 const preferenceRoutes = require('./routes/preference.routes');
@@ -27,9 +28,19 @@ app.use(
 );
 app.use(express.json());
 
-app.get('/api/health', (_req, res) => {
-  res.json({ success: true, message: 'Schedule Responsibility API is running' });
+app.get('/api/health', async (_req, res, next) => {
+  try {
+    res.json({
+      success: true,
+      message: 'Schedule Responsibility API is running',
+      maintenance: await isInMaintenance(),
+    });
+  } catch (error) {
+    next(error);
+  }
 });
+
+app.use('/api', maintenanceGate);
 
 app.use('/api/auth', authRoutes);
 app.use('/api/preferences', preferenceRoutes);

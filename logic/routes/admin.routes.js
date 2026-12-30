@@ -4,12 +4,12 @@ const NluLog = require('../../storage/models/NluLog');
 const User = require('../../storage/models/User');
 const Task = require('../../storage/models/Task');
 const ScheduleBlock = require('../../storage/models/ScheduleBlock');
-const UserPreference = require('../../storage/models/UserPreference');
-const ChatMessage = require('../../storage/models/ChatMessage');
-const Conversation = require('../../storage/models/Conversation');
 const NluFailure = require('../../storage/models/NluFailure');
 const { MIN_CONFIDENCE } = require('../services/secretary.service');
 const auth = require('../middleware/auth');
+const { deleteUserAndData } = require('../services/delete-user.service');
+const AdminAction = require('../../storage/models/AdminAction');
+const { logAdminAction } = require('../services/admin-log.service');
 const requireAdmin = require('../middleware/requireAdmin');
 const { sendSuccess, sendError } = require('../utils/response.utils');
 const {
@@ -51,6 +51,16 @@ router.get('/nlu-logs', async (req, res, next) => {
       items,
       counts: { wrong: wrongCount, unsure: unsureCount, all: allCount },
     });
+  } catch (error) {
+    next(error);
+  }
+});
+
+// The newest admin actions. There is deliberately no route that changes or removes them.
+router.get('/actions', async (req, res, next) => {
+  try {
+    const items = await AdminAction.find().sort({ createdAt: -1 }).limit(200).lean();
+    return sendSuccess(res, 'Activity retrieved', { items });
   } catch (error) {
     next(error);
   }
@@ -267,6 +277,7 @@ router.put('/users/:id/role', async (req, res, next) => {
       return sendError(res, 'User not found', 'User not found', 404);
     }
 
+    await logAdminAction(req, req.user, role === 'admin' ? 'Made an admin' : 'Removed an admin', user.email);
     return sendSuccess(res, 'User role updated', { user });
   } catch (error) {
     next(error);
@@ -281,19 +292,12 @@ router.delete('/users/:id', async (req, res, next) => {
       return sendError(res, 'Forbidden', 'You cannot delete your own admin account', 403);
     }
 
-    const user = await User.findByIdAndDelete(req.params.id);
+    const user = await deleteUserAndData(req.params.id);
     if (!user) {
       return sendError(res, 'User not found', 'User not found', 404);
     }
 
-    // Cascade delete associated data
-    await Task.deleteMany({ userId: req.params.id });
-    await ScheduleBlock.deleteMany({ userId: req.params.id });
-    await UserPreference.deleteMany({ userId: req.params.id });
-    await ChatMessage.deleteMany({ userId: req.params.id });
-    await Conversation.deleteMany({ userId: req.params.id });
-    await NluFailure.deleteMany({ userId: req.params.id });
-
+    await logAdminAction(req, req.user, 'Deleted an account', user.email);
     return sendSuccess(res, 'User and associated data deleted', { user });
   } catch (error) {
     next(error);

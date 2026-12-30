@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site control</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="message" role="alert" hidden></p>
+
+  <main id="gate" class="gate">
+    <h1>Site control</h1>
+    <p class="hint">Emergency controls for Schedule Responsibility.</p>
+    <form id="login">
+      <label for="code">6-digit code from Microsoft Authenticator</label>
+      <input id="code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="12" required autofocus>
+      <button type="submit" class="big">Open controls</button>
+    </form>
+    <p class="hint">No phone? Type one of your backup codes.</p>
+  </main>
+
+  <main id="panel" hidden>
+    <header>
+      <h1>Site control</h1>
+      <div class="buttons">
+        <span id="timeLeft" class="hint"></span>
+        <button type="button" id="logout" class="quiet">Close</button>
+      </div>
+    </header>
+
+    <div class="emergency">
+      <section class="card">
+        <h2>Admin</h2>
+        <p id="adminState" class="state"></p>
+        <p id="adminHelp" class="hint"></p>
+        <button type="button" id="freeze" class="big"></button>
+      </section>
+      <section class="card">
+        <h2>Website</h2>
+        <p id="siteState" class="state"></p>
+        <p id="siteHelp" class="hint"></p>
+        <button type="button" id="maintenance" class="big"></button>
+      </section>
+    </div>
+
+    <section class="row">
+      <div>
+        <h2>Logins</h2>
+        <p class="hint">Ends every login. Everyone has to sign in again.</p>
+      </div>
+      <button type="button" id="signout" class="outline">Sign everyone out</button>
+    </section>
+
+    <section>
+      <h2>Users</h2>
+      <ul id="users"></ul>
+    </section>
+
+    <section>
+      <h2>Recent activity</h2>
+      <ul id="actions"></ul>
+    </section>
+
+    <section>
+      <h2>Announcements</h2>
+      <form id="announce">
+        <label for="title">Title</label>
+        <input id="title" maxlength="120" required>
+        <label for="body">What is new</label>
+        <textarea id="body" maxlength="4000" rows="4" required></textarea>
+        <button type="submit">Publish to everyone</button>
+      </form>
+      <ul id="announcements"></ul>
+    </section>
+  </main>
+
+  <dialog id="confirm">
+    <form method="dialog" id="confirmForm">
+      <p id="confirmText"></p>
+      <div id="confirmCodeBox">
+        <label for="confirmCode">New code from Microsoft Authenticator</label>
+        <input id="confirmCode" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="12">
+      </div>
+      <div class="buttons">
+        <button type="submit" value="cancel" class="quiet" formnovalidate>Cancel</button>
+        <button type="submit" value="ok">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

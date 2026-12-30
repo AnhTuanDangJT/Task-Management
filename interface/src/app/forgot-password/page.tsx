@@ -10,18 +10,13 @@ export default function ForgotPasswordPage() {
   const { success, error } = useToast();
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
-  const [devResetUrl, setDevResetUrl] = useState<string | null>(null);
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    setDevResetUrl(null);
     try {
       const res = await api.post('/auth/forgot-password', { email });
       success('Check your email', res.data?.message || 'If that account exists, a reset link is ready.');
-      if (res.data?.data?.resetUrl) {
-        setDevResetUrl(res.data.data.resetUrl);
-      }
     } catch (err: any) {
       error('Request failed', err.message || 'Please try again.');
     } finally {
@@ -64,15 +59,6 @@ export default function ForgotPasswordPage() {
             {loading ? 'Sending…' : 'Send reset link'}
           </button>
         </form>
-        {devResetUrl && (
-          <div className="rounded-2xl border border-amber-100 bg-amber-50 p-3 text-xs text-amber-900 space-y-2">
-            <p className="font-semibold">Local development reset link</p>
-            <p>Email delivery is not configured yet. Use this link to reset:</p>
-            <a href={devResetUrl} className="break-all text-blue-700 underline font-medium">
-              {devResetUrl}
-            </a>
-          </div>
-        )}
       </div>
     </div>
   );

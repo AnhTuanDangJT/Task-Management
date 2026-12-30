@@ -70,7 +70,7 @@ export default function AnnouncementsTab() {
         </label>
         <label className="block text-sm font-semibold text-slate-700">
           What is new
-          <textarea value={body} onChange={(e) => setBody(e.target.value)} maxLength={4000} rows={5} className={field} />
+          <textarea value={body} onChange={(e) => setBody(e.target.value)} maxLength={4000} rows={5} className={`${field} resize-y`} />
         </label>
         <button
           type="submit"

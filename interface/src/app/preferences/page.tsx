@@ -122,13 +122,14 @@ export default function PreferencesPage() {
         name: profileForm.name.trim(),
         email: profileForm.email.trim(),
       };
-      if (profileForm.newPassword) {
-        payload.currentPassword = profileForm.currentPassword;
-        payload.newPassword = profileForm.newPassword;
-      }
+      // The server asks for the current password before changing the email or password.
+      if (profileForm.currentPassword) payload.currentPassword = profileForm.currentPassword;
+      if (profileForm.newPassword) payload.newPassword = profileForm.newPassword;
       const res = await api.put('/auth/me', payload);
       if (res.data?.success && res.data?.data?.user) {
         const user = res.data.data.user;
+        // A new login for this device, sent after the email or password changes.
+        if (res.data.data.token) localStorage.setItem('token', res.data.data.token);
         setProfile(user);
         setProfileForm((prev) => ({
           ...prev,
@@ -252,8 +253,8 @@ export default function PreferencesPage() {
           <div className="pt-2 border-t border-slate-100 space-y-4">
             <div className="flex items-center gap-2">
               <Lock className="h-4 w-4 text-slate-500" />
-              <h4 className="text-sm font-semibold text-slate-900">Change password</h4>
-              <span className="text-xs text-slate-400">(optional)</span>
+              <h4 className="text-sm font-semibold text-slate-900">Change password or email</h4>
+              <span className="text-xs text-slate-400">(your current password is needed for either)</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               <div>

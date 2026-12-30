@@ -35,7 +35,7 @@ api.interceptors.response.use(
     } else {
       message = error.response?.data?.message || error.response?.data?.error || message;
     }
-    return Promise.reject(new Error(message));
+    return Promise.reject(Object.assign(new Error(message), { status: error.response?.status }));
   }
 );
 export default api;

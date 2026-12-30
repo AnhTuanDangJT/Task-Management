@@ -10,6 +10,8 @@ const UserPreference = require('../../storage/models/UserPreference');
 const ChatMessage = require('../../storage/models/ChatMessage');
 const Conversation = require('../../storage/models/Conversation');
 const auth = require('../middleware/auth');
+const { logAdminAction } = require('../services/admin-log.service');
+const { isAdminFrozen, FROZEN_MESSAGE } = require('../services/admin-lock.service');
 const { authLimiter } = require('../middleware/rateLimit');
 const { sendSuccess, sendError } = require('../utils/response.utils');
 
@@ -61,8 +63,8 @@ function getJwtSecret() {
   return secret;
 }
 
-function generateToken(userId) {
-  return jwt.sign({ id: userId }, getJwtSecret(), {
+function generateToken(user) {
+  return jwt.sign({ id: user._id, v: user.sessionVersion || 0 }, getJwtSecret(), {
     expiresIn: process.env.JWT_EXPIRES_IN || '7d',
   });
 }
@@ -97,7 +99,7 @@ router.post('/register', authLimiter, async (req, res, next) => {
       onboardingCompleted: false,
     });
     await UserPreference.getOrCreate(user._id);
-    const token = generateToken(user._id);
+    const token = generateToken(user);
 
     return sendSuccess(
       res,
@@ -124,10 +126,13 @@ router.post('/login', authLimiter, async (req, res, next) => {
 
     const valid = await bcrypt.compare(password, user.passwordHash);
     if (!valid) {
+      if (user.role === 'admin') await logAdminAction(req, user, 'Failed sign-in (wrong password)');
       return sendError(res, 'Login failed', 'Invalid email or password', 401);
     }
 
-    const token = generateToken(user._id);
+    if (user.role === 'admin') await logAdminAction(req, user, 'Signed in');
+
+    const token = generateToken(user);
 
     return sendSuccess(res, 'Login successful', {
       token,
@@ -162,19 +167,13 @@ router.post('/forgot-password', authLimiter, async (req, res, next) => {
     );
     const resetUrl = `${frontendUrl}/reset-password?token=${rawToken}`;
 
-    // No email provider configured yet — return link in non-production for local use.
-    const payload = { sent: true };
+    // No email provider yet. The link goes only to the server's own log, never to whoever asked.
     if (process.env.NODE_ENV !== 'production') {
-      payload.resetUrl = resetUrl;
-      payload.devNote =
-        'Email delivery is not configured. Use resetUrl locally to finish the reset.';
+      console.log(`Password reset link for ${user.email}: ${resetUrl}`);
     }
+    if (user.role === 'admin') await logAdminAction(req, user, 'Password reset requested');
 
-    return sendSuccess(
-      res,
-      'If that email exists, a reset link is ready.',
-      payload
-    );
+    return sendSuccess(res, 'If that email exists, a reset link is ready.', { sent: true });
   } catch (error) {
     next(error);
   }
@@ -199,10 +198,16 @@ router.post('/reset-password', authLimiter, async (req, res, next) => {
       );
     }
 
+    if (user.role === 'admin' && (await isAdminFrozen())) {
+      return sendError(res, FROZEN_MESSAGE, FROZEN_MESSAGE, 403);
+    }
+
     user.passwordHash = await bcrypt.hash(password, 10);
     user.resetPasswordToken = null;
     user.resetPasswordExpires = null;
+    user.sessionVersion = (user.sessionVersion || 0) + 1;
     await user.save();
+    if (user.role === 'admin') await logAdminAction(req, user, 'Password reset');
 
     return sendSuccess(res, 'Password updated. You can sign in now.', {
       reset: true,
@@ -236,7 +241,24 @@ router.put('/me', auth, async (req, res, next) => {
       return sendError(res, 'User not found', 'User not found', 404);
     }
 
-    if (data.email && data.email.toLowerCase() !== user.email) {
+    const emailChanged = Boolean(data.email) && data.email.toLowerCase() !== user.email;
+    const credentialsChanged = emailChanged || Boolean(data.newPassword);
+    const oldEmail = user.email;
+
+    if (credentialsChanged && user.role === 'admin' && (await isAdminFrozen())) {
+      return sendError(res, FROZEN_MESSAGE, FROZEN_MESSAGE, 403);
+    }
+
+    // Changing how the account is signed into needs the password, not only an open session.
+    if (credentialsChanged) {
+      const valid = data.currentPassword
+        && (await bcrypt.compare(data.currentPassword, user.passwordHash));
+      if (!valid) {
+        return sendError(res, 'Enter your current password to change your email or password', 'Current password is missing or incorrect', 400);
+      }
+    }
+
+    if (emailChanged) {
       const existing = await User.findOne({ email: data.email.toLowerCase() });
       if (existing) {
         return sendError(res, 'Update failed', 'Email already in use', 409);
@@ -253,17 +275,27 @@ router.put('/me', auth, async (req, res, next) => {
     }
 
     if (data.newPassword) {
-      const valid = await bcrypt.compare(data.currentPassword, user.passwordHash);
-      if (!valid) {
-        return sendError(res, 'Update failed', 'Current password is incorrect', 401);
-      }
       user.passwordHash = await bcrypt.hash(data.newPassword, 10);
+    }
+
+    if (credentialsChanged) {
+      user.sessionVersion = (user.sessionVersion || 0) + 1;
+      // A reset link sent to the old address must stop working too.
+      user.resetPasswordToken = null;
+      user.resetPasswordExpires = null;
     }
 
     await user.save();
 
+    if (credentialsChanged && user.role === 'admin') {
+      if (emailChanged) await logAdminAction(req, user, 'Email changed', `${oldEmail} to ${user.email}`);
+      if (data.newPassword) await logAdminAction(req, user, 'Password changed');
+    }
+
+    // This device gets a fresh login; every other one is signed out.
     return sendSuccess(res, 'Profile updated', {
       user: formatUserResponse(user),
+      ...(credentialsChanged && { token: generateToken(user) }),
     });
   } catch (error) {
     next(error);
@@ -286,6 +318,9 @@ router.delete('/me', auth, async (req, res, next) => {
     if (!valid) {
       return sendError(res, 'Delete failed', 'Password is incorrect', 401);
     }
+    if (user.role === 'admin' && (await isAdminFrozen())) {
+      return sendError(res, FROZEN_MESSAGE, FROZEN_MESSAGE, 403);
+    }
 
     await Promise.all([
       Task.deleteMany({ userId }),
@@ -295,6 +330,7 @@ router.delete('/me', auth, async (req, res, next) => {
       UserPreference.deleteMany({ userId }),
       User.deleteOne({ _id: userId }),
     ]);
+    if (user.role === 'admin') await logAdminAction(req, user, 'Deleted own account');
 
     return sendSuccess(res, 'Account deleted', { deleted: true });
   } catch (error) {

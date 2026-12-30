@@ -82,9 +82,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       } else {
         logout();
       }
-    } catch (err) {
+    } catch (err: any) {
       console.error('Failed to fetch user profile:', err);
-      logout();
+      // Keep the login while the site is closed for maintenance.
+      if (err?.status !== 503) logout();
     } finally {
       setLoading(false);
     }

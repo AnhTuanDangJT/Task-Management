@@ -29,6 +29,9 @@ async function seedAdmin() {
     user.name = ADMIN_NAME;
     user.passwordHash = passwordHash;
     user.role = 'admin';
+    user.sessionVersion = (user.sessionVersion || 0) + 1;
+    user.resetPasswordToken = null;
+    user.resetPasswordExpires = null;
     user.onboardingCompleted = true;
     await user.save();
     console.log(`Updated existing admin: ${ADMIN_EMAIL}`);
