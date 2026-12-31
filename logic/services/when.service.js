@@ -13,8 +13,11 @@ const SHORT_DAYS = {
 const NUMBER_WORDS = {
   a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
 };
+const MONTH_NAMED = /\b(january|february|march|april|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\b|\bmay \d|\d(st|nd|rd|th)?( of)? may\b/;
+// The number must stand where a date does, so "the 2nd draft" is not read as one.
+const DAY_OF_MONTH = /(?:^|\b(?:the|on|by|before|until|sun|sunday|mon|monday|tue|tues|tuesday|wed|wednesday|thu|thur|thurs|thursday|fri|friday|sat|saturday) )(\d{1,2})(?:st|nd|rd|th)(?=$|[,;]| (?:at|by|before|from|of next month|next month|morning|afternoon|evening|night|lunchtime)\b)/;
 
-const toDate = (iso) => parse(`${iso} 12:00`, 'yyyy-MM-dd HH:mm', new Date());
+const toDate =(iso) => parse(`${iso} 12:00`, 'yyyy-MM-dd HH:mm', new Date());
 const toISO = (date) => format(date, 'yyyy-MM-dd');
 const addISO = (iso, days) => toISO(addDays(toDate(iso), days));
 const mondayOf = (iso) => addISO(iso, -((toDate(iso).getDay() + 6) % 7));
@@ -50,12 +53,17 @@ function parseDate(phrase, today) {
     return coming;
   }
 
-  const ordinal = text.match(/^(?:on )?(?:the )?(\d{1,2})(st|nd|rd|th)$/);
+  // A day of the month with no month named: "the 31st", "fri the 15th", "before the 21st".
+  const ordinal = MONTH_NAMED.test(text) ? null : text.match(DAY_OF_MONTH);
   if (ordinal) {
+    const number = Number(ordinal[1]);
     const base = toDate(today);
-    for (let month = 0; month < 3; month += 1) {
-      const candidate = new Date(base.getFullYear(), base.getMonth() + month, Number(ordinal[1]), 12);
-      if (candidate.getDate() === Number(ordinal[1]) && toISO(candidate) >= today) return toISO(candidate);
+    for (let month = /\bnext month\b/.test(text) ? 1 : 0; month < 3; month += 1) {
+      const candidate = new Date(base.getFullYear(), base.getMonth() + month, number, 12);
+      if (candidate.getDate() !== number || toISO(candidate) < today) continue;
+      // "tue the 15th" when the 15th is a Friday: one of the two is wrong, so ask.
+      if (dayWord && candidate.getDay() !== weekdayIndex(dayWord)) return null;
+      return toISO(candidate);
     }
     return null;
   }

@@ -21,6 +21,9 @@ function testDates() {
     'this friday': '2027-01-01', 'next friday': '2027-01-08', monday: '2027-01-04',
     'next monday': '2027-01-04', tuesday: '2026-12-29', 'in 3 days': '2027-01-01',
     '5/1': '2027-01-05', 'the 31st': '2026-12-31', 'march 5': '2027-03-05', soon: null,
+    'fri the 15th': '2027-01-15', 'wed the 20th': '2027-01-20', 'monday 18th': '2027-01-18',
+    'before the 21st': '2027-01-21', 'on the 3rd of next month': '2027-01-03',
+    'tue the 15th': null, 'friday 15th january': '2027-01-15',
   };
   for (const [phrase, expected] of Object.entries(dates)) {
     assert.strictEqual(when.parseDate(phrase, today), expected, `date: ${phrase}`);
