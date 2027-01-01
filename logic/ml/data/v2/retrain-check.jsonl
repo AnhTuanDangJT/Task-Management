@@ -1,0 +1,74 @@
+{"text": "gym every monday and wednesday at 7am for 1 hour", "intent": "create", "tags": {"repeat": "every monday and wednesday", "time": "7am", "duration": "1 hour"}, "pending": false}
+{"text": "whats on my plate tmrw?", "intent": "view", "tags": {"date": "tmrw"}, "pending": false}
+{"text": "can u call the gym one Leg Day instead", "intent": "change", "tags": {"task": "gym", "new_task": "Leg Day"}, "pending": false}
+{"text": "just the name, it should say Leg Day", "intent": "change", "tags": {"new_task": "Leg Day"}, "pending": true}
+{"text": "rename Gym to Leg Day", "intent": "change", "tags": {"task": "Gym", "new_task": "Leg Day"}, "pending": false}
+{"text": "shedule a catchup wit priya on tuesdy 10am, halff an hour, its urgnt", "intent": "create", "tags": {"task": "catchup wit priya", "date": "tuesdy", "time": "10am", "duration": "halff an hour", "priority": "urgnt"}, "pending": false}
+{"text": "bump priya to the arvo, say 3", "intent": "change", "tags": {"task": "priya", "new_time": "3"}, "pending": false}
+{"text": "drop priya down to low priority", "intent": "change", "tags": {"task": "priya", "priority": "low priority"}, "pending": false}
+{"text": "ok im planning my week, gimme the rundown from now till sunday", "intent": "view", "tags": {"date": "till sunday"}, "pending": false}
+{"text": "new gym slot thursday 6pm, legs, 1 hour", "intent": "create", "tags": {"date": "thursday", "time": "6pm", "task": "legs", "duration": "1 hour"}, "pending": false}
+{"text": "put new years eve dinner on tmrw, 7:30 in the evening, it'll run about two n a half hrs", "intent": "create", "tags": {"task": "new years eve dinner", "date": "tmrw", "time": "7:30 in the evening", "duration": "two n a half hrs"}, "pending": false}
+{"text": "that dinner needs to be 150 minutes not an hour", "intent": "change", "tags": {"task": "dinner", "duration": "150 minutes"}, "pending": false}
+{"text": "no dont move the date, its still thursday", "intent": "reject", "tags": {"date": "thursday"}, "pending": true}
+{"text": "call my folks on new years day at 2pm for like 40 min", "intent": "create", "tags": {"task": "call my folks", "date": "new years day", "time": "2pm", "duration": "40 min"}, "pending": false}
+{"text": "that 'years' entry should be called ring the folks", "intent": "change", "tags": {"task": "years", "new_task": "ring the folks"}, "pending": false}
+{"text": "change the title of Years to Ring The Folks", "intent": "change", "tags": {"task": "Years", "new_task": "Ring The Folks"}, "pending": false}
+{"text": "add deep learning revision on wednesday 2pm till 4pm", "intent": "create", "tags": {"task": "deep learning revision", "date": "wednesday", "time": "2pm till 4pm"}, "pending": false}
+{"text": "where's a free 3 hour chunk next week?", "intent": "free_time", "tags": {"duration": "3 hour", "date": "next week"}, "pending": false}
+{"text": "push that revision to next wed at 2 in the arvo, 2 hrs", "intent": "change", "tags": {"task": "revision", "new_date": "next wed", "new_time": "2 in the arvo", "duration": "2 hrs"}, "pending": false}
+{"text": "class is 9 to 11 on monday next week", "intent": "create", "tags": {"task": "class", "time": "9 to 11", "date": "monday next week"}, "pending": false}
+{"text": "that class is meant to be monday jan 4, and its 2 hours", "intent": "change", "tags": {"task": "class", "new_date": "monday jan 4", "duration": "2 hours"}, "pending": false}
+{"text": "knocked out that tonight assignment block, tick it off", "intent": "complete", "tags": {"date": "tonight", "task": "assignment block"}, "pending": false}
+{"text": "Assignment is finished, mark it complete", "intent": "complete", "tags": {"task": "Assignment"}, "pending": false}
+{"text": "its priyas bday on the 22nd of january, remind me", "intent": "create", "tags": {"task": "priyas bday", "date": "22nd of january"}, "pending": false}
+{"text": "add priya's birthday on 22 jan, all day", "intent": "create", "tags": {"task": "priya's birthday", "date": "22 jan"}, "pending": false}
+{"text": "i wanna hit the gym every saturday at 10 from now on", "intent": "create", "tags": {"task": "gym", "repeat": "every saturday", "time": "10"}, "pending": false}
+{"text": "appreciate the help, my brain is fried lol", "intent": "chat", "tags": {}, "pending": false}
+{"text": "the S birthday one is actually Priya birthday, fix the name", "intent": "change", "tags": {"task": "S birthday", "new_task": "Priya birthday"}, "pending": false}
+{"text": "quick stretching session tonight 10pm, 15 min", "intent": "create", "tags": {"task": "stretching session", "date": "tonight", "time": "10pm", "duration": "15 min"}, "pending": false}
+{"text": "did the stretching, cross it off", "intent": "complete", "tags": {"task": "stretching"}, "pending": false}
+{"text": "heya, back to campus next month so ive got a whole lot of stuff to load in", "intent": "chat", "tags": {}, "pending": false}
+{"text": "my algorithms lecture runs from 10 to 12 on mon jan 4", "intent": "create", "tags": {"task": "algorithms lecture", "time": "10 to 12", "date": "mon jan 4"}, "pending": false}
+{"text": "also theres a physics lab wednesdays, first one jan 6, 2:00pm-5:00pm", "intent": "create", "tags": {"task": "physics lab", "repeat": "wednesdays", "date": "jan 6", "time": "2:00pm-5:00pm"}, "pending": false}
+{"text": "my cafe shifts are thursdays and saturdays 4 til 8pm, starting the 7th", "intent": "create", "tags": {"task": "cafe shifts", "repeat": "thursdays and saturdays", "time": "4 til 8pm", "date": "the 7th"}, "pending": false}
+{"text": "put gym in on tue, fri n sun at 7:30am for 45 minutes each, weekly", "intent": "create", "tags": {"task": "gym", "repeat": "tue, fri n sun", "time": "7:30am", "duration": "45 minutes"}, "pending": false}
+{"text": "gotta grab my textbooks the day after that monday lecture, not fussed about the time", "intent": "create", "tags": {"task": "grab my textbooks", "date": "the day after that monday lecture"}, "pending": false}
+{"text": "thats not what i said, bin the one you just made", "intent": "delete", "tags": {}, "pending": false}
+{"text": "can you wipe the untimed lecture on the 4th of january pls, keep the 10am one", "intent": "delete", "tags": {"task": "lecture", "date": "4th of january"}, "pending": false}
+{"text": "dentist check-up the thursday after that monday, quarter past 9, about half an hour", "intent": "create", "tags": {"task": "dentist check-up", "date": "the thursday after that monday", "time": "quarter past 9", "duration": "half an hour"}, "pending": false}
+{"text": "wrong day, the dentist should be the 7th at 9:15am", "intent": "change", "tags": {"task": "dentist", "new_date": "the 7th", "new_time": "9:15am"}, "pending": false}
+{"text": "move it to january 7th, 9:15 in the morning", "intent": "change", "tags": {"new_date": "january 7th", "new_time": "9:15 in the morning"}, "pending": true}
+{"text": "show me the whole of the first week of january", "intent": "view", "tags": {"date": "first week of january"}, "pending": false}
+{"text": "ok grab that slot", "intent": "confirm", "tags": {}, "pending": true}
+{"text": "make that one say 'hand in enrolment paperwork'", "intent": "change", "tags": {"new_task": "hand in enrolment paperwork"}, "pending": false}
+{"text": "it starts at 5, not 6:30. and call it group meeting", "intent": "change", "tags": {"new_time": "5", "time": "6:30", "new_task": "group meeting"}, "pending": false}
+{"text": "retitle Library as Group meetup", "intent": "change", "tags": {"task": "Library", "new_task": "Group meetup"}, "pending": false}
+{"text": "ugh never mind, dont touch the kickoff", "intent": "reject", "tags": {"task": "kickoff"}, "pending": true}
+{"text": "thats the wrong friday. the stats one is due 15 january", "intent": "change", "tags": {"task": "stats", "new_date": "15 january"}, "pending": false}
+{"text": "find me two 2hr chunks before then to work on it", "intent": "free_time", "tags": {"duration": "2hr", "date": "before then"}, "pending": false}
+{"text": "flat needs a proper clean on sunday the 17th, reckon 3 hrs, low priority", "intent": "create", "tags": {"task": "flat needs a proper clean", "date": "sunday the 17th", "duration": "3 hrs", "priority": "low priority"}, "pending": false}
+{"text": "actually move that bus pass thing forward to the friday before", "intent": "change", "tags": {"task": "bus pass", "new_date": "the friday before"}, "pending": false}
+{"text": "nuh uh", "intent": "reject", "tags": {}, "pending": true}
+{"text": "the kickoff went fine btw, you can check it off", "intent": "complete", "tags": {"task": "kickoff"}, "pending": false}
+{"text": "give me an hour and a half of calc cramming the evening before it", "intent": "create", "tags": {"duration": "an hour and a half", "task": "calc cramming", "date": "the evening before it"}, "pending": false}
+{"text": "calc cramming should be on the 19th at 6pm", "intent": "change", "tags": {"task": "calc cramming", "new_date": "the 19th", "new_time": "6pm"}, "pending": false}
+{"text": "ugh ive come down with something, im wrecked. assume monday 18th is a sick day", "intent": "create", "tags": {"date": "monday 18th", "task": "sick day"}, "pending": false}
+{"text": "shift the midterm (not the prep) to the 25th", "intent": "change", "tags": {"task": "midterm", "new_date": "the 25th"}, "pending": false}
+{"text": "neither of those", "intent": "reject", "tags": {}, "pending": true}
+{"text": "move Midterm to monday 25 january", "intent": "change", "tags": {"task": "Midterm", "new_date": "monday 25 january"}, "pending": false}
+{"text": "slot in a video call with my parents next sunday arvo, like 4ish", "intent": "create", "tags": {"task": "video call with my parents", "date": "next sunday", "time": "4ish"}, "pending": false}
+{"text": "that library book needs to go back before the 21st, dont let me forget", "intent": "create", "tags": {"task": "library book needs to go back", "date": "the 21st"}, "pending": false}
+{"text": "new thing: drop the library book back, wed the 20th at lunchtime", "intent": "create", "tags": {"task": "drop the library book back", "date": "wed the 20th", "time": "lunchtime"}, "pending": false}
+{"text": "rent comes out on the 1st of every month, give me a heads up for feb", "intent": "create", "tags": {"task": "rent", "repeat": "the 1st of every month", "date": "feb"}, "pending": false}
+{"text": "week 4 time. i present my project thursday 28 jan 11:15, 20 min slot", "intent": "create", "tags": {"task": "present my project", "date": "thursday 28 jan", "time": "11:15", "duration": "20 min"}, "pending": false}
+{"text": "got an interview at Shopify on the 29th, 1:30pm, this one matters a lot", "intent": "create", "tags": {"task": "interview at Shopify", "date": "the 29th", "time": "1:30pm", "priority": "matters a lot"}, "pending": false}
+{"text": "pack my bag the night before the train", "intent": "create", "tags": {"task": "pack my bag", "date": "the night before the train"}, "pending": false}
+{"text": "add packing for ottawa, fri 29th at 9pm", "intent": "create", "tags": {"task": "packing for ottawa", "date": "fri 29th", "time": "9pm"}, "pending": false}
+{"text": "my train home leaves 31 jan 18:40", "intent": "create", "tags": {"task": "train home", "date": "31 jan", "time": "18:40"}, "pending": false}
+{"text": "never mind the change. its a separate booking, create train back, 31 jan, 6:40pm", "intent": "create", "tags": {"task": "train back", "date": "31 jan", "time": "6:40pm"}, "pending": false}
+{"text": "what did the last week of january end up looking like", "intent": "view", "tags": {"date": "last week of january"}, "pending": false}
+{"text": "any evenings free between the 25th and 29th?", "intent": "free_time", "tags": {"time": "evenings", "date": "between the 25th and 29th"}, "pending": false}
+{"text": "am i free on the 27th after 3", "intent": "free_time", "tags": {"date": "the 27th", "time": "after 3"}, "pending": false}
+{"text": "can you nudge me the day before stuff thats important or is that not a thing", "intent": "help", "tags": {}, "pending": false}
+{"text": "thats me sorted for jan, catch ya in feb", "intent": "chat", "tags": {}, "pending": false}

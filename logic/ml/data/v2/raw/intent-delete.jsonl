@@ -1,0 +1,24 @@
+{"text": "i don't need the gas bill reminder anymore", "intent": "delete", "tags": {"task": "the gas bill"}}
+{"text": "wipe that one", "intent": "delete", "tags": {}}
+{"text": "scrap brunch with the neighbours", "intent": "delete", "tags": {"task": "brunch with the neighbours"}}
+{"text": "drop tomorrow's run", "intent": "delete", "tags": {"date": "tomorrow", "task": "run"}}
+{"text": "we called off study group, remove it", "intent": "delete", "tags": {"task": "study group"}}
+{"text": "no more football training on tuesday", "intent": "delete", "tags": {"task": "football training", "date": "tuesday"}}
+{"text": "bin the 10am lesson", "intent": "delete", "tags": {"time": "10am", "task": "lesson"}}
+{"text": "take out the standup on the 3rd", "intent": "delete", "tags": {"task": "standup", "date": "the 3rd"}}
+{"text": "the workshop was called off, remove it", "intent": "delete", "tags": {"task": "the workshop"}}
+{"text": "strike group call off, it's cancelled", "intent": "delete", "tags": {"task": "group call"}}
+{"text": "cancel cello practice", "intent": "delete", "tags": {"task": "cello practice"}}
+{"text": "please get rid of physio", "intent": "delete", "tags": {"task": "physio"}}
+{"text": "erase the last thing i added", "intent": "delete", "tags": {}}
+{"text": "clear laundry from tonight", "intent": "delete", "tags": {"task": "laundry", "date": "tonight"}}
+{"text": "seminar got cancelled, get rid of it", "intent": "delete", "tags": {"task": "seminar"}}
+{"text": "wipe coursework from saturday", "intent": "delete", "tags": {"task": "coursework", "date": "saturday"}}
+{"text": "i'm not doing the massage anymore", "intent": "delete", "tags": {"task": "the massage"}}
+{"text": "that booking was a mistake, undo it", "intent": "delete", "tags": {}}
+{"text": "delete both optometrist entries", "intent": "delete", "tags": {"task": "optometrist"}}
+{"text": "delete the eye exam", "intent": "delete", "tags": {"task": "the eye exam"}}
+{"text": "i backed out of the airport pickup, remove it", "intent": "delete", "tags": {"task": "the airport pickup"}}
+{"text": "please take the job fair off", "intent": "delete", "tags": {"task": "the job fair"}}
+{"text": "drop the haircut, changed my mind", "intent": "delete", "tags": {"task": "the haircut"}}
+{"text": "remove the duplicate rent transfer", "intent": "delete", "tags": {"task": "rent transfer"}}

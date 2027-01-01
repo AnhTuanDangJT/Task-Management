@@ -1,0 +1,52 @@
+{"text": "remind me about the gas bill the 23rd", "intent": "create", "tags": {"task": "the gas bill", "date": "the 23rd"}}
+{"text": "whack in a run tmrw 6am, 30 min", "intent": "create", "tags": {"task": "a run", "date": "tmrw", "time": "6am", "duration": "30 min"}}
+{"text": "rent transfer has to happen 1 march", "intent": "create", "tags": {"task": "rent transfer", "date": "1 march"}}
+{"text": "tennis lesson saturday 10am for 1 hour", "intent": "create", "tags": {"task": "tennis lesson", "date": "saturday", "time": "10am", "duration": "1 hour"}}
+{"text": "stick laundry in for tonight, 45 minutes", "intent": "create", "tags": {"task": "laundry", "date": "tonight", "duration": "45 minutes"}}
+{"text": "book me in for a massage next thursday at 1pm", "intent": "create", "tags": {"task": "a massage", "date": "next thursday", "time": "1pm"}}
+{"text": "they changed the interview to the 25th at 11", "intent": "change", "tags": {"task": "the interview", "new_date": "the 25th", "new_time": "11"}}
+{"text": "no, rent transfer should go on 3 march", "intent": "change", "tags": {"task": "rent transfer", "new_date": "3 march"}}
+{"text": "rename bill to phone bill", "intent": "change", "tags": {"task": "bill", "new_task": "phone bill"}}
+{"text": "rename study group to poster team", "intent": "change", "tags": {"task": "study group", "new_task": "poster team"}}
+{"text": "put the budgeting session back two days", "intent": "change", "tags": {"task": "budgeting session", "shift": "two days"}}
+{"text": "make the workshop 90 minutes", "intent": "change", "tags": {"task": "the workshop", "duration": "90 minutes"}}
+{"text": "fire drill isn't happening, delete it", "intent": "delete", "tags": {"task": "fire drill"}}
+{"text": "remove the 8pm practice", "intent": "delete", "tags": {"time": "8pm", "task": "practice"}}
+{"text": "delete monday's bin collection", "intent": "delete", "tags": {"date": "monday", "task": "bin collection"}}
+{"text": "scrap that booking", "intent": "delete", "tags": {}}
+{"text": "remove movie night from my schedule", "intent": "delete", "tags": {"task": "movie night"}}
+{"text": "tick off physio", "intent": "complete", "tags": {"task": "physio"}}
+{"text": "finished that one", "intent": "complete", "tags": {}}
+{"text": "cello practice done", "intent": "complete", "tags": {"task": "cello practice"}}
+{"text": "job fair went great, that's done", "intent": "complete", "tags": {"task": "job fair"}}
+{"text": "we wrapped the group call", "intent": "complete", "tags": {"task": "the group call"}}
+{"text": "what have i got this week", "intent": "view", "tags": {"date": "this week"}}
+{"text": "is anything booked on the 30th", "intent": "view", "tags": {"date": "the 30th"}}
+{"text": "which day is the job fair", "intent": "view", "tags": {"task": "the job fair"}}
+{"text": "list everything for friday", "intent": "view", "tags": {"date": "friday"}}
+{"text": "where could a haircut go this week", "intent": "free_time", "tags": {"task": "a haircut", "date": "this week"}}
+{"text": "which day has room for 3 hours", "intent": "free_time", "tags": {"duration": "3 hours"}}
+{"text": "am i free thursday after 4", "intent": "free_time", "tags": {"date": "thursday", "time": "after 4"}}
+{"text": "could 90 minutes fit the 17th", "intent": "free_time", "tags": {"duration": "90 minutes", "date": "the 17th"}}
+{"text": "when's good for study group next week", "intent": "free_time", "tags": {"task": "study group", "date": "next week"}}
+{"text": "perfect, book that", "intent": "confirm", "tags": {}}
+{"text": "yep do that please", "intent": "confirm", "tags": {}}
+{"text": "correct", "intent": "confirm", "tags": {}}
+{"text": "yup move it", "intent": "confirm", "tags": {}}
+{"text": "affirmative", "intent": "confirm", "tags": {}}
+{"text": "no don't do it", "intent": "reject", "tags": {}}
+{"text": "no that's not right", "intent": "reject", "tags": {}}
+{"text": "nah i'm good", "intent": "reject", "tags": {}}
+{"text": "no thank you", "intent": "reject", "tags": {}}
+{"text": "nope don't", "intent": "reject", "tags": {}}
+{"text": "what are you able to help with", "intent": "help", "tags": {}}
+{"text": "can you handle 30 minute bookings", "intent": "help", "tags": {"duration": "30 minute"}}
+{"text": "how can i change a time", "intent": "help", "tags": {}}
+{"text": "do you understand other languages", "intent": "help", "tags": {}}
+{"text": "how's your day", "intent": "chat", "tags": {}}
+{"text": "what a day", "intent": "chat", "tags": {}}
+{"text": "ugh mondays", "intent": "chat", "tags": {}}
+{"text": "because of the thing", "intent": "unknown", "tags": {}}
+{"text": "order me a pizza", "intent": "unknown", "tags": {}}
+{"text": "translate this to spanish", "intent": "unknown", "tags": {}}
+{"text": "zzzz", "intent": "unknown", "tags": {}}

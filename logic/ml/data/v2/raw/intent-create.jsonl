@@ -1,0 +1,25 @@
+{"text": "study group meets wednesday 4 to 6pm in the library", "intent": "create", "tags": {"task": "study group", "date": "wednesday", "time": "4 to 6pm"}}
+{"text": "there's a fire drill on the 9th at 2", "intent": "create", "tags": {"task": "a fire drill", "date": "the 9th", "time": "2"}}
+{"text": "friday 7pm movie night with Arun", "intent": "create", "tags": {"date": "friday", "time": "7pm", "task": "movie night with Arun"}}
+{"text": "i'm seeing the optometrist monday the 18th at 9", "intent": "create", "tags": {"task": "the optometrist", "date": "monday the 18th", "time": "9"}}
+{"text": "mum's birthday is 6 april", "intent": "create", "tags": {"task": "mum's birthday", "date": "6 april"}}
+{"text": "standup with the design team today at 10:15", "intent": "create", "tags": {"task": "standup with the design team", "date": "today", "time": "10:15"}}
+{"text": "put down eye exam for the 14th at 3:45pm", "intent": "create", "tags": {"task": "eye exam", "date": "the 14th", "time": "3:45pm"}}
+{"text": "brunch with the neighbours sunday late morning", "intent": "create", "tags": {"task": "brunch with the neighbours", "date": "sunday", "time": "late morning"}}
+{"text": "gotta pick up my glasses sometime tuesday", "intent": "create", "tags": {"task": "pick up my glasses", "date": "tuesday"}}
+{"text": "hand in the lab journal wed the 13th, very important", "intent": "create", "tags": {"task": "hand in the lab journal", "date": "wed the 13th", "priority": "very important"}}
+{"text": "pencil in a haircut next tuesday around 5", "intent": "create", "tags": {"task": "a haircut", "date": "next tuesday", "time": "5"}}
+{"text": "next friday i have a job fair, don't want to miss it", "intent": "create", "tags": {"date": "next friday", "task": "a job fair", "priority": "don't want to miss it"}}
+{"text": "add call the insurance company, no rush, low priority", "intent": "create", "tags": {"task": "call the insurance company", "priority": "low priority"}}
+{"text": "cello practice thursday 8pm", "intent": "create", "tags": {"task": "cello practice", "date": "thursday", "time": "8pm"}}
+{"text": "grandpa's anniversary is 12 february", "intent": "create", "tags": {"task": "grandpa's anniversary", "date": "12 february"}}
+{"text": "monday morning bin collection", "intent": "create", "tags": {"date": "monday", "time": "morning", "task": "bin collection"}}
+{"text": "i need to collect the keys before friday", "intent": "create", "tags": {"task": "collect the keys", "date": "friday"}}
+{"text": "don't let me miss the scholarship briefing the 19th at 12:30", "intent": "create", "tags": {"task": "the scholarship briefing", "date": "the 19th", "time": "12:30"}}
+{"text": "squad meeting tomorrow 3 to 4", "intent": "create", "tags": {"task": "squad meeting", "date": "tomorrow", "time": "3 to 4"}}
+{"text": "group call about the poster friday at noon", "intent": "create", "tags": {"task": "group call about the poster", "date": "friday", "time": "noon"}}
+{"text": "lock in football training tue 5:30pm", "intent": "create", "tags": {"task": "football training", "date": "tue", "time": "5:30pm"}}
+{"text": "i've got a sociology seminar monday at 11", "intent": "create", "tags": {"task": "a sociology seminar", "date": "monday", "time": "11"}}
+{"text": "new task: email the registrar, urgent", "intent": "create", "tags": {"task": "email the registrar", "priority": "urgent"}}
+{"text": "set aside 3 hours for coursework saturday", "intent": "create", "tags": {"duration": "3 hours", "task": "coursework", "date": "saturday"}}
+{"text": "i need 2 hours for thesis reading sunday", "intent": "create", "tags": {"duration": "2 hours", "task": "thesis reading", "date": "sunday"}}

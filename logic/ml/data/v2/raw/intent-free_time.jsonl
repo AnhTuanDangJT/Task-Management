@@ -1,0 +1,24 @@
+{"text": "when could i do laundry", "intent": "free_time", "tags": {"task": "laundry"}}
+{"text": "find me 2 hours next week for cleaning", "intent": "free_time", "tags": {"duration": "2 hours", "date": "next week", "task": "cleaning"}}
+{"text": "free after 6 wednesday", "intent": "free_time", "tags": {"time": "after 6", "date": "wednesday"}}
+{"text": "suggest a time for a run", "intent": "free_time", "tags": {"task": "a run"}}
+{"text": "find me an hour this week", "intent": "free_time", "tags": {"duration": "an hour", "date": "this week"}}
+{"text": "where can i fit 2 hours of reading", "intent": "free_time", "tags": {"duration": "2 hours", "task": "reading"}}
+{"text": "best time to revise tomorrow", "intent": "free_time", "tags": {"task": "revise", "date": "tomorrow"}}
+{"text": "got 30 minutes spare today", "intent": "free_time", "tags": {"duration": "30 minutes", "date": "today"}}
+{"text": "when do i have nothing on", "intent": "free_time", "tags": {}}
+{"text": "am i busy the 9th before noon", "intent": "free_time", "tags": {"date": "the 9th", "time": "before noon"}}
+{"text": "got any mornings free", "intent": "free_time", "tags": {"time": "mornings"}}
+{"text": "is there a free slot next week", "intent": "free_time", "tags": {"date": "next week"}}
+{"text": "any free time tonight", "intent": "free_time", "tags": {"date": "tonight"}}
+{"text": "what time is open monday", "intent": "free_time", "tags": {"date": "monday"}}
+{"text": "what's free between the 4th and 6th", "intent": "free_time", "tags": {"date": "between the 4th and 6th"}}
+{"text": "suggest when to call home", "intent": "free_time", "tags": {"task": "call home"}}
+{"text": "any gaps on friday", "intent": "free_time", "tags": {"date": "friday"}}
+{"text": "is sunday morning clear", "intent": "free_time", "tags": {"date": "sunday", "time": "morning"}}
+{"text": "do i have space saturday afternoon", "intent": "free_time", "tags": {"date": "saturday", "time": "afternoon"}}
+{"text": "any evenings free this week", "intent": "free_time", "tags": {"time": "evenings", "date": "this week"}}
+{"text": "am i clear saturday", "intent": "free_time", "tags": {"date": "saturday"}}
+{"text": "any window between tuesday and thursday", "intent": "free_time", "tags": {"date": "between tuesday and thursday"}}
+{"text": "look for a gap in the next 3 days", "intent": "free_time", "tags": {"date": "the next 3 days"}}
+{"text": "can i squeeze in 45 min tonight", "intent": "free_time", "tags": {"duration": "45 min", "date": "tonight"}}

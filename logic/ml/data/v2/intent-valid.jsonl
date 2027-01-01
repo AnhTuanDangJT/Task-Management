@@ -1,0 +1,52 @@
+{"text": "need to print my transcript before the 7th", "intent": "create", "tags": {"task": "print my transcript", "date": "the 7th"}}
+{"text": "can you set up a budgeting session the 2nd 6 to 7", "intent": "create", "tags": {"task": "a budgeting session", "date": "the 2nd", "time": "6 to 7"}}
+{"text": "remind me to water the tomatoes tomorrow evening", "intent": "create", "tags": {"task": "water the tomatoes", "date": "tomorrow", "time": "evening"}}
+{"text": "return the projector by thursday", "intent": "create", "tags": {"task": "return the projector", "date": "thursday"}}
+{"text": "physio wed 3 march 9:15, important", "intent": "create", "tags": {"task": "physio", "date": "wed 3 march", "time": "9:15", "priority": "important"}}
+{"text": "airport pickup for Leo thursday 22:40", "intent": "create", "tags": {"task": "airport pickup for Leo", "date": "thursday", "time": "22:40"}}
+{"text": "tennis lesson is now 11am", "intent": "change", "tags": {"task": "tennis lesson", "new_time": "11am"}}
+{"text": "dinner is 8 not 7", "intent": "change", "tags": {"task": "dinner", "new_time": "8", "time": "7"}}
+{"text": "change friday's group call to saturday", "intent": "change", "tags": {"date": "friday", "task": "group call", "new_date": "saturday"}}
+{"text": "fire drill moved, it's the 11th at 3 now", "intent": "change", "tags": {"task": "fire drill", "new_date": "the 11th", "new_time": "3"}}
+{"text": "fix the date on scholarship briefing, it's the 21st", "intent": "change", "tags": {"task": "scholarship briefing", "new_date": "the 21st"}}
+{"text": "i got the time wrong, job fair starts at 10", "intent": "change", "tags": {"task": "job fair", "new_time": "10"}}
+{"text": "can't make dinner on friday, cancel it", "intent": "delete", "tags": {"task": "dinner", "date": "friday"}}
+{"text": "squad meeting isn't on anymore, take it out", "intent": "delete", "tags": {"task": "squad meeting"}}
+{"text": "cancel saturday's tennis lesson", "intent": "delete", "tags": {"date": "saturday", "task": "tennis lesson"}}
+{"text": "kill the budgeting session", "intent": "delete", "tags": {"task": "the budgeting session"}}
+{"text": "get that out of my calendar", "intent": "delete", "tags": {}}
+{"text": "thesis reading is done", "intent": "complete", "tags": {"task": "thesis reading"}}
+{"text": "yesterday's training is done", "intent": "complete", "tags": {"date": "yesterday", "task": "training"}}
+{"text": "i finished the lab journal", "intent": "complete", "tags": {"task": "the lab journal"}}
+{"text": "check the seminar off", "intent": "complete", "tags": {"task": "the seminar"}}
+{"text": "i've sent the registrar email", "intent": "complete", "tags": {"task": "the registrar email"}}
+{"text": "read me wednesday's schedule", "intent": "view", "tags": {"date": "wednesday"}}
+{"text": "run me through monday", "intent": "view", "tags": {"date": "monday"}}
+{"text": "what's on today", "intent": "view", "tags": {"date": "today"}}
+{"text": "catch me up on the rest of the week", "intent": "view", "tags": {"date": "the rest of the week"}}
+{"text": "when am i free tomorrow", "intent": "free_time", "tags": {"date": "tomorrow"}}
+{"text": "find a slot for the insurance call before friday", "intent": "free_time", "tags": {"task": "the insurance call", "date": "before friday"}}
+{"text": "is there room on the 12th after 2", "intent": "free_time", "tags": {"date": "the 12th", "time": "after 2"}}
+{"text": "when am i open friday", "intent": "free_time", "tags": {"date": "friday"}}
+{"text": "need half an hour tomorrow, when", "intent": "free_time", "tags": {"duration": "half an hour", "date": "tomorrow"}}
+{"text": "that's the one i want", "intent": "confirm", "tags": {}}
+{"text": "yes do that", "intent": "confirm", "tags": {}}
+{"text": "that'll do", "intent": "confirm", "tags": {}}
+{"text": "alright save it", "intent": "confirm", "tags": {}}
+{"text": "please do", "intent": "confirm", "tags": {}}
+{"text": "stop don't", "intent": "reject", "tags": {}}
+{"text": "never mind that", "intent": "reject", "tags": {}}
+{"text": "not that one", "intent": "reject", "tags": {}}
+{"text": "that's not what i meant", "intent": "reject", "tags": {}}
+{"text": "don't move tennis", "intent": "reject", "tags": {"task": "tennis"}}
+{"text": "how do i mark something finished", "intent": "help", "tags": {}}
+{"text": "give me some examples", "intent": "help", "tags": {}}
+{"text": "how far ahead can you book", "intent": "help", "tags": {}}
+{"text": "how do i check free time", "intent": "help", "tags": {}}
+{"text": "you're a legend", "intent": "chat", "tags": {}}
+{"text": "evening", "intent": "chat", "tags": {}}
+{"text": "thanks heaps", "intent": "chat", "tags": {}}
+{"text": "the 7th", "intent": "unknown", "tags": {}}
+{"text": "what is 45 times 12", "intent": "unknown", "tags": {}}
+{"text": "write me a poem", "intent": "unknown", "tags": {}}
+{"text": "send a text to Sam", "intent": "unknown", "tags": {}}

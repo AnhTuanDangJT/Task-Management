@@ -1,0 +1,22 @@
+{"text": "how busy am i next thursday", "intent": "view", "tags": {"date": "next thursday"}}
+{"text": "how does april look", "intent": "view", "tags": {"date": "april"}}
+{"text": "what's left for today", "intent": "view", "tags": {"date": "today"}}
+{"text": "remind me what's on the 22nd", "intent": "view", "tags": {"date": "the 22nd"}}
+{"text": "show me tomorrow", "intent": "view", "tags": {"date": "tomorrow"}}
+{"text": "show my plan from now till friday", "intent": "view", "tags": {"date": "till friday"}}
+{"text": "anything planned saturday", "intent": "view", "tags": {"date": "saturday"}}
+{"text": "is rent due this week", "intent": "view", "tags": {"task": "rent", "date": "this week"}}
+{"text": "anything on tomorrow afternoon", "intent": "view", "tags": {"date": "tomorrow", "time": "afternoon"}}
+{"text": "show the 5th", "intent": "view", "tags": {"date": "the 5th"}}
+{"text": "list next week", "intent": "view", "tags": {"date": "next week"}}
+{"text": "when's cello practice", "intent": "view", "tags": {"task": "cello practice"}}
+{"text": "what have i got till the weekend", "intent": "view", "tags": {"date": "till the weekend"}}
+{"text": "what's my morning like tomorrow", "intent": "view", "tags": {"time": "morning", "date": "tomorrow"}}
+{"text": "give me the rundown for the 14th", "intent": "view", "tags": {"date": "the 14th"}}
+{"text": "what time is the seminar", "intent": "view", "tags": {"task": "the seminar"}}
+{"text": "what's coming up", "intent": "view", "tags": {}}
+{"text": "pull up march", "intent": "view", "tags": {"date": "march"}}
+{"text": "am i doing anything on the weekend", "intent": "view", "tags": {"date": "the weekend"}}
+{"text": "what does next week look like", "intent": "view", "tags": {"date": "next week"}}
+{"text": "when is my eye exam", "intent": "view", "tags": {"task": "my eye exam"}}
+{"text": "give me today's plan", "intent": "view", "tags": {"date": "today"}}

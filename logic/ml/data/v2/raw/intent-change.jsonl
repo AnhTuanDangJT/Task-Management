@@ -1,0 +1,25 @@
+{"text": "update cello practice to half past 7", "intent": "change", "tags": {"task": "cello practice", "new_time": "half past 7"}}
+{"text": "study group runs 5 to 7pm now", "intent": "change", "tags": {"task": "study group", "new_time": "5 to 7pm"}}
+{"text": "push thesis reading to next week", "intent": "change", "tags": {"task": "thesis reading", "new_date": "next week"}}
+{"text": "the massage should be friday not thursday", "intent": "change", "tags": {"task": "massage", "new_date": "friday", "date": "thursday"}}
+{"text": "can you shift movie night to 8:30 instead", "intent": "change", "tags": {"task": "movie night", "new_time": "8:30"}}
+{"text": "bring football training forward an hour", "intent": "change", "tags": {"task": "football training", "shift": "an hour"}}
+{"text": "delay brunch by half an hour", "intent": "change", "tags": {"task": "brunch", "shift": "half an hour"}}
+{"text": "calculus review needs to be at 4pm, update it", "intent": "change", "tags": {"task": "calculus review", "new_time": "4pm"}}
+{"text": "seminar got moved to tuesday", "intent": "change", "tags": {"task": "seminar", "new_date": "tuesday"}}
+{"text": "the optometrist one should be eye clinic", "intent": "change", "tags": {"task": "optometrist", "new_task": "eye clinic"}}
+{"text": "set the insurance call to high priority", "intent": "change", "tags": {"task": "the insurance call", "priority": "high priority"}}
+{"text": "call the run morning jog from now on", "intent": "change", "tags": {"task": "run", "new_task": "morning jog"}}
+{"text": "bump essay to high priority", "intent": "change", "tags": {"task": "essay", "priority": "high priority"}}
+{"text": "move the eye exam to the 16th", "intent": "change", "tags": {"task": "the eye exam", "new_date": "the 16th"}}
+{"text": "push revision back an hour", "intent": "change", "tags": {"task": "revision", "shift": "an hour"}}
+{"text": "make standup 20 minutes long", "intent": "change", "tags": {"task": "standup", "duration": "20 minutes"}}
+{"text": "shift the dentist to monday the 8th", "intent": "change", "tags": {"task": "the dentist", "new_date": "monday the 8th"}}
+{"text": "swimming is at 7am now", "intent": "change", "tags": {"task": "swimming", "new_time": "7am"}}
+{"text": "that one needs to be thursday", "intent": "change", "tags": {"new_date": "thursday"}}
+{"text": "laundry can wait till tomorrow", "intent": "change", "tags": {"task": "laundry", "new_date": "tomorrow"}}
+{"text": "the lab journal is due the 20th now, they extended it", "intent": "change", "tags": {"task": "lab journal", "new_date": "the 20th"}}
+{"text": "that should be on wednesday at 2", "intent": "change", "tags": {"new_date": "wednesday", "new_time": "2"}}
+{"text": "can band rehearsal happen on sunday instead", "intent": "change", "tags": {"task": "band rehearsal", "new_date": "sunday"}}
+{"text": "reschedule airport pickup for 23:10", "intent": "change", "tags": {"task": "airport pickup", "new_time": "23:10"}}
+{"text": "make it 2 hours instead", "intent": "change", "tags": {"duration": "2 hours"}}

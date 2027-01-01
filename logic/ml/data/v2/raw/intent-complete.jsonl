@@ -1,0 +1,24 @@
+{"text": "just got back from tennis, mark it", "intent": "complete", "tags": {"task": "tennis"}}
+{"text": "sent the scholarship form, check it off", "intent": "complete", "tags": {"task": "the scholarship form"}}
+{"text": "the gas bill is paid, mark it off", "intent": "complete", "tags": {"task": "the gas bill"}}
+{"text": "rent transfer has been paid, tick it", "intent": "complete", "tags": {"task": "rent transfer"}}
+{"text": "budgeting is all sorted now", "intent": "complete", "tags": {"task": "budgeting"}}
+{"text": "i already did the bin collection", "intent": "complete", "tags": {"task": "the bin collection"}}
+{"text": "that's done, tick it", "intent": "complete", "tags": {}}
+{"text": "brunch happened, you can close it", "intent": "complete", "tags": {"task": "brunch"}}
+{"text": "airport pickup complete", "intent": "complete", "tags": {"task": "airport pickup"}}
+{"text": "that insurance call is sorted", "intent": "complete", "tags": {"task": "insurance call"}}
+{"text": "mark eye exam as done", "intent": "complete", "tags": {"task": "eye exam"}}
+{"text": "revision is complete", "intent": "complete", "tags": {"task": "revision"}}
+{"text": "crossed off printing my transcript, update it", "intent": "complete", "tags": {"task": "printing my transcript"}}
+{"text": "got the keys collected, tick that", "intent": "complete", "tags": {"task": "the keys"}}
+{"text": "done with laundry", "intent": "complete", "tags": {"task": "laundry"}}
+{"text": "i've finished the coursework", "intent": "complete", "tags": {"task": "the coursework"}}
+{"text": "i did my run", "intent": "complete", "tags": {"task": "my run"}}
+{"text": "already picked up my glasses", "intent": "complete", "tags": {"task": "picked up my glasses"}}
+{"text": "squad meeting is over, close it", "intent": "complete", "tags": {"task": "squad meeting"}}
+{"text": "i managed to do the reading today", "intent": "complete", "tags": {"task": "the reading", "date": "today"}}
+{"text": "that one's finished", "intent": "complete", "tags": {}}
+{"text": "set the massage as finished", "intent": "complete", "tags": {"task": "the massage"}}
+{"text": "i handed in the poster", "intent": "complete", "tags": {"task": "the poster"}}
+{"text": "tick standup off", "intent": "complete", "tags": {"task": "standup"}}

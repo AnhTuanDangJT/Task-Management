@@ -1,0 +1,23 @@
+{"text": "don't do that", "intent": "reject", "tags": {}}
+{"text": "forget it", "intent": "reject", "tags": {}}
+{"text": "nope, wrong one", "intent": "reject", "tags": {}}
+{"text": "don't add it", "intent": "reject", "tags": {}}
+{"text": "nah keep the lesson", "intent": "reject", "tags": {"task": "the lesson"}}
+{"text": "please don't", "intent": "reject", "tags": {}}
+{"text": "no", "intent": "reject", "tags": {}}
+{"text": "no i changed my mind", "intent": "reject", "tags": {}}
+{"text": "please leave it alone", "intent": "reject", "tags": {}}
+{"text": "no keep it", "intent": "reject", "tags": {}}
+{"text": "no i didn't mean that", "intent": "reject", "tags": {}}
+{"text": "i'd rather not", "intent": "reject", "tags": {}}
+{"text": "leave it as it was", "intent": "reject", "tags": {}}
+{"text": "don't book it", "intent": "reject", "tags": {}}
+{"text": "no leave the seminar where it is", "intent": "reject", "tags": {"task": "the seminar"}}
+{"text": "no no no", "intent": "reject", "tags": {}}
+{"text": "i'll pass", "intent": "reject", "tags": {}}
+{"text": "nah leave it", "intent": "reject", "tags": {}}
+{"text": "cancel that request", "intent": "reject", "tags": {}}
+{"text": "stop, that's wrong", "intent": "reject", "tags": {}}
+{"text": "not today thanks", "intent": "reject", "tags": {}}
+{"text": "not that, sorry", "intent": "reject", "tags": {}}
+{"text": "don't delete it", "intent": "reject", "tags": {}}
