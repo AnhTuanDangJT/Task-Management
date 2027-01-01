@@ -66,7 +66,7 @@ export default function Balance() {
           <Moon className="h-7 w-7 text-blue-600" strokeWidth={1.75} />
           <h3 className="mt-5 text-2xl font-semibold text-slate-900">Rest counts too</h3>
           <p className="mt-2 text-slate-600">
-            Add a quiet evening like any other plan. Repeating plans aren&apos;t supported yet.
+            Add a quiet evening like any other plan. Weekly plans are booked 4 weeks at a time.
           </p>
         </motion.article>
 

@@ -1513,7 +1513,7 @@ function ChatContent() {
                                         {showScheduleConfirm && !isSlotProposal
                                           ? 'Waiting for your confirmation'
                                           : msg.tasks && msg.tasks.length > 1
-                                            ? 'Split from your message'
+                                            ? 'From your message'
                                             : 'Automated Time Blocks'}
                                       </p>
                                     </div>

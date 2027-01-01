@@ -128,6 +128,29 @@ function parseTime(phrase, message = '') {
   return clock(hours, minutes);
 }
 
+// Not part of a longer number, so "2027-01-04" and "14/01" are not ranges.
+const RANGE = /(?<![\d/:-])(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)\s*(?:-|–|\bto\b|\btill?\b|\buntil\b)\s*(\d{1,2}(?::\d{2})?\s*(?:am|pm)?)(?![\d/:-])/i;
+
+/** "9 to 11", "2:00pm-5:00pm", "4 til 8pm" -> the start time and the length in minutes. */
+function parseSpan(phrase, message = '') {
+  const match = String(phrase || '').toLowerCase().match(RANGE);
+  if (!match) return null;
+  const [, from, to] = match;
+  const period = (text) => text.match(/am|pm/)?.[0];
+  const toMinutes = (time) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
+
+  let end = parseTime(to, message);
+  // "4 til 8pm": the start takes the end's am or pm, unless that puts it after the end ("11-1pm").
+  let start = parseTime(period(from) || !period(to) ? from : from + period(to), message);
+  if (start && end && !period(from) && period(to) && start >= end) {
+    start = parseTime(from + (period(to) === 'pm' ? 'am' : 'pm'), message);
+  }
+  if (!start || !end) return null;
+  let minutes = toMinutes(end) - toMinutes(start);
+  if (minutes <= 0 && !period(to)) minutes += 12 * 60; // "7 to 9" in the evening
+  return minutes > 0 && minutes <= 12 * 60 ? { time: start, minutes } : null;
+}
+
 /** Minutes. Accepts "2 hours", "1h30", "an hour and a half", "45 mins". */
 function parseDuration(phrase) {
   if (!phrase) return null;
@@ -160,4 +183,4 @@ function addMinutes(date, time, minutes) {
   return { date: toISO(moved), time: format(moved, 'HH:mm') };
 }
 
-module.exports = { parseDate, parseRange, parseTime, parseDuration, parseShift, addMinutes, addISO };
+module.exports = { parseDate, parseRange, parseTime, parseSpan, weekdayIndex, parseDuration, parseShift, addMinutes, addISO };

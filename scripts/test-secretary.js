@@ -1,6 +1,6 @@
 /**
  * The new chat handling, with the real model and a throwaway in-memory database.
- * Needs logic/ml/venv and logic/ml/models/xlmr-v2.
+ * Needs logic/ml/venv and logic/ml/models/xlmr-v4.
  */
 process.env.NLU_MODE = 'xlmr';
 
@@ -42,6 +42,16 @@ function testDates() {
   }
   assert.strictEqual(when.parseShift('2 hours', 'push it back 2 hours'), 120);
   assert.strictEqual(when.parseShift('a day', 'bring it forward a day'), -1440);
+  const spans = [
+    ['9 to 11', '09:00', 120], ['2:00pm-5:00pm', '14:00', 180], ['4 til 8pm', '16:00', 240],
+    ['11-1pm', '11:00', 120], ['2pm till 4pm', '14:00', 120], ['8 to 4:30', '08:00', 510], ['7 to 9', '19:00', 120],
+  ];
+  for (const [phrase, time, minutes] of spans) {
+    assert.deepStrictEqual(when.parseSpan(phrase), { time, minutes }, `range: ${phrase}`);
+  }
+  for (const phrase of ['quarter to 9', '2027-01-04', '2 till late', '5pm']) {
+    assert.strictEqual(when.parseSpan(phrase), null, `not a range: ${phrase}`);
+  }
   console.log('PASS dates, times and lengths');
 }
 
@@ -96,6 +106,43 @@ async function testChat() {
   await say('2');
   await say('yes');
   assert.strictEqual(await Task.countDocuments({ userId, title: /gym/i }), 1);
+
+  // Refusals never count as a yes, and a list can be answered in words.
+  for (const no of ['nuh uh', 'nope', 'cancel']) {
+    await say('delete gym');
+    await say(no);
+    assert(await gym(), `still there after "${no}"`);
+  }
+  await say('gym on friday at 6pm');
+  await say('delete gym');
+  const second = await say('the second one pls');
+  assert.match(second.assistantMessage.content, /^Delete /);
+  await say('no');
+
+  await say('chemistry lecture tuesday 9 to 11');
+  const lecture = await Task.findOne({ userId, title: /chemistry/i });
+  assert.strictEqual(lecture.deadlineTime, '09:00');
+  assert.strictEqual(lecture.estimatedMinutes, 120, 'the end of the range is kept');
+  await Task.deleteMany({ userId, _id: lecture._id });
+  await ScheduleBlock.deleteMany({ userId, taskId: lecture._id });
+  await Task.deleteOne({ userId, title: /gym/i, deadlineTime: '18:00' });
+
+  // A weekly plan: asked about with its length, booked after yes, and cancelled together.
+  const yoga = () => Task.find({ userId, title: /yoga/i }).sort({ deadlineDate: 1 });
+  const weekly = await say('yoga every monday and wednesday at 7am');
+  assert.match(weekly.assistantMessage.content, /for 4 weeks.*8 bookings/);
+  assert.strictEqual((await yoga()).length, 0, 'nothing booked before yes');
+  await say('yes');
+  const booked = await yoga();
+  assert.strictEqual(booked.length, 8);
+  const weekdays = new Set(booked.map((t) => new Date(`${t.deadlineDate}T12:00`).getDay()));
+  assert.deepStrictEqual([...weekdays].sort(), [1, 3]);
+  assert.strictEqual(await ScheduleBlock.countDocuments({ userId, title: /yoga/i }), 8);
+  const all = await say('cancel all yoga');
+  assert.match(all.assistantMessage.content, /^Delete all 8 /);
+  await say('yes');
+  assert.strictEqual((await yoga()).length, 0);
+  assert.strictEqual(await ScheduleBlock.countDocuments({ userId, title: /yoga/i }), 0);
 
   // A change with no new value: the assistant asks, then confirms.
   await say('change the gym');

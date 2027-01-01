@@ -5,7 +5,7 @@ const readline = require('readline');
 
 const ML_DIR = path.join(__dirname, '../ml');
 const WORKER = path.join(ML_DIR, 'xlmr/worker.py');
-const MODEL = path.join(ML_DIR, 'models/xlmr-v2/model.pt');
+const MODEL = path.join(ML_DIR, 'models/xlmr-v4/model.pt');
 const VENV_PYTHON = path.join(
   ML_DIR,
   process.platform === 'win32' ? 'venv/Scripts/python.exe' : 'venv/bin/python'

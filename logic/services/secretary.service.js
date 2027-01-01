@@ -16,7 +16,9 @@ const { findTwoRequests } = require('./split.service');
 
 const MIN_CONFIDENCE = 0.5; // below this, say "I didn't catch that"
 const SURE_ENOUGH = 0.75; // below this, ask before adding a task
+const WORTH_ASKING = 0.3; // between this and MIN_CONFIDENCE, ask "did you mean" if a task was named
 const DEFAULT_MINUTES = 60;
+const REPEAT_WEEKS = 4; // how far ahead a weekly plan is booked
 
 const YES_NO = [
   { id: 'yes', label: 'Yes', message: 'Yes' },
@@ -41,6 +43,29 @@ const endTimeOf = (date, time, minutes) => {
 
 const reply = (content, extra = {}) => ({ content, ...extra });
 const ask = (content, pending, quickActions = []) => reply(content, { pending, quickActions });
+
+// A reply that opens like this is never a yes, however sure the model is.
+const NEGATIVE = /^(?:(?:oh|ugh|um+|hm+|wait|actually)[\s,]+)*(?:no+(?!\s+(?:problem|prob|worries)\b)|nope|nah+|nuh[\s-]?uh|uh[\s-]uh|don['’]?t|do not|stop|never ?mind|not (?:happening|now)|absolutely not|hard pass|negative|cancel)\b/i;
+// The whole reply is a refusal, so the model is not needed to read it.
+const BARE_NO = /^(?:no+|nope|nah+|nuh[\s-]?uh|uh[\s-]uh|never ?mind|not happening|absolutely not|hard pass|cancel(?: that| it)?)(?: thanks| thank you)?$/i;
+
+const PLACES = [['1', '1st', 'one', 'first'], ['2', '2nd', 'two', 'second'], ['3', '3rd', 'three', 'third'],
+  ['4', '4th', 'four', 'fourth'], ['5', '5th', 'five', 'fifth']];
+
+/** Which item of a numbered list the reply picks ("third one pls"), counting from 0, or null. */
+function pickedIndex(plain, count) {
+  const word = plain.match(
+    /^(?:(?:ok|okay|yeah|yes|um+)[\s,]+)?(?:(?:go with|take|book|pick|choose|i['’]?ll take|let['’]?s do)\s+)?(?:the\s+)?(?:(?:number|option)\s+)?([a-z0-9]+)(?:\s+one)?(?:\s+(?:please|pls|plz|thanks))?$/
+  )?.[1];
+  if (!word) return null;
+  const index = word === 'last' ? count - 1 : PLACES.findIndex((names) => names.includes(word));
+  return index >= 0 && index < count ? index : null;
+}
+
+// "every monday", "on fridays", "weekly". Other rhythms are not booked ahead.
+const DAY_WORD = '(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tues|tue|wed|thurs|thur|thu|fri|sat|sun)';
+const WEEKLY = new RegExp(`\\b(?:(?:every|each)(?:\\s+single)?\\s+(?:week|${DAY_WORD}s?)|weekly|${DAY_WORD}s)\\b`, 'i');
+const OTHER_RHYTHM = /\b(?:every other|every (?:two|three|\d+) weeks|fortnight(?:ly)?|monthly|every month|daily|every ?day|each day|weekdays|every weekend)\b/i;
 
 // ---------- finding the task the user means ----------
 
@@ -90,9 +115,11 @@ function readChanges(tags, text, today, { plainValuesAreNew = false } = {}) {
   const datePhrase = tags.new_date || (plainValuesAreNew && tags.date);
   const timePhrase = tags.new_time || (plainValuesAreNew && tags.time);
   if (datePhrase) changes.date = when.parseDate(datePhrase, today);
-  if (timePhrase) changes.time = when.parseTime(timePhrase, text);
+  const span = timePhrase ? when.parseSpan(timePhrase, text) : null;
+  if (timePhrase) changes.time = span?.time || when.parseTime(timePhrase, text);
   if (tags.shift) changes.shift = when.parseShift(tags.shift, text);
   if (tags.duration) changes.minutes = when.parseDuration(tags.duration);
+  else if (span) changes.minutes = span.minutes;
   if (tags.new_task) changes.title = tags.new_task;
   if (tags.priority) changes.priority = priorityOf(tags.priority);
   return Object.fromEntries(Object.entries(changes).filter(([, value]) => value));
@@ -196,7 +223,7 @@ async function addTask(userId, draft) {
   content += '.';
   if (!draft.date) content += ' It has no date yet.';
   else if (!draft.time) content += ' No time set.';
-  if (draft.repeat) content += " I can't repeat plans yet, so I added this one only.";
+  if (draft.repeat) content += " I can't repeat it that way, so I added this one only.";
   return reply(content, { task, blocks, taskId: task._id, action: 'create_task' });
 }
 
@@ -228,14 +255,36 @@ async function carryOut(userId, pending) {
   return reply(`Done. ${describe(task)} is updated.`, { task, blocks, taskId: task._id, action: 'reschedule_task' });
 }
 
+async function deleteMany(userId, taskIds) {
+  await ScheduleBlock.deleteMany({ userId, taskId: { $in: taskIds } });
+  const { deletedCount } = await Task.deleteMany({ userId, _id: { $in: taskIds } });
+  return reply(`Deleted ${deletedCount} bookings.`, { action: 'delete_task' });
+}
+
+/** "cancel all gym": the upcoming bookings that share one name, or null if that is not clear. */
+async function proposeDeleteAll({ userId, tags, today, lastTaskId, text }) {
+  const named = await findTasks(userId, { title: tags.task }, { openOnly: true, lastTaskId, text });
+  const coming = named.filter((t) => t.deadlineDate >= today);
+  const titles = new Set(coming.map((t) => t.title.toLowerCase()));
+  if (coming.length < 2 || titles.size !== 1) return null;
+  return ask(
+    `Delete all ${coming.length} upcoming '${coming[0].title}' bookings, from ${day(coming[0].deadlineDate)} `
+      + `to ${day(coming[coming.length - 1].deadlineDate)}?`,
+    { type: 'confirm', op: 'delete_many', taskIds: coming.map((t) => String(t._id)) },
+    YES_NO
+  );
+}
+
 // ---------- one handler per intent ----------
 
 function draftFrom(tags, text, today, now) {
+  // "9 to 11": the model may tag only part of a range, so it is read from the message.
+  const span = tags.time ? when.parseSpan(text, text) : null;
   const draft = {
     title: tags.task || tags.new_task,
     date: when.parseDate(tags.date, today),
-    time: when.parseTime(tags.time, text),
-    minutes: when.parseDuration(tags.duration),
+    time: span?.time || when.parseTime(tags.time, text),
+    minutes: when.parseDuration(tags.duration) || span?.minutes,
     priority: tags.priority ? priorityOf(tags.priority) : undefined,
     repeat: tags.repeat,
   };
@@ -247,17 +296,58 @@ function draftFrom(tags, text, today, now) {
   return draft;
 }
 
-async function handleCreate({ userId, tags, text, today, now, confidence }) {
+/** Every date of a weekly plan: each day named in the message, for the next few weeks. */
+function weeklyDates(draft, { tags, text, today, now }) {
+  const words = text.toLowerCase().split(/[^a-z]+/);
+  const days = [...new Set(words
+    .map((w) => when.weekdayIndex(w.length > 3 ? w.replace(/s$/, '') : w))
+    .filter((index) => index >= 0))];
+  // "starting the 7th" says where to begin; a bare weekday does not.
+  let from = draft.date && /\d/.test(tags.date || '') ? draft.date : today;
+  if (/\bnext week\b/i.test(text)) from = when.parseRange('next week', today).start;
+
+  const weekdayOf = (iso) => parseISO(iso).getDay();
+  const firsts = days.length
+    ? days.map((index) => when.addISO(from, (index - weekdayOf(from) + 7) % 7))
+    : [draft.date || today];
+  return firsts
+    .map((first) => (first === today && draft.time && draft.time <= now ? when.addISO(first, 7) : first))
+    .flatMap((first) => Array.from({ length: REPEAT_WEEKS }, (_, week) => when.addISO(first, week * 7)))
+    .sort();
+}
+
+/** Asked about first, with how long it lasts, so nothing is booked by surprise. */
+function proposeWeekly(draft, ctx) {
+  const dates = weeklyDates(draft, ctx);
+  const names = [...new Set(dates.map((date) => format(parseISO(date), 'EEE')))].join(', ');
+  const plan = `'${draft.title}' every ${names}${draft.time ? ` at ${clock(draft.time)}` : ''}`;
+  const span = `on your schedule for ${REPEAT_WEEKS} weeks (about a month), from ${day(dates[0])} to ${day(dates[dates.length - 1])}`;
+  const drafts = dates.map((date) => ({ ...draft, date, repeat: undefined }));
+  return ask(
+    `Should I book ${plan} ${span}? That's ${dates.length} bookings, and it stops after that.`,
+    { type: 'confirm', op: 'create_repeat', drafts, plan, span },
+    YES_NO
+  );
+}
+
+async function addRepeat(userId, { drafts, plan, span }) {
+  const all = await addMany(userId, drafts);
+  return { ...all, content: `Added ${plan} ${span} (${drafts.length} bookings). It stops after that, so ask me again for more.` };
+}
+
+async function handleCreate(ctx) {
+  const { userId, tags, text, today, now, confidence } = ctx;
   const draft = draftFrom(tags, text, today, now);
   if (!draft.title) {
     return ask('What should I call it?', { type: 'need_title', draft });
   }
+  if (WEEKLY.test(text) && !OTHER_RHYTHM.test(text)) return proposeWeekly(draft, ctx);
   if (tags.date && !draft.date) {
     return ask(`I couldn't work out the date from '${tags.date}'. Which day do you mean?`, { type: 'need_date', draft });
   }
   if (confidence < SURE_ENOUGH) {
     return ask(
-      `Should I add '${draft.title}' (${whenLabel(draft.date, draft.time)})?`,
+      `Did you mean to add '${draft.title}' (${whenLabel(draft.date, draft.time)})?`,
       { type: 'confirm', op: 'create', draft },
       YES_NO
     );
@@ -298,6 +388,10 @@ async function handleTarget(op, { userId, tags, text, today, lastTaskId }) {
     time: when.parseTime(tags.time, text),
   };
   const changes = op === 'change' ? readChanges(tags, text, today) : {};
+  if (op === 'delete' && tags.task && /\b(all|every)\b/i.test(text)) {
+    const all = await proposeDeleteAll({ userId, tags, today, lastTaskId, text });
+    if (all) return all;
+  }
   const found = await findTasks(userId, wanted, { openOnly: op !== 'delete', lastTaskId, text });
 
   if (!found.length) {
@@ -403,14 +497,18 @@ const HANDLERS = {
 async function answerPending(pending, ctx) {
   const { userId, text, tags, intent, confidence, today } = ctx;
   const plain = text.trim().toLowerCase().replace(/[.!]+$/, '');
-  const saysNo = plain === 'no' || (intent === 'reject' && confidence >= MIN_CONFIDENCE);
+  const saysNo = BARE_NO.test(plain)
+    || (intent === 'reject' && confidence >= MIN_CONFIDENCE)
+    || (intent === 'confirm' && NEGATIVE.test(plain));
 
   if (pending.type === 'confirm') {
+    if (saysNo) return reply("Okay, I didn't change anything.");
     if (plain === 'yes' || (intent === 'confirm' && confidence >= SURE_ENOUGH)) {
       if (pending.op === 'create_many') return addMany(userId, pending.drafts);
+      if (pending.op === 'create_repeat') return addRepeat(userId, pending);
+      if (pending.op === 'delete_many') return deleteMany(userId, pending.taskIds);
       return pending.op === 'create' ? addTask(userId, pending.draft) : carryOut(userId, pending);
     }
-    if (saysNo) return reply("Okay, I didn't change anything.");
     return null;
   }
 
@@ -418,7 +516,7 @@ async function answerPending(pending, ctx) {
 
   if (pending.type === 'pick' || pending.type === 'pick_slot') {
     const list = pending.type === 'pick' ? pending.taskIds : pending.slots;
-    const choice = list[Number(plain.match(/^(?:number |option )?(\d)$/)?.[1]) - 1];
+    const choice = list[pickedIndex(plain, list.length)];
     if (!choice) return null;
     if (pending.type === 'pick_slot') {
       return addTask(userId, { title: pending.title, minutes: pending.minutes, ...choice });
@@ -479,7 +577,9 @@ async function respond({ userId, text, conversationId, lastAssistantMessage, pre
     else if (two?.kind === 'too_many') result = reply('I can add two tasks at a time. Please send the rest separately.');
   }
   if (!result) {
-    const sure = confidence >= MIN_CONFIDENCE;
+    // These all ask before touching a task, so a less certain reading can be offered as a question.
+    const askable = ['create', 'change', 'delete', 'complete'].includes(intent) && tags.task;
+    const sure = confidence >= (askable ? WORTH_ASKING : MIN_CONFIDENCE);
     result = await (sure ? HANDLERS[intent] : HANDLERS.unknown)(ctx);
   }
 

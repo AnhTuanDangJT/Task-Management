@@ -92,7 +92,7 @@ export default function LandingPage() {
             <motion.div {...reveal}>
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Hand over your first plan</h2>
               <p className="mt-4 text-slate-600">
-                Free to use. English only for now, and it can&apos;t repeat plans yet.
+                Free to use. English only for now. Weekly plans are booked 4 weeks at a time.
               </p>
               <Link href={action.href} className={`${primaryButton} mt-8 inline-block`}>
                 {action.label}
