@@ -1,0 +1,30 @@
+{"text": "skip bin gets collected the 8th", "intent": "create", "tags": {"task": "skip bin", "date": "the 8th"}, "pending": false}
+{"text": "book club at Jo's tuesday 7:30", "intent": "create", "tags": {"task": "book club", "date": "tuesday", "time": "7:30"}, "pending": false}
+{"text": "swim gala for Maya on sunday at 10", "intent": "create", "tags": {"task": "swim gala for Maya", "date": "sunday", "time": "10"}, "pending": false}
+{"text": "uncle Ray's funeral thursday 11", "intent": "create", "tags": {"task": "uncle Ray's funeral", "date": "thursday", "time": "11"}, "pending": false}
+{"text": "bin night is every monday evening", "intent": "create", "tags": {"task": "bin night", "repeat": "every monday", "time": "evening"}, "pending": false}
+{"text": "the fumigators arrive thursday quarter past 8", "intent": "create", "tags": {"task": "fumigators", "date": "thursday", "time": "quarter past 8"}, "pending": false}
+{"text": "video call with the landlord in Spain saturday noon", "intent": "create", "tags": {"task": "video call with the landlord in Spain", "date": "saturday", "time": "noon"}, "pending": false}
+{"text": "fundraiser bake sale for the scouts sunday 9 to 12", "intent": "create", "tags": {"task": "fundraiser bake sale for the scouts", "date": "sunday", "time": "9 to 12"}, "pending": false}
+{"text": "retitle Meeting as budget meeting", "intent": "change", "tags": {"task": "Meeting", "new_task": "budget meeting"}, "pending": false}
+{"text": "reopen the booking, they cancelled on me", "intent": "change", "tags": {"task": "the booking"}, "pending": false}
+{"text": "change Party's name to leaving drinks", "intent": "change", "tags": {"task": "Party", "new_task": "leaving drinks"}, "pending": false}
+{"text": "slide the inspection to the 17th", "intent": "change", "tags": {"task": "inspection", "new_date": "the 17th"}, "pending": false}
+{"text": "choir should finish at 9, not 8", "intent": "change", "tags": {"task": "choir", "new_time": "9", "time": "8"}, "pending": false}
+{"text": "bump the application up to high priority", "intent": "change", "tags": {"task": "the application", "priority": "high priority"}, "pending": false}
+{"text": "the walk can be two hours later", "intent": "change", "tags": {"task": "the walk", "shift": "two hours"}, "pending": false}
+{"text": "cut the gym slot to 40 minutes", "intent": "change", "tags": {"task": "the gym slot", "duration": "40 minutes"}, "pending": false}
+{"text": "no need for the permit reminder anymore", "intent": "delete", "tags": {"task": "the permit reminder"}, "pending": false}
+{"text": "I'm away, so cancel training on thursday", "intent": "delete", "tags": {"task": "training", "date": "thursday"}, "pending": false}
+{"text": "the open day is scrapped", "intent": "delete", "tags": {"task": "open day"}, "pending": false}
+{"text": "cancel the concert on the 17th", "intent": "delete", "tags": {"task": "the concert", "date": "the 17th"}, "pending": false}
+{"text": "kill the monday one also", "intent": "delete", "tags": {"date": "monday"}, "pending": false}
+{"text": "wipe physio for next week", "intent": "delete", "tags": {"task": "physio", "date": "next week"}, "pending": false}
+{"text": "when's a good hour for the tax return next week", "intent": "free_time", "tags": {"duration": "hour", "task": "the tax return", "date": "next week"}, "pending": false}
+{"text": "I need 3 hours for painting this weekend, when can I", "intent": "free_time", "tags": {"duration": "3 hours", "task": "painting", "date": "this weekend"}, "pending": false}
+{"text": "got room for the oil change before the 9th?", "intent": "free_time", "tags": {"task": "the oil change", "date": "before the 9th"}, "pending": false}
+{"text": "remind me when the inspection is", "intent": "view", "tags": {"task": "the inspection"}, "pending": false}
+{"text": "when is the next pilates", "intent": "view", "tags": {"task": "pilates"}, "pending": false}
+{"text": "when did I say jury duty starts", "intent": "view", "tags": {"task": "jury duty"}, "pending": false}
+{"text": "which day did I put the scan", "intent": "view", "tags": {"task": "the scan"}, "pending": false}
+{"text": "adding the dinner first", "intent": "confirm", "tags": {}, "pending": true}

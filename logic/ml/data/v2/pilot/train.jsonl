@@ -947,74 +947,315 @@
 {"text": "hmm the first friday after easter", "intent": "unknown", "tags": {}, "pending": true, "tags_trusted": true, "source": "new"}
 {"text": "the 3rd and the 4th", "intent": "unknown", "tags": {}, "pending": false, "tags_trusted": true, "source": "new"}
 {"text": "somewhere around the middle of may", "intent": "unknown", "tags": {}, "pending": false, "tags_trusted": true, "source": "new"}
-{"text": "whats on today", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "when is my exam", "intent": "view", "tags": {"task": "exam"}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "show tmr schedule", "intent": "view", "tags": {"date": "tmr"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "eisteddfod for Noah the 20th, 3 hours", "intent": "create", "tags": {"task": "eisteddfod for Noah", "date": "the 20th", "duration": "3 hours"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "welcome drinks for the interns friday 5:30", "intent": "create", "tags": {"task": "welcome drinks for the interns", "date": "friday", "time": "5:30"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the plumber is coming monday between 8 and 10", "intent": "create", "tags": {"task": "the plumber", "date": "monday", "time": "8 and 10"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "meet the builder about the deck monday 7:30", "intent": "create", "tags": {"task": "meet the builder about the deck", "date": "monday", "time": "7:30"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "got a mole check the 21st at half 2", "intent": "create", "tags": {"task": "mole check", "date": "the 21st", "time": "half 2"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "dinner with the new neighbours saturday at 7", "intent": "create", "tags": {"task": "dinner with the new neighbours", "date": "saturday", "time": "7"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "there's a residents' barbecue sunday from 12", "intent": "create", "tags": {"task": "residents' barbecue", "date": "sunday", "time": "12"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "strata meeting thursday half 7 in the foyer", "intent": "create", "tags": {"task": "strata meeting", "date": "thursday", "time": "half 7"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "study night for the first aid exam tuesday 8", "intent": "create", "tags": {"task": "study night for the first aid exam", "date": "tuesday", "time": "8"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "fitting for Dad's hearing aids the 26th at 1", "intent": "create", "tags": {"task": "fitting for Dad's hearing aids", "date": "the 26th", "time": "1"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "sign the lease at the agency by thursday, very important", "intent": "create", "tags": {"task": "sign the lease at the agency", "date": "thursday", "priority": "very important"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "walk the neighbour's greyhound sunday evening", "intent": "create", "tags": {"task": "walk the neighbour's greyhound", "date": "sunday", "time": "evening"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "drive nan to the podiatrist thursday at 10", "intent": "create", "tags": {"task": "drive nan to the podiatrist", "date": "thursday", "time": "10"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "new one: tyre rotation the 23rd 8:45", "intent": "create", "tags": {"task": "tyre rotation", "date": "the 23rd", "time": "8:45"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "lunch with my old manager wednesday 12:30", "intent": "create", "tags": {"task": "lunch with my old manager", "date": "wednesday", "time": "12:30"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "book grooming for the cat the 5th", "intent": "create", "tags": {"task": "grooming for the cat", "date": "the 5th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "catch up on the safety module sunday, 2 hours", "intent": "create", "tags": {"task": "catch up on the safety module", "date": "sunday", "duration": "2 hours"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "parking permit expires the 28th, urgent", "intent": "create", "tags": {"task": "parking permit", "date": "the 28th", "priority": "urgent"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "council inspection booked for the 14th at 8", "intent": "create", "tags": {"task": "council inspection", "date": "the 14th", "time": "8"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "put in handover notes for the night team by friday", "intent": "create", "tags": {"task": "handover notes for the night team", "date": "friday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "book dad's eye test tuesday 3pm", "intent": "create", "tags": {"task": "dad's eye test", "date": "tuesday", "time": "3pm"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "optometrist for gran, monday 2:15", "intent": "create", "tags": {"task": "optometrist", "date": "monday", "time": "2:15"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "rent is due the 1st, flag it as urgent", "intent": "create", "tags": {"task": "rent", "date": "the 1st", "priority": "urgent"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "collect Sam's braces wednesday after 3", "intent": "create", "tags": {"task": "collect Sam's braces", "date": "wednesday", "time": "3"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "wine tasting saturday 3 till 5", "intent": "create", "tags": {"task": "wine tasting", "date": "saturday", "time": "3 till 5"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "water bill's due on the 22nd, mark it urgent", "intent": "create", "tags": {"task": "water bill", "date": "the 22nd", "priority": "urgent"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "orchestra rehearsal every thursday 7 till 9", "intent": "create", "tags": {"task": "orchestra rehearsal", "repeat": "every thursday", "time": "7 till 9"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "jury duty starts monday the 11th", "intent": "create", "tags": {"task": "jury duty", "date": "monday the 11th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "end of term concert for Ava is the 17th 6pm", "intent": "create", "tags": {"task": "end of term concert for Ava", "date": "the 17th", "time": "6pm"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "school photos are monday the 25th", "intent": "create", "tags": {"task": "school photos", "date": "monday the 25th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "add pay the florist, it's urgent", "intent": "create", "tags": {"task": "pay the florist", "priority": "urgent"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "supplier call about the fridges wednesday 2pm", "intent": "create", "tags": {"task": "supplier call about the fridges", "date": "wednesday", "time": "2pm"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "book mum's scan for the 13th at 9:20", "intent": "create", "tags": {"task": "mum's scan", "date": "the 13th", "time": "9:20"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "pool cleaner turns up every second friday, no wait, just this friday", "intent": "create", "tags": {"task": "pool cleaner", "date": "this friday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the chimney sweep is booked the 7th at half 9", "intent": "create", "tags": {"task": "the chimney sweep", "date": "the 7th", "time": "half 9"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "payroll closes wednesday at 5, important", "intent": "create", "tags": {"task": "payroll", "date": "wednesday", "time": "5", "priority": "important"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "book service for the ute on the 10th", "intent": "create", "tags": {"task": "service for the ute", "date": "the 10th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "garden club the 3rd from quarter to 2", "intent": "create", "tags": {"task": "garden club", "date": "the 3rd", "time": "quarter to 2"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "hair and makeup trial sunday at half 11", "intent": "create", "tags": {"task": "hair and makeup trial", "date": "sunday", "time": "half 11"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "bridesmaid dress fitting wed at half 5", "intent": "create", "tags": {"task": "bridesmaid dress fitting", "date": "wed", "time": "half 5"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "return the hired marquee by monday", "intent": "create", "tags": {"task": "return the hired marquee", "date": "monday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "open day at the school the 23rd 10 to 2", "intent": "create", "tags": {"task": "open day at the school", "date": "the 23rd", "time": "10 to 2"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the boiler man comes friday at half 8", "intent": "create", "tags": {"task": "boiler man", "date": "friday", "time": "half 8"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "choir practice weds from quarter past 7, weekly", "intent": "create", "tags": {"task": "choir practice", "date": "weds", "time": "quarter past 7", "repeat": "weekly"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "car rego runs out the 30th, don't let me forget", "intent": "create", "tags": {"task": "car rego", "date": "the 30th", "priority": "don't let me forget"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "therapy fridays at 4, weekly", "intent": "create", "tags": {"task": "therapy", "date": "fridays", "time": "4", "repeat": "weekly"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "book the kids' dentist check the 15th 4", "intent": "create", "tags": {"task": "the kids' dentist check", "date": "the 15th", "time": "4"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "jess's graduation is sat the 16th from 2 till 6", "intent": "create", "tags": {"task": "jess's graduation", "date": "sat the 16th", "time": "2 till 6"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "vaccination for the puppy friday at quarter past 3", "intent": "create", "tags": {"task": "vaccination for the puppy", "date": "friday", "time": "quarter past 3"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "first swimming gala of the term the 30th", "intent": "create", "tags": {"task": "first swimming gala of the term", "date": "the 30th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "quiz night at the Crown thursday 8pm", "intent": "create", "tags": {"task": "quiz night at the Crown", "date": "thursday", "time": "8pm"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "library fines need paying by the 11th", "intent": "create", "tags": {"task": "library fines", "date": "the 11th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "flu jabs for the kids saturday at 9", "intent": "create", "tags": {"task": "flu jabs", "date": "saturday", "time": "9"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "band gig saturday night from 9 till late", "intent": "create", "tags": {"task": "band gig", "date": "saturday night", "time": "9 till late"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "pickup for Ben from camp friday 4", "intent": "create", "tags": {"task": "pickup for Ben from camp", "date": "friday", "time": "4"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "help Marco move house saturday, 5 hours", "intent": "create", "tags": {"task": "help Marco move house", "date": "saturday", "duration": "5 hours"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "mortgage review with the bank the 19th 11:30", "intent": "create", "tags": {"task": "mortgage review", "date": "the 19th", "time": "11:30"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "pick up the cake for Dad's party saturday 11", "intent": "create", "tags": {"task": "pick up the cake for Dad's party", "date": "saturday", "time": "11"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "slot in call with the visa agent thursday at 9am", "intent": "create", "tags": {"task": "call with the visa agent", "date": "thursday", "time": "9am"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "mock exam for the barista course the 20th", "intent": "create", "tags": {"task": "mock exam for the barista course", "date": "the 20th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "gas meter reading on the 6th sometime in the morning", "intent": "create", "tags": {"task": "gas meter reading", "date": "the 6th", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "science fair for Priya the 27th 5 to 7", "intent": "create", "tags": {"task": "science fair", "date": "the 27th", "time": "5 to 7"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "book Lily's ear check the 9th quarter to 4", "intent": "create", "tags": {"task": "Lily's ear check", "date": "the 9th", "time": "quarter to 4"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "grandad's cataract surgery wednesday 7am", "intent": "create", "tags": {"task": "grandad's cataract surgery", "date": "wednesday", "time": "7am"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "brakes check monday after 4", "intent": "create", "tags": {"task": "brakes check", "date": "monday", "time": "4"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can you put pilates taster on wednesday at 6:15", "intent": "create", "tags": {"task": "pilates taster", "date": "wednesday", "time": "6:15"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "phone bill wants paying by the 17th", "intent": "create", "tags": {"task": "phone bill", "date": "the 17th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "clean out gran's garage saturday, 4 hours", "intent": "create", "tags": {"task": "clean out gran's garage", "date": "saturday", "duration": "4 hours"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "untick the essay, I still have edits", "intent": "change", "tags": {"task": "the essay"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "rename Draft to grant application", "intent": "change", "tags": {"task": "Draft", "new_task": "grant application"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "bring the pickup forward 20 minutes", "intent": "change", "tags": {"task": "pickup", "shift": "20 minutes"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the payment bounced so it's still owing", "intent": "change", "tags": {"task": "the payment"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "put the repair back on the to do list", "intent": "change", "tags": {"task": "the repair"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "make the barbecue 1 not 12", "intent": "change", "tags": {"task": "the barbecue", "new_time": "1", "time": "12"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "reopen grocery order, half of it never came", "intent": "change", "tags": {"task": "grocery order"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "for the concert on the 17th make it 5:30", "intent": "change", "tags": {"task": "concert", "date": "the 17th", "new_time": "5:30"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "push the tax stuff out a week", "intent": "change", "tags": {"task": "the tax stuff", "shift": "a week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the title Dinner is wrong, it's anniversary dinner", "intent": "change", "tags": {"task": "Dinner", "new_task": "anniversary dinner"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "pilates moved to wednesday 6", "intent": "change", "tags": {"task": "pilates", "new_date": "wednesday", "new_time": "6"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "start the shift at 6 from now on", "intent": "change", "tags": {"task": "the shift", "new_time": "6"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can my physio sessions all be 45 mins", "intent": "change", "tags": {"task": "physio sessions", "duration": "45 mins"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the meeting with the bank goes until 4", "intent": "change", "tags": {"task": "meeting with the bank", "new_time": "4"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "drop the garage clean to low priority", "intent": "change", "tags": {"task": "the garage clean", "priority": "low priority"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can every walk be at 6 instead", "intent": "change", "tags": {"task": "walk", "new_time": "6"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the laundry isn't finished, put it back", "intent": "change", "tags": {"task": "the laundry"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "actually the MOT isn't done yet, reopen it", "intent": "change", "tags": {"task": "MOT"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the meeting ran over, make it 90 minutes", "intent": "change", "tags": {"task": "the meeting", "duration": "90 minutes"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "bump the vet visit back a quarter of an hour", "intent": "change", "tags": {"task": "vet visit", "shift": "a quarter of an hour"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "can the review happen monday week", "intent": "change", "tags": {"task": "the review", "new_date": "monday week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "Lesson ought to say driving lesson", "intent": "change", "tags": {"task": "Lesson", "new_task": "driving lesson"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "that Visit entry should be open home visit", "intent": "change", "tags": {"task": "Visit", "new_task": "open home visit"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "make that Check say smoke alarm check", "intent": "change", "tags": {"task": "Check", "new_task": "smoke alarm check"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the sweep rang, now thursday morning", "intent": "change", "tags": {"task": "the sweep", "new_date": "thursday", "new_time": "morning"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can the haircut go to saturday", "intent": "change", "tags": {"task": "haircut", "new_date": "saturday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "Practice should be called choir practice", "intent": "change", "tags": {"task": "Practice", "new_task": "choir practice"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the swim entry, name it squad training", "intent": "change", "tags": {"task": "swim", "new_task": "squad training"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "take the word new off the new gym induction and make it gym induction", "intent": "change", "tags": {"task": "new gym induction", "new_task": "gym induction"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "change Call mum so it reads ring mum", "intent": "change", "tags": {"task": "Call mum", "new_task": "ring mum"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "give revision 3 hours instead", "intent": "change", "tags": {"task": "revision", "duration": "3 hours"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "I haven't paid it after all, undo done on the gas bill", "intent": "change", "tags": {"task": "the gas bill"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "mark the scan as urgent", "intent": "change", "tags": {"task": "the scan", "priority": "urgent"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the audit starts quarter past 9 now", "intent": "change", "tags": {"task": "the audit", "new_time": "quarter past 9"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "call the Appointment one skin check", "intent": "change", "tags": {"task": "Appointment", "new_task": "skin check"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the permit is now very urgent", "intent": "change", "tags": {"task": "the permit", "priority": "very urgent"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "undo the tick on car wash, it rained", "intent": "change", "tags": {"task": "car wash"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "change the wording on Bills to electricity and water", "intent": "change", "tags": {"task": "Bills", "new_task": "electricity and water"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the lunch only needs half an hour", "intent": "change", "tags": {"task": "lunch", "duration": "half an hour"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "move the cleaning one day later every time", "intent": "change", "tags": {"task": "cleaning", "shift": "one day"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "rename Errands to post office run", "intent": "change", "tags": {"task": "Errands", "new_task": "post office run"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "all my shifts now start at half 7", "intent": "change", "tags": {"task": "shifts", "new_time": "half 7"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "rename Call plumber to boiler repair", "intent": "change", "tags": {"task": "Call plumber", "new_task": "boiler repair"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "update the name of Gym to strength class", "intent": "change", "tags": {"task": "Gym", "new_task": "strength class"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the scan is actually on the 14th", "intent": "change", "tags": {"task": "the scan", "new_date": "the 14th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "rehearsal finishes later, until 9:30", "intent": "change", "tags": {"task": "rehearsal", "new_time": "9:30"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the library run can be whenever", "intent": "change", "tags": {"task": "the library run", "priority": "whenever"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "every training moves to 5:45", "intent": "change", "tags": {"task": "training", "new_time": "5:45"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "change tuesday's class to 2", "intent": "change", "tags": {"date": "tuesday", "task": "class", "new_time": "2"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "rename Read chapter to literature review", "intent": "change", "tags": {"task": "Read chapter", "new_task": "literature review"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "push school run five minutes earlier", "intent": "change", "tags": {"task": "school run", "shift": "five minutes"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "move the fitting to the 22nd at 3", "intent": "change", "tags": {"task": "the fitting", "new_date": "the 22nd", "new_time": "3"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can the Report one read incident report", "intent": "change", "tags": {"task": "Report", "new_task": "incident report"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the interview is at half 10 rather than 10", "intent": "change", "tags": {"task": "the interview", "new_time": "half 10", "time": "10"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "choir starts at 7 now instead of 6", "intent": "change", "tags": {"task": "choir", "new_time": "7", "time": "6"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "netball is 8 not 7", "intent": "change", "tags": {"task": "netball", "new_time": "8", "time": "7"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "I meant physio review not physio", "intent": "change", "tags": {"new_task": "physio review", "task": "physio"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can Study group be called revision crew instead", "intent": "change", "tags": {"task": "Study group", "new_task": "revision crew"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the dentist one should say hygienist", "intent": "change", "tags": {"task": "dentist", "new_task": "hygienist"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "Shopping should really be birthday present shopping", "intent": "change", "tags": {"task": "Shopping", "new_task": "birthday present shopping"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "shove dinner back an hour and a half", "intent": "change", "tags": {"task": "dinner", "shift": "an hour and a half"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "can you rename Clean to deep clean the oven", "intent": "change", "tags": {"task": "Clean", "new_task": "deep clean the oven"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "switch Pickup to school pickup", "intent": "change", "tags": {"task": "Pickup", "new_task": "school pickup"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "we're not going to the quiz night so scrap it", "intent": "delete", "tags": {"task": "the quiz night"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "and the saturday one too", "intent": "delete", "tags": {"date": "saturday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "clear every counselling session before the 6th", "intent": "delete", "tags": {"task": "counselling session", "date": "the 6th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "remove lunch on wednesday", "intent": "delete", "tags": {"task": "lunch", "date": "wednesday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "delete both rehearsals on the 6th", "intent": "delete", "tags": {"task": "rehearsals", "date": "the 6th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "scratch choir tonight", "intent": "delete", "tags": {"task": "choir", "date": "tonight"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "remove book club on tuesday, not the others", "intent": "delete", "tags": {"task": "book club", "date": "tuesday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "stop the evening walks after the 26th", "intent": "delete", "tags": {"task": "the evening walks", "date": "the 26th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "bin all the yoga until the 22nd", "intent": "delete", "tags": {"task": "yoga", "date": "the 22nd"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "remove all pilates from the 8th", "intent": "delete", "tags": {"task": "pilates", "date": "the 8th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "cancel the rest of the dance classes after the 13th", "intent": "delete", "tags": {"task": "dance classes", "date": "the 13th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "drop the football runs after feb 3", "intent": "delete", "tags": {"task": "football runs", "date": "feb 3"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "no more tutoring after march 1, cancel them", "intent": "delete", "tags": {"task": "tutoring", "date": "march 1"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "end the evening course from april on", "intent": "delete", "tags": {"task": "the evening course", "date": "april"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the pottery course got cancelled, take them all off", "intent": "delete", "tags": {"task": "pottery course"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "delete the chimney sweep, he can't make it", "intent": "delete", "tags": {"task": "the chimney sweep"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "scrub the supplier call", "intent": "delete", "tags": {"task": "the supplier call"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "scrap choir from the 27th onwards", "intent": "delete", "tags": {"task": "choir", "date": "the 27th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "delete my shift on the 24th, I swapped it", "intent": "delete", "tags": {"task": "my shift", "date": "the 24th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "delete the evening one", "intent": "delete", "tags": {"date": "evening"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "clear out spin class after jan 20", "intent": "delete", "tags": {"task": "spin class", "date": "jan 20"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "strike the bake sale off my calendar", "intent": "delete", "tags": {"task": "the bake sale"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "delete the cleaner visits after march 3", "intent": "delete", "tags": {"task": "cleaner visits", "date": "march 3"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the barbecue is rained out, cancel it", "intent": "delete", "tags": {"task": "the barbecue"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "take out the 9am one", "intent": "delete", "tags": {"date": "9am"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can you cancel the florist, we sorted it", "intent": "delete", "tags": {"task": "the florist"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "cancel the night shifts starting the 15th", "intent": "delete", "tags": {"task": "the night shifts", "date": "the 15th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "cancel every swim lesson after the 19th", "intent": "delete", "tags": {"task": "swim lesson", "date": "the 19th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "take netball off from monday onwards", "intent": "delete", "tags": {"task": "netball", "date": "monday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "erase the skin check, wrong booking", "intent": "delete", "tags": {"task": "the skin check"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "please pull the call with the agent, they're sick", "intent": "delete", "tags": {"task": "the call with the agent"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "drop reading group for good", "intent": "delete", "tags": {"task": "reading group"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "cancel all karate from the 10th onwards", "intent": "delete", "tags": {"task": "karate", "date": "the 10th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "remove that one as well", "intent": "delete", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "and remove thursday's too", "intent": "delete", "tags": {"date": "thursday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "same again for the 31st", "intent": "delete", "tags": {"date": "the 31st"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "bin the wine tasting", "intent": "delete", "tags": {"task": "the wine tasting"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "cancel the trial on sunday", "intent": "delete", "tags": {"task": "the trial", "date": "sunday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the inspection got called off, remove it", "intent": "delete", "tags": {"task": "the inspection"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "don't need the taxi anymore, delete it", "intent": "delete", "tags": {"task": "the taxi"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "ditch the walk tomorrow", "intent": "delete", "tags": {"task": "the walk", "date": "tomorrow"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "lose the one on friday as well", "intent": "delete", "tags": {"date": "friday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "take jury duty off, I got excused", "intent": "delete", "tags": {"task": "jury duty"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "get rid of band practice before the 12th", "intent": "delete", "tags": {"task": "band practice", "date": "the 12th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can you find 45 minutes on the 18th for stretching", "intent": "free_time", "tags": {"duration": "45 minutes", "date": "the 18th", "task": "stretching"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "is half 3 thursday clear", "intent": "free_time", "tags": {"time": "half 3", "date": "thursday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "any spare half day next week for the shed", "intent": "free_time", "tags": {"duration": "half day", "date": "next week", "task": "the shed"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "free after dinner on the 4th?", "intent": "free_time", "tags": {"time": "after dinner", "date": "the 4th"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "am I booked saturday evening?", "intent": "free_time", "tags": {"date": "saturday", "time": "evening"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "got two hours spare on thursday the 21st after work?", "intent": "free_time", "tags": {"duration": "two hours", "date": "thursday the 21st", "time": "after work"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "is there a gap wed the 13th before lunch", "intent": "free_time", "tags": {"date": "wed the 13th", "time": "before lunch"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "free on monday the 4th after work?", "intent": "free_time", "tags": {"date": "monday the 4th", "time": "after work"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "need a two hour window for baking saturday", "intent": "free_time", "tags": {"duration": "two hour", "task": "baking", "date": "saturday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "am I free the 10th after school", "intent": "free_time", "tags": {"date": "the 10th", "time": "after school"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "is there an hour going on the 13th after 2", "intent": "free_time", "tags": {"duration": "an hour", "date": "the 13th", "time": "after 2"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "when could I do 30 mins of guitar", "intent": "free_time", "tags": {"duration": "30 mins", "task": "guitar"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what gaps have I got thursday", "intent": "free_time", "tags": {"date": "thursday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "am I clear the 27th morning?", "intent": "free_time", "tags": {"date": "the 27th", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "any space sunday arvo for a haircut", "intent": "free_time", "tags": {"date": "sunday", "time": "arvo", "task": "haircut"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "could I squeeze in a swim monday early", "intent": "free_time", "tags": {"task": "a swim", "date": "monday", "time": "early"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "is the 16th lunchtime taken", "intent": "free_time", "tags": {"date": "16th", "time": "lunchtime"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "any time for coffee with Mel the 28th?", "intent": "free_time", "tags": {"task": "coffee with Mel", "date": "the 28th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "could you find 90 minutes for study next week", "intent": "free_time", "tags": {"duration": "90 minutes", "task": "study", "date": "next week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "when can the dog walk go tomorrow", "intent": "free_time", "tags": {"task": "the dog walk", "date": "tomorrow"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "any room before friday for 45 mins of admin", "intent": "free_time", "tags": {"date": "before friday", "duration": "45 mins", "task": "admin"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "find me a slot tuesday after 6 for a run", "intent": "free_time", "tags": {"date": "tuesday", "time": "after 6", "task": "a run"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what's open on the 2nd", "intent": "free_time", "tags": {"date": "the 2nd"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "is tomorrow after 7 free for a movie", "intent": "free_time", "tags": {"date": "tomorrow", "time": "after 7", "task": "a movie"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "is the 7th morning open", "intent": "free_time", "tags": {"date": "the 7th", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "is monday week afternoon taken", "intent": "free_time", "tags": {"date": "monday week", "time": "afternoon"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "anything free friday after 4?", "intent": "free_time", "tags": {"date": "friday", "time": "after 4"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "show the week of the 11th", "intent": "view", "tags": {"date": "week of the 11th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what day is the audit", "intent": "view", "tags": {"task": "the audit"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "how does early next week look", "intent": "view", "tags": {"date": "early next week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "how long is the boiler visit", "intent": "view", "tags": {"task": "boiler visit"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what have I got in the week starting the 25th", "intent": "view", "tags": {"date": "week starting the 25th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what time is choir on", "intent": "view", "tags": {"task": "choir"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "list my shifts please", "intent": "view", "tags": {"task": "shifts"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "anything happening the 22nd", "intent": "view", "tags": {"date": "the 22nd"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "anything booked sunday week", "intent": "view", "tags": {"date": "sunday week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "is the strata meeting this week or next", "intent": "view", "tags": {"task": "the strata meeting"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "when's the graduation again", "intent": "view", "tags": {"task": "graduation"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "what's the start time for the concert", "intent": "view", "tags": {"task": "the concert"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what's the plan the 31st", "intent": "view", "tags": {"date": "the 31st"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "run me through the week from the 18th", "intent": "view", "tags": {"date": "week from the 18th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "show me all my swim lessons", "intent": "view", "tags": {"task": "swim lessons"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "what am I doing the weekend after next", "intent": "view", "tags": {"date": "the weekend after next"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what's booked after the 20th", "intent": "view", "tags": {"date": "the 20th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "list the 14th for me", "intent": "view", "tags": {"date": "the 14th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "how many shifts have I got coming", "intent": "view", "tags": {"task": "shifts"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "what's still open before the 16th", "intent": "view", "tags": {"date": "the 16th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "read me next week's plans", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "give me the week of the 18th", "intent": "view", "tags": {"date": "week of the 18th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "give me everything for the fortnight from monday", "intent": "view", "tags": {"date": "the fortnight from monday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "did I mark the gas bill as done", "intent": "view", "tags": {"task": "the gas bill"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "is the chimney sweep still on", "intent": "view", "tags": {"task": "the chimney sweep"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what does friday the 29th look like", "intent": "view", "tags": {"date": "friday the 29th"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "what date is nan's party", "intent": "view", "tags": {"task": "nan's party"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "the delete first then the rest", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "do the pickup first", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the cancel part first", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the rename one to start", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "sort the scan first", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the booking one please", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the latter", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "do the move before anything else", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "the plumber bit first", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "go for the haircut one", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "start with the second thing", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "that first one", "intent": "confirm", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "whats on today", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "when is my exam", "intent": "view", "tags": {"task": "exam"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "show tmr schedule", "intent": "view", "tags": {"date": "tmr"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "any meetings friday", "intent": "view", "tags": {"task": "meetings", "date": "friday"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "what time is dentist", "intent": "view", "tags": {"task": "dentist"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "my plans this weekend?", "intent": "view", "tags": {"date": "this weekend"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "when's that thing", "intent": "view", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "check my calendar pls", "intent": "view", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "when's that thing", "intent": "view", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "check my calendar pls", "intent": "view", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "wats planned tonight", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "when is the interview", "intent": "view", "tags": {"task": "interview"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "anything at 3pm", "intent": "view", "tags": {"time": "3pm"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "do i have class tmrw", "intent": "view", "tags": {"task": "class", "date": "tmrw"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "hey can u check what i have scheduled for this thursday bc i feel like i forgot something important and i dont wanna double book myself again", "intent": "view", "tags": {"date": "this thursday"}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "what time did we put the team meeting on friday i remember changing it but honestly cant remember if it ended up being 10 or 11", "intent": "view", "tags": {"task": "team meeting", "date": "friday"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "Please display all appointments scheduled for March 18, including their start times and durations, so I can review my commitments for that day.", "intent": "view", "tags": {"task": "appointments", "date": "March 18"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "what time did we put the team meeting on friday i remember changing it but honestly cant remember if it ended up being 10 or 11", "intent": "view", "tags": {"task": "team meeting", "date": "friday"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "Please display all appointments scheduled for March 18, including their start times and durations, so I can review my commitments for that day.", "intent": "view", "tags": {"task": "appointments", "date": "March 18"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "i know i added a dentist appt sometime next week but i completely forgot which day it was, can u find it for me", "intent": "view", "tags": {"task": "dentist appt", "date": "next week"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "show me what ive got going on tomorrow morning and also anything in the afternoon because my boss might ask me to cover another shift", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "show me what ive got going on tomorrow morning and also anything in the afternoon because my boss might ask me to cover another shift", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "is my flight still scheduled for saturday at 6am or did we move it when the airline changed the departure time", "intent": "view", "tags": {"task": "flight", "date": "saturday", "time": "6am"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "what's the date for my passport renewal appointment again i cant find the confirmation email anywhere", "intent": "view", "tags": {"task": "passport renewal appointment"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "can you pull up my schedule for december 31 i need to see if that family dinner is actually in there", "intent": "view", "tags": {"task": "family dinner", "date": "december 31"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "what was that 2pm appointment", "intent": "view", "tags": {"task": "appointment", "time": "2pm"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "is there a presentation on april 9", "intent": "view", "tags": {"task": "presentation", "date": "april 9"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "is there a presentation on april 9", "intent": "view", "tags": {"task": "presentation", "date": "april 9"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "show the 1 hour training session i booked for next tuesday", "intent": "view", "tags": {"task": "training session", "duration": "1 hour", "date": "next tuesday"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "whens my driving test supposed to happen i forgot to write it down somewhere else", "intent": "view", "tags": {"task": "driving test"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "can u tell me everything on my calendar between 9am and noon tomorrow i need to know whats happening before lunch", "intent": "view", "tags": {"date": "tomorrow", "time": "between 9am and noon"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can u tell me everything on my calendar between 9am and noon tomorrow i need to know whats happening before lunch", "intent": "view", "tags": {"date": "tomorrow", "time": "between 9am and noon"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "when am i free", "intent": "free_time", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "free time today?", "intent": "free_time", "tags": {"date": "today"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "any gaps tmr", "intent": "free_time", "tags": {"date": "tmr"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "when can i study", "intent": "free_time", "tags": {"task": "study"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "free after 5pm?", "intent": "free_time", "tags": {"time": "after 5pm"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "free after 5pm?", "intent": "free_time", "tags": {"time": "after 5pm"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "when can we meet", "intent": "free_time", "tags": {"task": "meet"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "any openings friday", "intent": "free_time", "tags": {"date": "friday"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "find me 1 hour", "intent": "free_time", "tags": {"duration": "1 hour"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "free tomorrow morning?", "intent": "free_time", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "time for lunch today?", "intent": "free_time", "tags": {"task": "lunch", "date": "today"}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "when can i study for my exam", "intent": "free_time", "tags": {"task": "study for my exam"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "time for lunch today?", "intent": "free_time", "tags": {"task": "lunch", "date": "today"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "when can i study for my exam", "intent": "free_time", "tags": {"task": "study for my exam"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "any 45 minute gaps?", "intent": "free_time", "tags": {"duration": "45 minute"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "hey can u look at my calendar and figure out when i could do grocery shopping this saturday preferably before the afternoon bc the store gets crazy busy later", "intent": "free_time", "tags": {"task": "grocery shopping", "date": "this saturday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "hey can u look at my calendar and figure out when i could do grocery shopping this saturday preferably before the afternoon bc the store gets crazy busy later", "intent": "free_time", "tags": {"task": "grocery shopping", "date": "this saturday"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "Please identify an available 90 minute block on Wednesday afternoon for preparing the quarterly report, ideally without interfering with any existing meetings.", "intent": "free_time", "tags": {"task": "preparing the quarterly report", "duration": "90 minute", "date": "Wednesday", "time": "afternoon"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "my friend wants to grab coffee next thursday and i said probably yes but i should really check my schedule first, whats a good time when im not busy", "intent": "free_time", "tags": {"task": "grab coffee", "date": "next thursday"}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "can you find a 2 hour window for coding practice sometime this weekend because i keep putting it off and i need a decent chunk of uninterrupted time", "intent": "free_time", "tags": {"task": "coding practice", "duration": "2 hour", "date": "this weekend"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "im trying to schedule a dentist appointment on april 14 but i dont know what time would work best around my classes, can u suggest a gap", "intent": "free_time", "tags": {"task": "dentist appointment", "date": "april 14"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "my friend wants to grab coffee next thursday and i said probably yes but i should really check my schedule first, whats a good time when im not busy", "intent": "free_time", "tags": {"task": "grab coffee", "date": "next thursday"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "can you find a 2 hour window for coding practice sometime this weekend because i keep putting it off and i need a decent chunk of uninterrupted time", "intent": "free_time", "tags": {"task": "coding practice", "duration": "2 hour", "date": "this weekend"}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "im trying to schedule a dentist appointment on april 14 but i dont know what time would work best around my classes, can u suggest a gap", "intent": "free_time", "tags": {"task": "dentist appointment", "date": "april 14"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "i need to do laundry before friday and it usually takes 2 hours, when would be the least busy time in my schedule to fit that in", "intent": "free_time", "tags": {"task": "laundry", "date": "before friday", "duration": "2 hours"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "any free slots between 10am and 2pm on monday for a quick catch up with sarah", "intent": "free_time", "tags": {"task": "catch up with sarah", "date": "monday", "time": "between 10am and 2pm"}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "could i fit a 15 minute break somewhere this afternoon without missing any meetings", "intent": "free_time", "tags": {"task": "break", "duration": "15 minute", "date": "this afternoon"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "could i fit a 15 minute break somewhere this afternoon without missing any meetings", "intent": "free_time", "tags": {"task": "break", "duration": "15 minute", "date": "this afternoon"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "whens the next available evening where i can work on my thesis for 3 hours straight", "intent": "free_time", "tags": {"task": "work on my thesis", "duration": "3 hours"}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "look for some open time this friday after lunch so i can finish the slides before going home", "intent": "free_time", "tags": {"task": "finish the slides", "date": "this friday", "time": "after lunch"}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "my manager asked when i could do a one hour training session next week and i honestly have no clue because everything keeps moving around, can u find the best opening", "intent": "free_time", "tags": {"task": "training session", "duration": "one hour", "date": "next week"}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "my manager asked when i could do a one hour training session next week and i honestly have no clue because everything keeps moving around, can u find the best opening", "intent": "free_time", "tags": {"task": "training session", "duration": "one hour", "date": "next week"}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "help", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "show commands pls", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "how to use this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "show commands pls", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "how to use this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "what r ur features", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "im confused help", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "instructions?", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "how do i start", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "im confused help", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "instructions?", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "how do i start", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "can u manage tasks", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "explain ur functions", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "how to add stuff", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "how to add stuff", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "what does this bot do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
-{"text": "need a tutorial pls", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
+{"text": "need a tutorial pls", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "hey i just started using this thing and honestly have no idea what im supposed to type, can u explain how to create tasks and see my schedule", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "Please provide an overview of the scheduling assistant's available capabilities, including creating appointments, modifying existing events, and managing recurring reminders.", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "i accidentally added something wrong earlier and im not sure how to change it, do i need to type a special command or can i just tell u normally", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "i accidentally added something wrong earlier and im not sure how to change it, do i need to type a special command or can i just tell u normally", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "can you explain how deleting tasks works because i dont wanna accidentally remove my entire schedule when im only trying to cancel one appointment", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "whats the difference between marking a task complete and deleting it, like does one keep a record and the other completely erase it", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "im new here and my friend said i could use this to organize my whole week but i dont understand how it knows what i mean, can u give examples", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "what happens if i dont give an exact date when creating a task, does it ask me or just put it somewhere automatically", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
-{"text": "could u walk me through how to set up repeating tasks because i want to use that feature but i dont know the correct wording", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
+{"text": "could u walk me through how to set up repeating tasks because i want to use that feature but i dont know the correct wording", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "is there a list of supported commands or examples i can look at so i stop guessing what to type", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "how do priorities work in this assistant and what words should i use to make something more important than everything else", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
 {"text": "can you explain if this assistant checks my calendar before suggesting free time or if i need to manually tell it when im busy", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": false}
@@ -1022,298 +1263,298 @@
 {"text": "before i start putting all my appointments in here can u tell me what this assistant can and cannot do and whether i need to configure anything first", "intent": "help", "tags": {}, "tags_trusted": true, "source": "new", "pending": true}
 {"text": "I need to study COMP 348 for 10 hours before next Friday", "intent": "create", "tags": {"task": "study COMP 348", "duration": "10 hours", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 2 hours tomorrow for gym", "intent": "create", "tags": {"task": "gym", "duration": "2 hours", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Remind me to finish the report by Monday 5pm", "intent": "create", "tags": {"task": "finish the report", "date": "Monday", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Remind me to finish the report by Monday 5pm", "intent": "create", "tags": {"task": "finish the report", "date": "Monday", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "What's on my schedule today?", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "What am I doing tomorrow?", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "What am I doing tomorrow?", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what am i doing today", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "When can I fit gym this week?", "intent": "free_time", "tags": {"task": "gym", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 3 hours for essay by Thursday", "intent": "create", "tags": {"task": "essay", "duration": "3 hours", "date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I have to call mom", "intent": "create", "tags": {"task": "call mom"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Fit in 90 minutes of reading tonight", "intent": "create", "tags": {"task": "reading", "duration": "90 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Fit in 90 minutes of reading tonight", "intent": "create", "tags": {"task": "reading", "duration": "90 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Block 30 minutes today for study COMP 348", "intent": "create", "tags": {"task": "study COMP 348", "duration": "30 minutes", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 1 hour tonight for IELTS speaking practice", "intent": "create", "tags": {"task": "IELTS speaking practice", "duration": "1 hour", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 90 minutes for finish the essay tomorrow morning", "intent": "create", "tags": {"task": "finish the essay", "duration": "90 minutes", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Schedule 90 minutes for finish the essay tomorrow morning", "intent": "create", "tags": {"task": "finish the essay", "duration": "90 minutes", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Block 1.5 hours tomorrow afternoon for write the report", "intent": "create", "tags": {"task": "write the report", "duration": "1.5 hours", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 2 hours for review lecture notes tomorrow evening", "intent": "create", "tags": {"task": "review lecture notes", "duration": "2 hours", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 2 hours for review lecture notes tomorrow evening", "intent": "create", "tags": {"task": "review lecture notes", "duration": "2 hours", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 2hrs monday for read chapter 4", "intent": "create", "tags": {"task": "read chapter 4", "duration": "2hrs", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 3 hours for math homework tuesday", "intent": "create", "tags": {"task": "math homework", "duration": "3 hours", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Block 3hrs wednesday for AI task manager", "intent": "create", "tags": {"task": "AI task manager", "duration": "3hrs", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 4 hours for debug backend thursday", "intent": "create", "tags": {"task": "debug backend", "duration": "4 hours", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Schedule 3 hours for math homework tuesday", "intent": "create", "tags": {"task": "math homework", "duration": "3 hours", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Block 3hrs wednesday for AI task manager", "intent": "create", "tags": {"task": "AI task manager", "duration": "3hrs", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 4 hours for debug backend thursday", "intent": "create", "tags": {"task": "debug backend", "duration": "4 hours", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Schedule 45 minutes for interview prep this week", "intent": "create", "tags": {"task": "interview prep", "duration": "45 minutes", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 1 hour next week for gym", "intent": "create", "tags": {"task": "gym", "duration": "1 hour", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 90 minutes for run 2026-07-04", "intent": "create", "tags": {"task": "run", "duration": "90 minutes", "date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Block 1.5 hours July 5 for laundry", "intent": "create", "tags": {"task": "laundry", "duration": "1.5 hours", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Block 1.5 hours July 5 for laundry", "intent": "create", "tags": {"task": "laundry", "duration": "1.5 hours", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Schedule 2 hours for clean room 07/10/2026", "intent": "create", "tags": {"task": "clean room", "duration": "2 hours", "date": "07/10/2026"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 2hrs today for buy groceries", "intent": "create", "tags": {"task": "buy groceries", "duration": "2hrs", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Schedule 3 hours for cook dinner tomorrow", "intent": "create", "tags": {"task": "cook dinner", "duration": "3 hours", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 3 hours for cook dinner tomorrow", "intent": "create", "tags": {"task": "cook dinner", "duration": "3 hours", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 3hrs tonight for call mom", "intent": "create", "tags": {"task": "call mom", "duration": "3hrs", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 4 hours for email professor tomorrow morning", "intent": "create", "tags": {"task": "email professor", "duration": "4 hours", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Block 6 hours tomorrow afternoon for pay rent", "intent": "create", "tags": {"task": "pay rent", "duration": "6 hours", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Schedule 10 hours for pay phone bill tomorrow evening", "intent": "create", "tags": {"task": "pay phone bill", "duration": "10 hours", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 4 hours for email professor tomorrow morning", "intent": "create", "tags": {"task": "email professor", "duration": "4 hours", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Block 6 hours tomorrow afternoon for pay rent", "intent": "create", "tags": {"task": "pay rent", "duration": "6 hours", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Schedule 10 hours for pay phone bill tomorrow evening", "intent": "create", "tags": {"task": "pay phone bill", "duration": "10 hours", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 30 minutes monday for dentist appointment", "intent": "create", "tags": {"task": "dentist appointment", "duration": "30 minutes", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 45 minutes for group project planning tuesday", "intent": "create", "tags": {"task": "group project planning", "duration": "45 minutes", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Block 1 hour wednesday for presentation slides", "intent": "create", "tags": {"task": "presentation slides", "duration": "1 hour", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Block 1 hour wednesday for presentation slides", "intent": "create", "tags": {"task": "presentation slides", "duration": "1 hour", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Schedule 90 minutes for review Java code thursday", "intent": "create", "tags": {"task": "review Java code", "duration": "90 minutes", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 2 hours for test login page saturday", "intent": "create", "tags": {"task": "test login page", "duration": "2 hours", "date": "saturday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 2hrs sunday for study COMP 348", "intent": "create", "tags": {"task": "study COMP 348", "duration": "2hrs", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 3 hours for study IELTS this week", "intent": "create", "tags": {"task": "study IELTS", "duration": "3 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Block 3hrs next week for IELTS speaking practice", "intent": "create", "tags": {"task": "IELTS speaking practice", "duration": "3hrs", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 3 hours for study IELTS this week", "intent": "create", "tags": {"task": "study IELTS", "duration": "3 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Block 3hrs next week for IELTS speaking practice", "intent": "create", "tags": {"task": "IELTS speaking practice", "duration": "3hrs", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 4 hours for finish the essay 2026-07-04", "intent": "create", "tags": {"task": "finish the essay", "duration": "4 hours", "date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 6 hours July 5 for write the report", "intent": "create", "tags": {"task": "write the report", "duration": "6 hours", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 10 hours for review lecture notes 07/10/2026", "intent": "create", "tags": {"task": "review lecture notes", "duration": "10 hours", "date": "07/10/2026"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 45 minutes for math homework tomorrow", "intent": "create", "tags": {"task": "math homework", "duration": "45 minutes", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Schedule 45 minutes for math homework tomorrow", "intent": "create", "tags": {"task": "math homework", "duration": "45 minutes", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 1 hour tonight for AI task manager", "intent": "create", "tags": {"task": "AI task manager", "duration": "1 hour", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Schedule 90 minutes for debug backend tomorrow morning", "intent": "create", "tags": {"task": "debug backend", "duration": "90 minutes", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Schedule 90 minutes for debug backend tomorrow morning", "intent": "create", "tags": {"task": "debug backend", "duration": "90 minutes", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Block 1.5 hours tomorrow afternoon for redesign frontend", "intent": "create", "tags": {"task": "redesign frontend", "duration": "1.5 hours", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Block 2hrs monday for update resume", "intent": "create", "tags": {"task": "update resume", "duration": "2hrs", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Block 2hrs monday for update resume", "intent": "create", "tags": {"task": "update resume", "duration": "2hrs", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Schedule 3 hours for interview prep tuesday", "intent": "create", "tags": {"task": "interview prep", "duration": "3 hours", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 3hrs wednesday for gym", "intent": "create", "tags": {"task": "gym", "duration": "3hrs", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Block 6 hours friday for laundry", "intent": "create", "tags": {"task": "laundry", "duration": "6 hours", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Block 6 hours friday for laundry", "intent": "create", "tags": {"task": "laundry", "duration": "6 hours", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule 10 hours for clean room saturday", "intent": "create", "tags": {"task": "clean room", "duration": "10 hours", "date": "saturday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Block 30 minutes sunday for buy groceries", "intent": "create", "tags": {"task": "buy groceries", "duration": "30 minutes", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to do the math homework for 90 minutes by tomorrow evening at 5pm", "intent": "create", "tags": {"task": "math homework", "duration": "90 minutes", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "gonna work on the AI task manager 1.5 hours before monday", "intent": "create", "tags": {"task": "AI task manager", "duration": "1.5 hours", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need to redesign the frontend for 2hrs by wednesday at 8am", "intent": "create", "tags": {"duration": "2hrs", "date": "wednesday", "time": "8am"}, "tags_trusted": false, "source": "old", "pending": false}
+{"text": "I need to redesign the frontend for 2hrs by wednesday at 8am", "intent": "create", "tags": {"duration": "2hrs", "date": "wednesday", "time": "8am"}, "tags_trusted": false, "source": "old", "pending": true}
 {"text": "gonna apply to internships 3 hours before thursday", "intent": "create", "tags": {"task": "apply to internships", "duration": "3 hours", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I need to prepare for the interview for 4 hours by saturday at 12pm", "intent": "create", "tags": {"duration": "4 hours", "date": "saturday", "time": "12pm"}, "tags_trusted": false, "source": "old", "pending": true}
-{"text": "gonna go to the gym 6 hours before sunday", "intent": "create", "tags": {"task": "gym", "duration": "6 hours", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Need 10 hours to go for a run before this week", "intent": "create", "tags": {"task": "run", "duration": "10 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "gonna go to the gym 6 hours before sunday", "intent": "create", "tags": {"task": "gym", "duration": "6 hours", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Need 10 hours to go for a run before this week", "intent": "create", "tags": {"task": "run", "duration": "10 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to do laundry for 30 minutes by next week at 9:30am", "intent": "create", "tags": {"task": "laundry", "duration": "30 minutes", "date": "next week", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "gonna clean my room 45 minutes before 2026-07-04", "intent": "create", "tags": {"duration": "45 minutes", "date": "2026-07-04"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "Need 1 hour to buy groceries before July 5", "intent": "create", "tags": {"task": "buy groceries", "duration": "1 hour", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need to cook dinner for 90 minutes by 07/10/2026 at 6:15pm", "intent": "create", "tags": {"task": "cook dinner", "duration": "90 minutes", "date": "07/10/2026", "time": "6:15pm"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Need 1 hour to buy groceries before July 5", "intent": "create", "tags": {"task": "buy groceries", "duration": "1 hour", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I need to cook dinner for 90 minutes by 07/10/2026 at 6:15pm", "intent": "create", "tags": {"task": "cook dinner", "duration": "90 minutes", "date": "07/10/2026", "time": "6:15pm"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "gonna call mom 1.5 hours before today", "intent": "create", "tags": {"task": "call mom", "duration": "1.5 hours", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Need 2 hours to email the professor before tomorrow", "intent": "create", "tags": {"duration": "2 hours", "date": "tomorrow"}, "tags_trusted": false, "source": "old", "pending": false}
+{"text": "Need 2 hours to email the professor before tomorrow", "intent": "create", "tags": {"duration": "2 hours", "date": "tomorrow"}, "tags_trusted": false, "source": "old", "pending": true}
 {"text": "I need to pay rent for 2hrs by tonight at 3pm", "intent": "create", "tags": {"task": "pay rent", "duration": "2hrs", "date": "tonight", "time": "3pm"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "gonna pay the phone bill 3 hours before tomorrow morning", "intent": "create", "tags": {"duration": "3 hours", "date": "tomorrow", "time": "morning"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "Need 3hrs to book a dentist appointment before tomorrow afternoon", "intent": "create", "tags": {"task": "dentist appointment", "duration": "3hrs", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Need 3hrs to book a dentist appointment before tomorrow afternoon", "intent": "create", "tags": {"task": "dentist appointment", "duration": "3hrs", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I need to plan the group project for 4 hours by tomorrow evening at 11:59pm", "intent": "create", "tags": {"duration": "4 hours", "date": "tomorrow", "time": "evening"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "gonna prepare presentation slides 6 hours before monday", "intent": "create", "tags": {"task": "presentation slides", "duration": "6 hours", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Need 10 hours to review Java code before tuesday", "intent": "create", "tags": {"task": "review Java code", "duration": "10 hours", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "gonna test the login page 45 minutes before thursday", "intent": "create", "tags": {"duration": "45 minutes", "date": "thursday"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "Need 1 hour to study COMP 348 before friday", "intent": "create", "tags": {"task": "study COMP 348", "duration": "1 hour", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Need 1 hour to study COMP 348 before friday", "intent": "create", "tags": {"task": "study COMP 348", "duration": "1 hour", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I need to study for IELTS for 90 minutes by saturday at 8am", "intent": "create", "tags": {"duration": "90 minutes", "date": "saturday", "time": "8am"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "Need 2 hours to finish the essay before this week", "intent": "create", "tags": {"task": "finish the essay", "duration": "2 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "gonna review lecture notes 3 hours before 2026-07-04", "intent": "create", "tags": {"task": "review lecture notes", "duration": "3 hours", "date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Need 3hrs to read chapter 4 before July 5", "intent": "create", "tags": {"task": "read chapter 4", "duration": "3hrs", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Need 2 hours to finish the essay before this week", "intent": "create", "tags": {"task": "finish the essay", "duration": "2 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "gonna review lecture notes 3 hours before 2026-07-04", "intent": "create", "tags": {"task": "review lecture notes", "duration": "3 hours", "date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Need 3hrs to read chapter 4 before July 5", "intent": "create", "tags": {"task": "read chapter 4", "duration": "3hrs", "date": "July 5"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to do the math homework for 4 hours by 07/10/2026 at 9:30am", "intent": "create", "tags": {"task": "math homework", "duration": "4 hours", "date": "07/10/2026", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "gonna work on the AI task manager 6 hours before today", "intent": "create", "tags": {"task": "AI task manager", "duration": "6 hours", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need to redesign the frontend for 30 minutes by tonight at 6:15pm", "intent": "create", "tags": {"duration": "30 minutes", "date": "tonight", "time": "6:15pm"}, "tags_trusted": false, "source": "old", "pending": false}
+{"text": "gonna work on the AI task manager 6 hours before today", "intent": "create", "tags": {"task": "AI task manager", "duration": "6 hours", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I need to redesign the frontend for 30 minutes by tonight at 6:15pm", "intent": "create", "tags": {"duration": "30 minutes", "date": "tonight", "time": "6:15pm"}, "tags_trusted": false, "source": "old", "pending": true}
 {"text": "Need 2 hours to go for a run before tuesday", "intent": "create", "tags": {"task": "run", "duration": "2 hours", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to do laundry for 2hrs by wednesday at 11:59pm", "intent": "create", "tags": {"task": "laundry", "duration": "2hrs", "date": "wednesday", "time": "11:59pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Need 3hrs to buy groceries before friday", "intent": "create", "tags": {"task": "buy groceries", "duration": "3hrs", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "gonna call mom 6 hours before sunday", "intent": "create", "tags": {"task": "call mom", "duration": "6 hours", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Remind me to prepare for the interview by tonight 9:30am", "intent": "create", "tags": {"date": "tonight", "time": "9:30am"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "I have to go to the gym tomorrow morning", "intent": "create", "tags": {"task": "gym", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I have to go to the gym tomorrow morning", "intent": "create", "tags": {"task": "gym", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Add run to my tasks for tomorrow afternoon", "intent": "create", "tags": {"task": "run", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Put laundry on my calendar tomorrow evening", "intent": "create", "tags": {"task": "laundry", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Put laundry on my calendar tomorrow evening", "intent": "create", "tags": {"task": "laundry", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Remind me to clean my room by monday 12pm", "intent": "create", "tags": {"date": "monday", "time": "12pm"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "I have to buy groceries tuesday", "intent": "create", "tags": {"task": "buy groceries", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Add cook dinner to my tasks for wednesday", "intent": "create", "tags": {"task": "cook dinner", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Add cook dinner to my tasks for wednesday", "intent": "create", "tags": {"task": "cook dinner", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Put call mom on my calendar thursday", "intent": "create", "tags": {"task": "call mom", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Remind me to email the professor by friday 8am", "intent": "create", "tags": {"date": "friday", "time": "8am"}, "tags_trusted": false, "source": "old", "pending": true}
+{"text": "Remind me to email the professor by friday 8am", "intent": "create", "tags": {"date": "friday", "time": "8am"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "I have to pay rent saturday", "intent": "create", "tags": {"task": "pay rent", "date": "saturday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Add pay phone bill to my tasks for sunday", "intent": "create", "tags": {"task": "pay phone bill", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Put dentist appointment on my calendar this week", "intent": "create", "tags": {"task": "dentist appointment", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Put dentist appointment on my calendar this week", "intent": "create", "tags": {"task": "dentist appointment", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I have to prepare presentation slides 2026-07-04", "intent": "create", "tags": {"task": "presentation slides", "date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Put fix MongoDB issue on my calendar 07/10/2026", "intent": "create", "tags": {"task": "fix MongoDB issue", "date": "07/10/2026"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Put fix MongoDB issue on my calendar 07/10/2026", "intent": "create", "tags": {"task": "fix MongoDB issue", "date": "07/10/2026"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Remind me to test the login page by today 11:59pm", "intent": "create", "tags": {"date": "today", "time": "11:59pm"}, "tags_trusted": false, "source": "old", "pending": true}
-{"text": "I have to study COMP 348 tomorrow", "intent": "create", "tags": {"task": "study COMP 348", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I have to study COMP 348 tomorrow", "intent": "create", "tags": {"task": "study COMP 348", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Add study IELTS to my tasks for tonight", "intent": "create", "tags": {"task": "study IELTS", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Put IELTS speaking practice on my calendar tomorrow morning", "intent": "create", "tags": {"task": "IELTS speaking practice", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Remind me to finish the essay by tomorrow afternoon 3pm", "intent": "create", "tags": {"task": "finish the essay", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I have to write the report tomorrow evening", "intent": "create", "tags": {"task": "write the report", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Add review lecture notes to my tasks for monday", "intent": "create", "tags": {"task": "review lecture notes", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Remind me to do the math homework by wednesday 6:15pm", "intent": "create", "tags": {"task": "math homework", "date": "wednesday", "time": "6:15pm"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Add debug backend to my tasks for friday", "intent": "create", "tags": {"task": "debug backend", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Remind me to apply to internships by sunday 9:30am", "intent": "create", "tags": {"task": "apply to internships", "date": "sunday", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I have to write the report tomorrow evening", "intent": "create", "tags": {"task": "write the report", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Add review lecture notes to my tasks for monday", "intent": "create", "tags": {"task": "review lecture notes", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Remind me to do the math homework by wednesday 6:15pm", "intent": "create", "tags": {"task": "math homework", "date": "wednesday", "time": "6:15pm"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Add debug backend to my tasks for friday", "intent": "create", "tags": {"task": "debug backend", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Remind me to apply to internships by sunday 9:30am", "intent": "create", "tags": {"task": "apply to internships", "date": "sunday", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I have to update my resume this week", "intent": "create", "tags": {"date": "this week"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "Add interview prep to my tasks for next week", "intent": "create", "tags": {"task": "interview prep", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Remind me to go for a run by July 5 12pm", "intent": "create", "tags": {"task": "run", "date": "July 5", "time": "12pm"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Add clean room to my tasks for today", "intent": "create", "tags": {"task": "clean room", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "urgent finish the essay by friday 5pm", "intent": "create", "tags": {"task": "finish the essay", "date": "friday", "time": "5pm", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "ASAP schedule 2 hours to fix the backend today", "intent": "create", "tags": {"duration": "2 hours", "date": "today", "priority": "ASAP"}, "tags_trusted": false, "source": "old", "pending": false}
+{"text": "Remind me to go for a run by July 5 12pm", "intent": "create", "tags": {"task": "run", "date": "July 5", "time": "12pm"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Add clean room to my tasks for today", "intent": "create", "tags": {"task": "clean room", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "urgent finish the essay by friday 5pm", "intent": "create", "tags": {"task": "finish the essay", "date": "friday", "time": "5pm", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "ASAP schedule 2 hours to fix the backend today", "intent": "create", "tags": {"duration": "2 hours", "date": "today", "priority": "ASAP"}, "tags_trusted": false, "source": "old", "pending": true}
 {"text": "important: study IELTS for 3 hours tomorrow morning", "intent": "create", "tags": {"task": "study IELTS", "duration": "3 hours", "date": "tomorrow", "time": "morning", "priority": "important"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "not urgent, add laundry for saturday", "intent": "create", "tags": {"task": "laundry", "date": "saturday", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "high priority pay rent by 2026-07-01", "intent": "create", "tags": {"task": "pay rent", "date": "2026-07-01", "priority": "high priority"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "important interview prep for 90 minutes next week", "intent": "create", "tags": {"task": "interview prep", "duration": "90 minutes", "date": "next week", "priority": "important"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "important interview prep for 90 minutes next week", "intent": "create", "tags": {"task": "interview prep", "duration": "90 minutes", "date": "next week", "priority": "important"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "low priority review Java code for 1 hour sunday", "intent": "create", "tags": {"task": "review Java code", "duration": "1 hour", "date": "sunday", "priority": "low priority"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "please add groceries tomorrow afternoon", "intent": "create", "tags": {"date": "tomorrow", "time": "afternoon"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "I need a quick 30 min run today", "intent": "create", "tags": {"task": "run", "duration": "30 min", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "study 2h tmrw", "intent": "create", "tags": {"task": "study", "duration": "2h"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "gym tomorow 1hr", "intent": "create", "tags": {"task": "gym", "duration": "1hr"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "finish report b4 friday", "intent": "create", "tags": {"task": "finish report", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "add a 1.5hr study block this afternoon", "intent": "create", "tags": {"task": "study", "duration": "1.5hr", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "finish report b4 friday", "intent": "create", "tags": {"task": "finish report", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "add a 1.5hr study block this afternoon", "intent": "create", "tags": {"task": "study", "duration": "1.5hr", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "3 hrs for COMP 348 before monday", "intent": "create", "tags": {"duration": "3 hrs", "date": "monday"}, "tags_trusted": false, "source": "old", "pending": true}
-{"text": "set aside 6 hours next week for AI project", "intent": "create", "tags": {"task": "AI project", "duration": "6 hours", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "call professor at 9:30am tomorrow", "intent": "create", "tags": {"task": "call professor", "date": "tomorrow", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Put laundry on my list", "intent": "create", "tags": {"task": "laundry"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "set aside 6 hours next week for AI project", "intent": "create", "tags": {"task": "AI project", "duration": "6 hours", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "call professor at 9:30am tomorrow", "intent": "create", "tags": {"task": "call professor", "date": "tomorrow", "time": "9:30am"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Put laundry on my list", "intent": "create", "tags": {"task": "laundry"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I should update my resume", "intent": "create", "tags": {}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "remind me about rent", "intent": "create", "tags": {}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "I need 2 hours for something school related", "intent": "create", "tags": {"duration": "2 hours"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "block 30 minutes for a task", "intent": "create", "tags": {"task": "task", "duration": "30 minutes"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "practice speaking", "intent": "create", "tags": {}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "front end redesign tomorrow", "intent": "create", "tags": {"date": "tomorrow"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "internship applications next week", "intent": "create", "tags": {"task": "internship applications", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "assignment 3 friday", "intent": "create", "tags": {"task": "assignment 3", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "internship applications next week", "intent": "create", "tags": {"task": "internship applications", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "assignment 3 friday", "intent": "create", "tags": {"task": "assignment 3", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Need groceries tonight", "intent": "create", "tags": {"date": "tonight"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "clean room morning", "intent": "create", "tags": {"task": "clean room", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "do slides evening", "intent": "create", "tags": {"time": "evening"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "read notes 20 minutes", "intent": "create", "tags": {"task": "read notes", "duration": "20 minutes"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "write essay 2 hours", "intent": "create", "tags": {"task": "write essay", "duration": "2 hours"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "study from 7pm", "intent": "create", "tags": {"task": "study", "time": "7pm"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "study from 7pm", "intent": "create", "tags": {"task": "study", "time": "7pm"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "gym at 6:15pm", "intent": "create", "tags": {"task": "gym", "time": "6:15pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "book dentist on July 8", "intent": "create", "tags": {"date": "July 8"}, "tags_trusted": false, "source": "old", "pending": true}
 {"text": "finish assignment on 2026-07-02", "intent": "create", "tags": {"task": "finish assignment", "date": "2026-07-02"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "prepare slides 90 min by 2026-07-03", "intent": "create", "tags": {"duration": "90 min", "date": "2026-07-03"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "study 10hrs before next Friday", "intent": "create", "tags": {"task": "study", "duration": "10hrs", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "grocery shopping saturday morning", "intent": "create", "tags": {"date": "saturday", "time": "morning"}, "tags_trusted": false, "source": "old", "pending": true}
+{"text": "grocery shopping saturday morning", "intent": "create", "tags": {"date": "saturday", "time": "morning"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "run sunday evening 45 minutes", "intent": "create", "tags": {"task": "run", "duration": "45 minutes", "date": "sunday", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "review OS notes for 4 hours this week", "intent": "create", "tags": {"task": "review OS notes", "duration": "4 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "schedule interview prep at 8am monday", "intent": "create", "tags": {"task": "interview prep", "date": "monday", "time": "8am"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Do I have anything Friday?", "intent": "view", "tags": {"date": "Friday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "what tasks are due this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "schedule interview prep at 8am monday", "intent": "create", "tags": {"task": "interview prep", "date": "monday", "time": "8am"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Do I have anything Friday?", "intent": "view", "tags": {"date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what tasks are due this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "am I busy tonight?", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what do I have tomorrow morning", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show my tasks for this afternoon", "intent": "view", "tags": {"time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what's on for sunday", "intent": "view", "tags": {"date": "sunday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what's on for sunday", "intent": "view", "tags": {"date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "any plans saturday?", "intent": "view", "tags": {"date": "saturday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what do I need to do tuesday", "intent": "view", "tags": {"date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show wednesday tasks", "intent": "view", "tags": {"date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is my thursday calendar", "intent": "view", "tags": {"date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "my schedule tomorrow pls", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "do i have stuff in the evening", "intent": "view", "tags": {"time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "do i have stuff in the evening", "intent": "view", "tags": {"time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what's due tomorrow", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what assignments are due friday", "intent": "view", "tags": {"date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "what do I have this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what do I have next week", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what do I have next week", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "can you list today's schedule", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "can you list tomorrow schedule", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "show me evening tasks today", "intent": "view", "tags": {"date": "today", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "show me morning tasks tomorrow", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "show me morning tasks tomorrow", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "what's my calendar for 2026-07-04", "intent": "view", "tags": {"date": "2026-07-04"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "anything planned on 2026-07-05", "intent": "view", "tags": {"date": "2026-07-05"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what do I have on July 6", "intent": "view", "tags": {"date": "July 6"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "what are my tasks tonight", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "what's my todo list", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what's my todo list", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "show all my tasks", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what are my deadlines this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what are my deadlines this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what deadlines are next week", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "do I have gym tomorrow?", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have gym today?", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "is there anything for COMP 348 monday", "intent": "view", "tags": {"date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what's happening saturday afternoon", "intent": "view", "tags": {"date": "saturday", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what's happening saturday afternoon", "intent": "view", "tags": {"date": "saturday", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "anything sunday evening", "intent": "view", "tags": {"date": "sunday", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "today's plan?", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "tmrw schedule", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "tomorow tasks", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "tomorow tasks", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "monday todo", "intent": "view", "tags": {"date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "this week plan", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is my workload today", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "show my day tomorrow", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what did I put for thursday", "intent": "view", "tags": {"date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "check my schedule for tonight", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "show my day tomorrow", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what did I put for thursday", "intent": "view", "tags": {"date": "thursday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "check my schedule for tonight", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "check my schedule for Thursday", "intent": "view", "tags": {"date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Where can I put IELTS speaking practice next week?", "intent": "free_time", "tags": {"task": "IELTS speaking practice", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you find me a slot for laundry tonight?", "intent": "free_time", "tags": {"task": "laundry", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Help me fit a 90 minute run this week", "intent": "free_time", "tags": {"task": "run", "duration": "90 minute", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Help me fit a 90 minute run this week", "intent": "free_time", "tags": {"task": "run", "duration": "90 minute", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "When should I do groceries tomorrow?", "intent": "free_time", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Find a free time for interview prep monday", "intent": "free_time", "tags": {"task": "interview prep", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can I squeeze in 3 hours of COMP 348 before friday?", "intent": "free_time", "tags": {"duration": "3 hours", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "When is the best time to clean my room this weekend", "intent": "free_time", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Help me plan 4 hours for essay this week", "intent": "free_time", "tags": {"task": "essay", "duration": "4 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Can you suggest time for resume update tomorrow morning?", "intent": "free_time", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Help me plan 4 hours for essay this week", "intent": "free_time", "tags": {"task": "essay", "duration": "4 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Can you suggest time for resume update tomorrow morning?", "intent": "free_time", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Where can I fit backend debugging today?", "intent": "free_time", "tags": {"task": "backend debugging", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Suggest a morning time for IELTS", "intent": "free_time", "tags": {"time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "When can I do 45 minutes of reading tonight?", "intent": "free_time", "tags": {"task": "reading", "duration": "45 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "fit in 2hrs of studying tmrw", "intent": "free_time", "tags": {"task": "studying", "duration": "2hrs"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "When can I do 45 minutes of reading tonight?", "intent": "free_time", "tags": {"task": "reading", "duration": "45 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "fit in 2hrs of studying tmrw", "intent": "free_time", "tags": {"task": "studying", "duration": "2hrs"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "need a slot for gym tomorow", "intent": "free_time", "tags": {"task": "gym"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Can you find 1.5 hours for project work next week?", "intent": "free_time", "tags": {"task": "project work", "duration": "1.5 hours", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Can you find 1.5 hours for project work next week?", "intent": "free_time", "tags": {"task": "project work", "duration": "1.5 hours", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "When can I practice presentation slides before thursday?", "intent": "free_time", "tags": {"task": "presentation slides", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Find time for dentist appointment friday afternoon", "intent": "free_time", "tags": {"task": "dentist appointment", "date": "friday", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Find time for dentist appointment friday afternoon", "intent": "free_time", "tags": {"task": "dentist appointment", "date": "friday", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "When can I call mom today?", "intent": "free_time", "tags": {"task": "call mom", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Help me fit 30 minutes of meditation tomorrow", "intent": "free_time", "tags": {"task": "meditation", "duration": "30 minutes", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you suggest a time to pay rent by 2026-07-01?", "intent": "free_time", "tags": {"task": "pay rent", "date": "2026-07-01"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Where can I put a 6 hour study block this week?", "intent": "free_time", "tags": {"task": "study block", "duration": "6 hour", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Where can I put a 6 hour study block this week?", "intent": "free_time", "tags": {"task": "study block", "duration": "6 hour", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need free time for laundry saturday morning", "intent": "free_time", "tags": {"task": "laundry", "date": "saturday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Find the best slot for coding practice sunday", "intent": "free_time", "tags": {"task": "coding practice", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Find the best slot for coding practice sunday", "intent": "free_time", "tags": {"task": "coding practice", "date": "sunday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "When can I work on frontend redesign this afternoon?", "intent": "free_time", "tags": {"task": "frontend redesign", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Please suggest times for job applications next week", "intent": "free_time", "tags": {"task": "job applications", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Please suggest times for job applications next week", "intent": "free_time", "tags": {"task": "job applications", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you fit a 10 hour study plan before friday?", "intent": "free_time", "tags": {"task": "study plan", "duration": "10 hour", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Find time urgently for report writing today", "intent": "free_time", "tags": {"task": "report writing", "date": "today", "priority": "urgently"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "ASAP find a time for MongoDB fix tomorrow", "intent": "free_time", "tags": {"task": "MongoDB fix", "date": "tomorrow", "priority": "ASAP"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Low priority, find time for cleaning next week", "intent": "free_time", "tags": {"task": "cleaning", "date": "next week", "priority": "Low priority"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you fit groceries around my schedule today?", "intent": "free_time", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Where is a free 2 hour window tomorrow evening?", "intent": "free_time", "tags": {"task": "free 2 hour window", "duration": "2 hour", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Find me time to study monday morning", "intent": "free_time", "tags": {"task": "study", "date": "monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Find me time to study monday morning", "intent": "free_time", "tags": {"task": "study", "date": "monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "When can I do a 3hr gym session this week", "intent": "free_time", "tags": {"task": "gym", "duration": "3hr", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Suggest when to email professor before wednesday", "intent": "free_time", "tags": {"task": "email professor", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Suggest when to email professor before wednesday", "intent": "free_time", "tags": {"task": "email professor", "date": "wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Can I fit reading on thursday night?", "intent": "free_time", "tags": {"task": "reading", "date": "thursday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Where should I schedule 90 min for IELTS speaking?", "intent": "free_time", "tags": {"task": "IELTS speaking", "duration": "90 min"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Where should I schedule 90 min for IELTS speaking?", "intent": "free_time", "tags": {"task": "IELTS speaking", "duration": "90 min"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "find me a study slot", "intent": "free_time", "tags": {"task": "study"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "when can i do laundry", "intent": "free_time", "tags": {"task": "laundry"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "where can I put gym", "intent": "free_time", "tags": {"task": "gym"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "when can i do laundry", "intent": "free_time", "tags": {"task": "laundry"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "where can I put gym", "intent": "free_time", "tags": {"task": "gym"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Find time for presentation practice 1 hour sunday evening", "intent": "free_time", "tags": {"task": "presentation practice", "duration": "1 hour", "date": "sunday", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "When can I squeeze in paying bills tomorrow?", "intent": "free_time", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "When can I squeeze in paying bills tomorrow?", "intent": "free_time", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you suggest the earliest time for studying today?", "intent": "free_time", "tags": {"task": "studying", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "when should i do 20 minutes of flashcards friday", "intent": "free_time", "tags": {"task": "flashcards", "duration": "20 minutes", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "when should i do 20 minutes of flashcards friday", "intent": "free_time", "tags": {"task": "flashcards", "duration": "20 minutes", "date": "friday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "need help fitting an hour of reading tomorrow morning", "intent": "free_time", "tags": {"task": "reading", "duration": "an hour", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what's the weather today", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what's the weather today", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "who is the prime minister of Canada", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I love pizza", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what does stochastic mean", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what does stochastic mean", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "translate this sentence to Vietnamese", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what is 2 plus 2", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what is 2 plus 2", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "can you explain JWT", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "write a poem about school", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "write a poem about school", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how do I clone a GitHub repo", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "what time is it in Tokyo", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "give me IELTS tips", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what time is it in Tokyo", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "give me IELTS tips", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "is MongoDB free", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what should I wear today", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "summarize this paragraph", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "summarize this paragraph", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "generate a logo idea", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what is the difference between DFS and BFS", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what is the difference between DFS and BFS", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is a belief state", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "draw a cat", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what does this error mean", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "can you forecast IELTS topics", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "can you forecast IELTS topics", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I got quizz must be done before tuesday", "intent": "create", "tags": {"task": "quiz", "date": "tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "There are the exam i must review before i took it on friday", "intent": "create", "tags": {"date": "friday"}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "I have the assignment and i must done it before midnight 19/7", "intent": "create", "tags": {"task": "assignment", "date": "19/7", "time": "midnight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I must make a reminder for my girlfriend to register for summer course in 2/7 (2/september)", "intent": "create", "tags": {"date": "2/7"}, "tags_trusted": false, "source": "old", "pending": true}
+{"text": "There are the exam i must review before i took it on friday", "intent": "create", "tags": {"date": "friday"}, "tags_trusted": false, "source": "old", "pending": true}
+{"text": "I have the assignment and i must done it before midnight 19/7", "intent": "create", "tags": {"task": "assignment", "date": "19/7", "time": "midnight"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I must make a reminder for my girlfriend to register for summer course in 2/7 (2/september)", "intent": "create", "tags": {"date": "2/7"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "Add gym for tomorrow morning", "intent": "create", "tags": {"task": "gym", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to study COMP 348 for 3 hours this week", "intent": "create", "tags": {"task": "study COMP 348", "duration": "3 hours", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I must finish the backend before monday", "intent": "create", "tags": {"task": "finish the backend", "date": "monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Need to review my exam before Friday", "intent": "create", "tags": {"task": "review my exam", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Put assignment work tomorrow afternoon", "intent": "create", "tags": {"task": "assignment work", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Put assignment work tomorrow afternoon", "intent": "create", "tags": {"task": "assignment work", "date": "tomorrow", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Add a task to clean my room today", "intent": "create", "tags": {"task": "clean my room", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Create task for laundry tonight", "intent": "create", "tags": {"task": "laundry", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to prepare presentation by Thursday 3pm", "intent": "create", "tags": {"task": "prepare presentation", "date": "Thursday", "time": "3pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Schedule study session for tomorrow 9am", "intent": "create", "tags": {"task": "study session", "date": "tomorrow", "time": "9am"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to finish report by 2026-07-10", "intent": "create", "tags": {"task": "finish report", "date": "2026-07-10"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Add dentist appointment on 2026-07-15 at 10am", "intent": "create", "tags": {"task": "dentist appointment", "date": "2026-07-15", "time": "10am"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Add dentist appointment on 2026-07-15 at 10am", "intent": "create", "tags": {"task": "dentist appointment", "date": "2026-07-15", "time": "10am"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to submit my assignment before midnight 19/7", "intent": "create", "tags": {"task": "assignment", "date": "19/7", "time": "midnight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Set high priority for project demo tomorrow", "intent": "create", "tags": {"task": "project demo", "date": "tomorrow", "priority": "high priority"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "urgent finish database setup tonight", "intent": "create", "tags": {"task": "finish database setup", "date": "tonight", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "ASAP fix login page", "intent": "create", "tags": {"task": "fix login page", "priority": "ASAP"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "low priority organize my folders this week", "intent": "create", "tags": {"task": "organize my folders", "date": "this week", "priority": "low priority"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need to practice speaking for 30 minutes every evening", "intent": "create", "tags": {"task": "practice speaking", "duration": "30 minutes", "time": "evening", "repeat": "every evening"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I need to practice speaking for 30 minutes every evening", "intent": "create", "tags": {"task": "practice speaking", "duration": "30 minutes", "time": "evening", "repeat": "every evening"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "add 45 min for IELTS listening today", "intent": "create", "tags": {"task": "IELTS listening", "duration": "45 min", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I must do grocery shopping tomorrow", "intent": "create", "tags": {"task": "grocery shopping", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Put 1.5 hours for coding practice on Saturday", "intent": "create", "tags": {"task": "coding practice", "duration": "1.5 hours", "date": "Saturday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Need to pay rent by 2026-07-01", "intent": "create", "tags": {"task": "pay rent", "date": "2026-07-01"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Remind me to drink water", "intent": "create", "tags": {"task": "drink water"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Schedule 20 minutes to review vocabulary tonight", "intent": "create", "tags": {"task": "review vocabulary", "duration": "20 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "I should revise my essay before Sunday", "intent": "create", "tags": {"task": "revise my essay", "date": "Sunday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Create a reminder to register for summer course on 2026-09-02", "intent": "create", "tags": {"task": "register for summer course", "date": "2026-09-02"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Remind me to drink water", "intent": "create", "tags": {"task": "drink water"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Schedule 20 minutes to review vocabulary tonight", "intent": "create", "tags": {"task": "review vocabulary", "duration": "20 minutes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I should revise my essay before Sunday", "intent": "create", "tags": {"task": "revise my essay", "date": "Sunday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Create a reminder to register for summer course on 2026-09-02", "intent": "create", "tags": {"task": "register for summer course", "date": "2026-09-02"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I must make a reminder for my girlfriend to register summer course in 2/7", "intent": "create", "tags": {"date": "2/7"}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "Need to finish application by Monday 5pm", "intent": "create", "tags": {"task": "finish application", "date": "Monday", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I have to send resume before 11pm tonight", "intent": "create", "tags": {"task": "send resume", "date": "tonight", "time": "11pm"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I have to send resume before 11pm tonight", "intent": "create", "tags": {"task": "send resume", "date": "tonight", "time": "11pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need 4 hours for system design doc before Friday", "intent": "create", "tags": {"task": "system design doc", "duration": "4 hours", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "set task: update README by tonight", "intent": "create", "tags": {"task": "update README", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "set task: update README by tonight", "intent": "create", "tags": {"task": "update README", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I need to do my English homework today", "intent": "create", "tags": {"task": "English homework", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "finish math questions tomorrow evening", "intent": "create", "tags": {"task": "math questions", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "finish math questions tomorrow evening", "intent": "create", "tags": {"task": "math questions", "date": "tomorrow", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to review slides for 25 minutes", "intent": "create", "tags": {"task": "review slides", "duration": "25 minutes"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "make time for breakfast tomorrow morning", "intent": "create", "tags": {"task": "breakfast", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I want to nap for 30 mins this afternoon", "intent": "create", "tags": {"task": "nap", "duration": "30 mins", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
@@ -1322,16 +1563,16 @@
 {"text": "Need to finish mongo setup before tomorrow", "intent": "create", "tags": {"task": "mongo setup", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I have to upload my document by Thursday noon", "intent": "create", "tags": {"task": "upload my document", "date": "Thursday", "time": "noon"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I need 10 hours to train the model before next week", "intent": "create", "tags": {"task": "train the model", "duration": "10 hours", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I want to study algorithms monday morning", "intent": "create", "tags": {"task": "study algorithms", "date": "monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Remind me to renew my bus pass by 2026-07-31", "intent": "create", "tags": {"task": "renew my bus pass", "date": "2026-07-31"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I want to study algorithms monday morning", "intent": "create", "tags": {"task": "study algorithms", "date": "monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Remind me to renew my bus pass by 2026-07-31", "intent": "create", "tags": {"task": "renew my bus pass", "date": "2026-07-31"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to do dishes tonight", "intent": "create", "tags": {"task": "do dishes", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Plan 2 hours for database homework Friday", "intent": "create", "tags": {"task": "database homework", "duration": "2 hours", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Put project testing on my schedule tomorrow", "intent": "create", "tags": {"task": "project testing", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "I must review chapter 5 for 1 hour tonight", "intent": "create", "tags": {"task": "review chapter 5", "duration": "1 hour", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Add a reminder for vaccine appointment on 2026-08-03 at 14:30", "intent": "create", "tags": {"task": "vaccine appointment", "date": "2026-08-03", "time": "14:30"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Plan 2 hours for database homework Friday", "intent": "create", "tags": {"task": "database homework", "duration": "2 hours", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Put project testing on my schedule tomorrow", "intent": "create", "tags": {"task": "project testing", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I must review chapter 5 for 1 hour tonight", "intent": "create", "tags": {"task": "review chapter 5", "duration": "1 hour", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Add a reminder for vaccine appointment on 2026-08-03 at 14:30", "intent": "create", "tags": {"task": "vaccine appointment", "date": "2026-08-03", "time": "14:30"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Schedule 3 hours for final project this weekend", "intent": "create", "tags": {"task": "final project", "duration": "3 hours"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I have to practice piano today evening", "intent": "create", "tags": {"task": "practice piano", "date": "today", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Add 50 minutes for statistics review Thursday", "intent": "create", "tags": {"task": "statistics review", "duration": "50 minutes", "date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I have to practice piano today evening", "intent": "create", "tags": {"task": "practice piano", "date": "today", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Add 50 minutes for statistics review Thursday", "intent": "create", "tags": {"task": "statistics review", "duration": "50 minutes", "date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Please add lunch with Alex on 2026-07-05 at 12:30", "intent": "create", "tags": {"task": "lunch with Alex", "date": "2026-07-05", "time": "12:30"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to work on my resume this afternoon", "intent": "create", "tags": {"task": "work on my resume", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Add low priority task to read AI article this week", "intent": "create", "tags": {"task": "read AI article", "date": "this week", "priority": "low priority"}, "tags_trusted": true, "source": "old", "pending": false}
@@ -1340,108 +1581,108 @@
 {"text": "Add task to test API before Tuesday", "intent": "create", "tags": {"task": "test API", "date": "Tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Need to check deployment logs today at 7pm", "intent": "create", "tags": {"task": "check deployment logs", "date": "today", "time": "7pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I have to clean my desk before tonight", "intent": "create", "tags": {"task": "clean my desk", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Put 30 mins for stretching tonight", "intent": "create", "tags": {"task": "stretching", "duration": "30 mins", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I must buy groceries after class tomorrow", "intent": "create", "tags": {"task": "buy groceries", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Put 30 mins for stretching tonight", "intent": "create", "tags": {"task": "stretching", "duration": "30 mins", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I must buy groceries after class tomorrow", "intent": "create", "tags": {"task": "buy groceries", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Create task for dentist form next week", "intent": "create", "tags": {"task": "dentist form", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I want to study React for 2 hours Saturday morning", "intent": "create", "tags": {"task": "study React", "duration": "2 hours", "date": "Saturday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I want to study React for 2 hours Saturday morning", "intent": "create", "tags": {"task": "study React", "duration": "2 hours", "date": "Saturday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to finish slides before friday 17:00", "intent": "create", "tags": {"task": "finish slides", "date": "friday", "time": "17:00"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "please schedule laundry for sunday evening", "intent": "create", "tags": {"task": "laundry", "date": "sunday", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I have to send message to mentor tomorrow morning", "intent": "create", "tags": {"task": "send message to mentor", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "Add urgent task: fix payment bug by today", "intent": "create", "tags": {"task": "fix payment bug", "date": "today", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I have to send message to mentor tomorrow morning", "intent": "create", "tags": {"task": "send message to mentor", "date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Add urgent task: fix payment bug by today", "intent": "create", "tags": {"task": "fix payment bug", "date": "today", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need to backup my files this week", "intent": "create", "tags": {"task": "backup my files", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Remind me to check email at 09:30 tomorrow", "intent": "create", "tags": {"task": "check email", "date": "tomorrow", "time": "09:30"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I want to do 2 hours of IELTS reading before Thursday", "intent": "create", "tags": {"task": "IELTS reading", "duration": "2 hours", "date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Set task to prepare lunch today", "intent": "create", "tags": {"task": "prepare lunch", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I must complete onboarding form by 2026-07-12", "intent": "create", "tags": {"task": "complete onboarding form", "date": "2026-07-12"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "need 5hrs for machine learning assignment next week", "intent": "create", "tags": {"task": "machine learning assignment", "duration": "5hrs", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I must complete onboarding form by 2026-07-12", "intent": "create", "tags": {"task": "complete onboarding form", "date": "2026-07-12"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "need 5hrs for machine learning assignment next week", "intent": "create", "tags": {"task": "machine learning assignment", "duration": "5hrs", "date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have anything on Tuesday?", "intent": "view", "tags": {"date": "Tuesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "What's my schedule this week?", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Any tasks today?", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you show tomorrow tasks?", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what's my day looking like", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what's my day looking like", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show me all tasks for next week", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what assignment do i have this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what is on calendar Wednesday", "intent": "view", "tags": {"date": "Wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what assignment do i have this week", "intent": "view", "tags": {"date": "this week"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what is on calendar Wednesday", "intent": "view", "tags": {"date": "Wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have something due Sunday?", "intent": "view", "tags": {"date": "Sunday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "What tasks are due before Friday?", "intent": "view", "tags": {"date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show my evening plan tonight", "intent": "view", "tags": {"date": "tonight", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what is planned tomorrow morning", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what is planned tomorrow morning", "intent": "view", "tags": {"date": "tomorrow", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "anything important today?", "intent": "view", "tags": {"date": "today", "priority": "important"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what do I need to finish today", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "What is happening next week?", "intent": "view", "tags": {"date": "next week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "check today schedule pls", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have any meeting tomorrow?", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Can you list everything for Monday?", "intent": "view", "tags": {"date": "Monday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Can you list everything for Monday?", "intent": "view", "tags": {"date": "Monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Any reminders for today?", "intent": "view", "tags": {"date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "what do i have on 2026-07-15", "intent": "view", "tags": {"date": "2026-07-15"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "tell me my tasks due at 5pm today", "intent": "view", "tags": {"date": "today", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what do i have on 2026-07-15", "intent": "view", "tags": {"date": "2026-07-15"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "tell me my tasks due at 5pm today", "intent": "view", "tags": {"date": "today", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "What did I plan for afternoon?", "intent": "view", "tags": {"time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have a deadline tonight?", "intent": "view", "tags": {"date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show me urgent tasks for this week", "intent": "view", "tags": {"date": "this week", "priority": "urgent"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "What are my low priority tasks?", "intent": "view", "tags": {"priority": "low priority"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "What are my low priority tasks?", "intent": "view", "tags": {"priority": "low priority"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Can you open my schedule?", "intent": "view", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Find me time to study tomorrow", "intent": "free_time", "tags": {"task": "study", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Find me time to study tomorrow", "intent": "free_time", "tags": {"task": "study", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Where can I put a 2 hour coding session this week?", "intent": "free_time", "tags": {"task": "coding session", "duration": "2 hour", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you help me schedule reading tonight?", "intent": "free_time", "tags": {"task": "reading", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I need a free slot for laundry tomorrow", "intent": "free_time", "tags": {"task": "laundry", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "When should I do my assignment before Friday?", "intent": "free_time", "tags": {"task": "assignment", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "When should I do my assignment before Friday?", "intent": "free_time", "tags": {"task": "assignment", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Find a morning time for IELTS speaking", "intent": "free_time", "tags": {"task": "IELTS speaking", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Do I have time for gym today?", "intent": "free_time", "tags": {"task": "gym", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Fit in 90 minutes of React practice this week", "intent": "free_time", "tags": {"task": "React practice", "duration": "90 minutes", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Suggest a time to call mom tomorrow", "intent": "free_time", "tags": {"task": "call mom", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Suggest a time to call mom tomorrow", "intent": "free_time", "tags": {"task": "call mom", "date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you find a 30 min slot for vocabulary tonight?", "intent": "free_time", "tags": {"task": "vocabulary", "duration": "30 min", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Where should I place my study block on Wednesday?", "intent": "free_time", "tags": {"task": "study block", "date": "Wednesday"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Where should I place my study block on Wednesday?", "intent": "free_time", "tags": {"task": "study block", "date": "Wednesday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Find me free time before Thursday for slides", "intent": "free_time", "tags": {"task": "slides", "date": "Thursday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Can I fit project testing today?", "intent": "free_time", "tags": {"task": "project testing", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Can I fit project testing today?", "intent": "free_time", "tags": {"task": "project testing", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Where can I add 1 hour for interview prep this week?", "intent": "free_time", "tags": {"task": "interview prep", "duration": "1 hour", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need help finding time for database homework", "intent": "free_time", "tags": {"task": "database homework"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I need help finding time for database homework", "intent": "free_time", "tags": {"task": "database homework"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "When is the best time to review exam before Friday?", "intent": "free_time", "tags": {"task": "review exam", "date": "Friday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Fit my workout somewhere tonight", "intent": "free_time", "tags": {"task": "workout", "date": "tonight"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Can you find time for lunch with Alex on Sunday?", "intent": "free_time", "tags": {"task": "lunch with Alex", "date": "Sunday"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Where can I put 45 mins of reading today?", "intent": "free_time", "tags": {"task": "reading", "duration": "45 mins", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Find me a free evening for cleaning this week", "intent": "free_time", "tags": {"task": "cleaning", "date": "this week", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Where can I put 45 mins of reading today?", "intent": "free_time", "tags": {"task": "reading", "duration": "45 mins", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "Find me a free evening for cleaning this week", "intent": "free_time", "tags": {"task": "cleaning", "date": "this week", "time": "evening"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "When can I practice piano this week?", "intent": "free_time", "tags": {"task": "practice piano", "date": "this week"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Help me find time to send applications today", "intent": "free_time", "tags": {"task": "send applications", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Help me find time to send applications today", "intent": "free_time", "tags": {"task": "send applications", "date": "today"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "Can you place a 20 minute break this afternoon?", "intent": "free_time", "tags": {"task": "break", "duration": "20 minute", "time": "afternoon"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Where can I fit a quick nap today?", "intent": "free_time", "tags": {"task": "nap", "date": "today"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "Suggest a slot for studying algorithms Monday morning", "intent": "free_time", "tags": {"task": "studying algorithms", "date": "Monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "Suggest a slot for studying algorithms Monday morning", "intent": "free_time", "tags": {"task": "studying algorithms", "date": "Monday", "time": "morning"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "I want to fit gym before 5pm today", "intent": "free_time", "tags": {"task": "gym", "date": "today", "time": "5pm"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "Find time for group meeting on 2026-07-09", "intent": "free_time", "tags": {"task": "group meeting", "date": "2026-07-09"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "can you explain how this app works", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is the weather today", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I don't understand", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "why is my task missing", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "why is my task missing", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "delete my task", "intent": "delete", "tags": {}, "tags_trusted": false, "source": "old", "pending": false}
 {"text": "edit my gym task", "intent": "change", "tags": {}, "tags_trusted": false, "source": "old", "pending": false}
-{"text": "mark assignment as done", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "change the app color", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "my name is Tuan", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "mark assignment as done", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "change the app color", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "my name is Tuan", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "are you working", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "teach me JavaScript", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "summarize my notes", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "I want pizza", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I want pizza", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "nothing", "intent": "unknown", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I got quizz of comp 348 tommorow at 6h30pm", "intent": "create", "tags": {"task": "quizz of comp 348", "time": "6h30pm"}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "i dont need time", "intent": "create", "tags": {"task": "i dont need time"}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "no time needed", "intent": "create", "tags": {"task": "no time needed"}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "i dont need time", "intent": "create", "tags": {"task": "i dont need time"}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "no time needed", "intent": "create", "tags": {"task": "no time needed"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "What is my plan of 20 september", "intent": "view", "tags": {"date": "20 september"}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "what is my plan for tomorrow", "intent": "view", "tags": {"date": "tomorrow"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "show my agenda for Monday", "intent": "view", "tags": {"date": "Monday"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what's my plan on 2026-09-20", "intent": "view", "tags": {"date": "2026-09-20"}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hello", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "hey", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "hey", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hey there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hi there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hello there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "good evening", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "morning", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "morning", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "yo", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "sup", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "sup", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hiya", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hii", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hey buddy", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "hi schedule companion", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "hello again", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "hi schedule companion", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "hello again", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "good day", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "greetings", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "hi how are you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
@@ -1449,84 +1690,84 @@
 {"text": "hello friend", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "good morning everyone", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hey what's good", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "hi u there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "hi u there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "hello hello", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "hey hey", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thank you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "thanks a lot", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "thank you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "thanks a lot", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "thanks bro", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thanks man", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "thanks man", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "thx", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "tysm", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "much appreciated", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "tysm", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "much appreciated", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "appreciate it", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "thanks for helping", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thank you very much", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "thank you very much", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "thanks a bunch", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "cheers", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thanks schedule companion", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "thanks schedule companion", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "ok thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "alright thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "perfect thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "perfect thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "great thanks", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "thanks that helps", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "really appreciate it", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thanks for the help", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "thank you kindly", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "thanks mate", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "tyvm", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "thanks for the help", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "thank you kindly", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "thanks mate", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "tyvm", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "thanks again", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "bye", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "goodbye", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "see you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "goodbye", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "see you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "see you later", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "see ya", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "talk later", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "good night", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "night", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "gotta go", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "I'm leaving", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "night", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "gotta go", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I'm leaving", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "bye bye", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "later", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "signing off", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "that's all for now", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "signing off", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "that's all for now", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "ok bye", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "goodbye for now", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "see you tomorrow", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "have a good one", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "cya", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "cya", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "peace out", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I'm done for today", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "logging off", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what can you do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what do you do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how does this app work", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how do I use this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "help me understand", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what do you do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how does this app work", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how do I use this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "help me understand", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "give me examples", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "explain what you do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "show me what you can do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I need help using this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I need help using this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how do I schedule something", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what commands work", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I'm new here", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "I'm new here", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "first time using this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "not sure what to type", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is this app", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "can you explain yourself", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how should I talk to you", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "what kind of messages work", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "what kind of messages work", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "guide me", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "instructions please", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "instructions please", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I don't know how to start", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "hello how are you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how are you", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how are you doing", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "how are you doing", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "how's it going", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how you doing", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "doing fine", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "not bad", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "not bad", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "this is cool", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "nice app", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I like this", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
@@ -1534,44 +1775,44 @@
 {"text": "lol", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "haha", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "got it", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "makes sense", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "makes sense", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "fair enough", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "I'm tired today", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "I'm tired today", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "long day", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "busy week", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "nothing much", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "all good here", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "pretty good", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I'm okay", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "feeling stressed", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "feeling stressed", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "need a break", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "are you there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "hello anyone there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "can you help me", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "hello anyone there", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "can you help me", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "ok got it", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "I like this chatbot", "intent": "chat", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "who are you", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "tell me your capabilities", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "what can this bot do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "tell me your capabilities", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "what can this bot do", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how can you support me", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "help me understand what you support", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "what is this chatbot for", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how do I create a task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "how to create a task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "walk me through scheduling", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how do I create a task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "how to create a task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "walk me through scheduling", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "step by step how to use this", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how do I view my schedule", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how to check my calendar", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how to check my calendar", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how do I find free time", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how to find open slots", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how to find open slots", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how do I reschedule a task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how to move a task to another day", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "how to update my profile", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
-{"text": "getting started guide", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "tutorial please", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "how to update my profile", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "getting started guide", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
+{"text": "tutorial please", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "teach me how to use the app", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "how should I create my first task", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
-{"text": "instructions for scheduling", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
+{"text": "instructions for scheduling", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": true}
 {"text": "how do I use chat to plan my week", "intent": "help", "tags": {}, "tags_trusted": true, "source": "old", "pending": false}
 {"text": "fine", "intent": "confirm", "tags": {}, "pending": true, "tags_trusted": true, "source": "context"}
 {"text": "fine", "intent": "chat", "tags": {}, "pending": false, "tags_trusted": true, "source": "context"}

@@ -1,0 +1,30 @@
+{"text": "court hearing on the 9th at quarter to 10, very important", "intent": "create", "tags": {"task": "court hearing", "date": "the 9th", "time": "quarter to 10", "priority": "very important"}, "pending": false}
+{"text": "tax return has to be in by the 29th, high priority", "intent": "create", "tags": {"task": "tax return", "date": "the 29th", "priority": "high priority"}, "pending": false}
+{"text": "long walk with the dog saturday morning", "intent": "create", "tags": {"task": "long walk with the dog", "date": "saturday", "time": "morning"}, "pending": false}
+{"text": "nan's 80th is sunday the 24th at 1", "intent": "create", "tags": {"task": "nan's 80th", "date": "sunday the 24th", "time": "1"}, "pending": false}
+{"text": "internet technician due tuesday afternoon", "intent": "create", "tags": {"task": "internet technician", "date": "tuesday", "time": "afternoon"}, "pending": false}
+{"text": "passport photos need doing before the 18th", "intent": "create", "tags": {"task": "passport photos", "date": "the 18th"}, "pending": false}
+{"text": "job interview landed on the 12th, 10am, big one", "intent": "create", "tags": {"task": "job interview", "date": "the 12th", "time": "10am", "priority": "big one"}, "pending": false}
+{"text": "book the tyre place friday at 8:15", "intent": "create", "tags": {"task": "the tyre place", "date": "friday", "time": "8:15"}, "pending": false}
+{"text": "the delivery will come at half 1 instead", "intent": "change", "tags": {"task": "the delivery", "new_time": "half 1"}, "pending": false}
+{"text": "the lesson starts 15 minutes late", "intent": "change", "tags": {"task": "the lesson", "shift": "15 minutes"}, "pending": false}
+{"text": "eye test monday, not friday", "intent": "change", "tags": {"task": "eye test", "new_date": "monday", "date": "friday"}, "pending": false}
+{"text": "nudge the call forward ten minutes", "intent": "change", "tags": {"task": "the call", "shift": "ten minutes"}, "pending": false}
+{"text": "the form got rejected so it's not done", "intent": "change", "tags": {"task": "the form"}, "pending": false}
+{"text": "dinner can stretch to two and a half hours", "intent": "change", "tags": {"task": "dinner", "duration": "two and a half hours"}, "pending": false}
+{"text": "all the lessons should begin at half 4", "intent": "change", "tags": {"task": "lessons", "new_time": "half 4"}, "pending": false}
+{"text": "rename the car thing to rego renewal", "intent": "change", "tags": {"task": "car thing", "new_task": "rego renewal"}, "pending": false}
+{"text": "the marquee return can be deleted", "intent": "delete", "tags": {"task": "the marquee return"}, "pending": false}
+{"text": "the cooking class is over, delete the ones after the 5th", "intent": "delete", "tags": {"task": "cooking class", "date": "the 5th"}, "pending": false}
+{"text": "I double booked the audit, delete one", "intent": "delete", "tags": {"task": "the audit"}, "pending": false}
+{"text": "squash is off from next week, remove them", "intent": "delete", "tags": {"task": "squash", "date": "next week"}, "pending": false}
+{"text": "also the the 12th one", "intent": "delete", "tags": {"date": "the 12th"}, "pending": false}
+{"text": "delete the gym induction, I can't make it", "intent": "delete", "tags": {"task": "gym induction"}, "pending": false}
+{"text": "do I have an hour and a half the 25th arvo", "intent": "free_time", "tags": {"duration": "an hour and a half", "date": "the 25th", "time": "arvo"}, "pending": false}
+{"text": "give me some openings next friday for 2 hours", "intent": "free_time", "tags": {"date": "next friday", "duration": "2 hours"}, "pending": false}
+{"text": "where can a nap fit sunday", "intent": "free_time", "tags": {"task": "a nap", "date": "sunday"}, "pending": false}
+{"text": "what's on between the 5th and 9th", "intent": "view", "tags": {"date": "between the 5th and 9th"}, "pending": false}
+{"text": "how much time did I give revision", "intent": "view", "tags": {"task": "revision"}, "pending": false}
+{"text": "when am I seeing the hygienist", "intent": "view", "tags": {"task": "the hygienist"}, "pending": false}
+{"text": "whats happening the 9th to the 12th", "intent": "view", "tags": {"date": "the 9th to the 12th"}, "pending": false}
+{"text": "the vet one first", "intent": "confirm", "tags": {}, "pending": true}

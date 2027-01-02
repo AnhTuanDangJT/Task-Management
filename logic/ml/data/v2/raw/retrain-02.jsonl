@@ -1,0 +1,241 @@
+{"text": "eisteddfod for Noah the 20th, 3 hours", "intent": "create", "tags": {"task": "eisteddfod for Noah", "date": "the 20th", "duration": "3 hours"}}
+{"text": "welcome drinks for the interns friday 5:30", "intent": "create", "tags": {"task": "welcome drinks for the interns", "date": "friday", "time": "5:30"}}
+{"text": "the plumber is coming monday between 8 and 10", "intent": "create", "tags": {"task": "the plumber", "date": "monday", "time": "8 and 10"}}
+{"text": "meet the builder about the deck monday 7:30", "intent": "create", "tags": {"task": "meet the builder about the deck", "date": "monday", "time": "7:30"}}
+{"text": "got a mole check the 21st at half 2", "intent": "create", "tags": {"task": "mole check", "date": "the 21st", "time": "half 2"}}
+{"text": "dinner with the new neighbours saturday at 7", "intent": "create", "tags": {"task": "dinner with the new neighbours", "date": "saturday", "time": "7"}}
+{"text": "there's a residents' barbecue sunday from 12", "intent": "create", "tags": {"task": "residents' barbecue", "date": "sunday", "time": "12"}}
+{"text": "strata meeting thursday half 7 in the foyer", "intent": "create", "tags": {"task": "strata meeting", "date": "thursday", "time": "half 7"}}
+{"text": "study night for the first aid exam tuesday 8", "intent": "create", "tags": {"task": "study night for the first aid exam", "date": "tuesday", "time": "8"}}
+{"text": "fitting for Dad's hearing aids the 26th at 1", "intent": "create", "tags": {"task": "fitting for Dad's hearing aids", "date": "the 26th", "time": "1"}}
+{"text": "sign the lease at the agency by thursday, very important", "intent": "create", "tags": {"task": "sign the lease at the agency", "date": "thursday", "priority": "very important"}}
+{"text": "walk the neighbour's greyhound sunday evening", "intent": "create", "tags": {"task": "walk the neighbour's greyhound", "date": "sunday", "time": "evening"}}
+{"text": "drive nan to the podiatrist thursday at 10", "intent": "create", "tags": {"task": "drive nan to the podiatrist", "date": "thursday", "time": "10"}}
+{"text": "new one: tyre rotation the 23rd 8:45", "intent": "create", "tags": {"task": "tyre rotation", "date": "the 23rd", "time": "8:45"}}
+{"text": "lunch with my old manager wednesday 12:30", "intent": "create", "tags": {"task": "lunch with my old manager", "date": "wednesday", "time": "12:30"}}
+{"text": "book grooming for the cat the 5th", "intent": "create", "tags": {"task": "grooming for the cat", "date": "the 5th"}}
+{"text": "catch up on the safety module sunday, 2 hours", "intent": "create", "tags": {"task": "catch up on the safety module", "date": "sunday", "duration": "2 hours"}}
+{"text": "parking permit expires the 28th, urgent", "intent": "create", "tags": {"task": "parking permit", "date": "the 28th", "priority": "urgent"}}
+{"text": "council inspection booked for the 14th at 8", "intent": "create", "tags": {"task": "council inspection", "date": "the 14th", "time": "8"}}
+{"text": "put in handover notes for the night team by friday", "intent": "create", "tags": {"task": "handover notes for the night team", "date": "friday"}}
+{"text": "book dad's eye test tuesday 3pm", "intent": "create", "tags": {"task": "dad's eye test", "date": "tuesday", "time": "3pm"}}
+{"text": "optometrist for gran, monday 2:15", "intent": "create", "tags": {"task": "optometrist", "date": "monday", "time": "2:15"}}
+{"text": "rent is due the 1st, flag it as urgent", "intent": "create", "tags": {"task": "rent", "date": "the 1st", "priority": "urgent"}}
+{"text": "collect Sam's braces wednesday after 3", "intent": "create", "tags": {"task": "collect Sam's braces", "date": "wednesday", "time": "3"}}
+{"text": "wine tasting saturday 3 till 5", "intent": "create", "tags": {"task": "wine tasting", "date": "saturday", "time": "3 till 5"}}
+{"text": "water bill's due on the 22nd, mark it urgent", "intent": "create", "tags": {"task": "water bill", "date": "the 22nd", "priority": "urgent"}}
+{"text": "orchestra rehearsal every thursday 7 till 9", "intent": "create", "tags": {"task": "orchestra rehearsal", "repeat": "every thursday", "time": "7 till 9"}}
+{"text": "jury duty starts monday the 11th", "intent": "create", "tags": {"task": "jury duty", "date": "monday the 11th"}}
+{"text": "end of term concert for Ava is the 17th 6pm", "intent": "create", "tags": {"task": "end of term concert for Ava", "date": "the 17th", "time": "6pm"}}
+{"text": "school photos are monday the 25th", "intent": "create", "tags": {"task": "school photos", "date": "monday the 25th"}}
+{"text": "add pay the florist, it's urgent", "intent": "create", "tags": {"task": "pay the florist", "priority": "urgent"}}
+{"text": "supplier call about the fridges wednesday 2pm", "intent": "create", "tags": {"task": "supplier call about the fridges", "date": "wednesday", "time": "2pm"}}
+{"text": "book mum's scan for the 13th at 9:20", "intent": "create", "tags": {"task": "mum's scan", "date": "the 13th", "time": "9:20"}}
+{"text": "pool cleaner turns up every second friday, no wait, just this friday", "intent": "create", "tags": {"task": "pool cleaner", "date": "this friday"}}
+{"text": "the chimney sweep is booked the 7th at half 9", "intent": "create", "tags": {"task": "the chimney sweep", "date": "the 7th", "time": "half 9"}}
+{"text": "payroll closes wednesday at 5, important", "intent": "create", "tags": {"task": "payroll", "date": "wednesday", "time": "5", "priority": "important"}}
+{"text": "book service for the ute on the 10th", "intent": "create", "tags": {"task": "service for the ute", "date": "the 10th"}}
+{"text": "garden club the 3rd from quarter to 2", "intent": "create", "tags": {"task": "garden club", "date": "the 3rd", "time": "quarter to 2"}}
+{"text": "hair and makeup trial sunday at half 11", "intent": "create", "tags": {"task": "hair and makeup trial", "date": "sunday", "time": "half 11"}}
+{"text": "bridesmaid dress fitting wed at half 5", "intent": "create", "tags": {"task": "bridesmaid dress fitting", "date": "wed", "time": "half 5"}}
+{"text": "return the hired marquee by monday", "intent": "create", "tags": {"task": "return the hired marquee", "date": "monday"}}
+{"text": "open day at the school the 23rd 10 to 2", "intent": "create", "tags": {"task": "open day at the school", "date": "the 23rd", "time": "10 to 2"}}
+{"text": "the boiler man comes friday at half 8", "intent": "create", "tags": {"task": "boiler man", "date": "friday", "time": "half 8"}}
+{"text": "choir practice weds from quarter past 7, weekly", "intent": "create", "tags": {"task": "choir practice", "date": "weds", "time": "quarter past 7", "repeat": "weekly"}}
+{"text": "car rego runs out the 30th, don't let me forget", "intent": "create", "tags": {"task": "car rego", "date": "the 30th", "priority": "don't let me forget"}}
+{"text": "therapy fridays at 4, weekly", "intent": "create", "tags": {"task": "therapy", "date": "fridays", "time": "4", "repeat": "weekly"}}
+{"text": "book the kids' dentist check the 15th 4", "intent": "create", "tags": {"task": "the kids' dentist check", "date": "the 15th", "time": "4"}}
+{"text": "jess's graduation is sat the 16th from 2 till 6", "intent": "create", "tags": {"task": "jess's graduation", "date": "sat the 16th", "time": "2 till 6"}}
+{"text": "vaccination for the puppy friday at quarter past 3", "intent": "create", "tags": {"task": "vaccination for the puppy", "date": "friday", "time": "quarter past 3"}}
+{"text": "first swimming gala of the term the 30th", "intent": "create", "tags": {"task": "first swimming gala of the term", "date": "the 30th"}}
+{"text": "quiz night at the Crown thursday 8pm", "intent": "create", "tags": {"task": "quiz night at the Crown", "date": "thursday", "time": "8pm"}}
+{"text": "library fines need paying by the 11th", "intent": "create", "tags": {"task": "library fines", "date": "the 11th"}}
+{"text": "flu jabs for the kids saturday at 9", "intent": "create", "tags": {"task": "flu jabs", "date": "saturday", "time": "9"}}
+{"text": "band gig saturday night from 9 till late", "intent": "create", "tags": {"task": "band gig", "date": "saturday night", "time": "9 till late"}}
+{"text": "pickup for Ben from camp friday 4", "intent": "create", "tags": {"task": "pickup for Ben from camp", "date": "friday", "time": "4"}}
+{"text": "help Marco move house saturday, 5 hours", "intent": "create", "tags": {"task": "help Marco move house", "date": "saturday", "duration": "5 hours"}}
+{"text": "mortgage review with the bank the 19th 11:30", "intent": "create", "tags": {"task": "mortgage review", "date": "the 19th", "time": "11:30"}}
+{"text": "pick up the cake for Dad's party saturday 11", "intent": "create", "tags": {"task": "pick up the cake for Dad's party", "date": "saturday", "time": "11"}}
+{"text": "slot in call with the visa agent thursday at 9am", "intent": "create", "tags": {"task": "call with the visa agent", "date": "thursday", "time": "9am"}}
+{"text": "mock exam for the barista course the 20th", "intent": "create", "tags": {"task": "mock exam for the barista course", "date": "the 20th"}}
+{"text": "gas meter reading on the 6th sometime in the morning", "intent": "create", "tags": {"task": "gas meter reading", "date": "the 6th", "time": "morning"}}
+{"text": "science fair for Priya the 27th 5 to 7", "intent": "create", "tags": {"task": "science fair", "date": "the 27th", "time": "5 to 7"}}
+{"text": "book Lily's ear check the 9th quarter to 4", "intent": "create", "tags": {"task": "Lily's ear check", "date": "the 9th", "time": "quarter to 4"}}
+{"text": "grandad's cataract surgery wednesday 7am", "intent": "create", "tags": {"task": "grandad's cataract surgery", "date": "wednesday", "time": "7am"}}
+{"text": "brakes check monday after 4", "intent": "create", "tags": {"task": "brakes check", "date": "monday", "time": "4"}}
+{"text": "can you put pilates taster on wednesday at 6:15", "intent": "create", "tags": {"task": "pilates taster", "date": "wednesday", "time": "6:15"}}
+{"text": "phone bill wants paying by the 17th", "intent": "create", "tags": {"task": "phone bill", "date": "the 17th"}}
+{"text": "clean out gran's garage saturday, 4 hours", "intent": "create", "tags": {"task": "clean out gran's garage", "date": "saturday", "duration": "4 hours"}}
+{"text": "untick the essay, I still have edits", "intent": "change", "tags": {"task": "the essay"}}
+{"text": "rename Draft to grant application", "intent": "change", "tags": {"task": "Draft", "new_task": "grant application"}}
+{"text": "bring the pickup forward 20 minutes", "intent": "change", "tags": {"task": "pickup", "shift": "20 minutes"}}
+{"text": "the payment bounced so it's still owing", "intent": "change", "tags": {"task": "the payment"}}
+{"text": "put the repair back on the to do list", "intent": "change", "tags": {"task": "the repair"}}
+{"text": "make the barbecue 1 not 12", "intent": "change", "tags": {"task": "the barbecue", "new_time": "1", "time": "12"}}
+{"text": "reopen grocery order, half of it never came", "intent": "change", "tags": {"task": "grocery order"}}
+{"text": "for the concert on the 17th make it 5:30", "intent": "change", "tags": {"task": "concert", "date": "the 17th", "new_time": "5:30"}}
+{"text": "push the tax stuff out a week", "intent": "change", "tags": {"task": "the tax stuff", "shift": "a week"}}
+{"text": "the title Dinner is wrong, it's anniversary dinner", "intent": "change", "tags": {"task": "Dinner", "new_task": "anniversary dinner"}}
+{"text": "pilates moved to wednesday 6", "intent": "change", "tags": {"task": "pilates", "new_date": "wednesday", "new_time": "6"}}
+{"text": "start the shift at 6 from now on", "intent": "change", "tags": {"task": "the shift", "new_time": "6"}}
+{"text": "can my physio sessions all be 45 mins", "intent": "change", "tags": {"task": "physio sessions", "duration": "45 mins"}}
+{"text": "the meeting with the bank goes until 4", "intent": "change", "tags": {"task": "meeting with the bank", "new_time": "4"}}
+{"text": "drop the garage clean to low priority", "intent": "change", "tags": {"task": "the garage clean", "priority": "low priority"}}
+{"text": "can every walk be at 6 instead", "intent": "change", "tags": {"task": "walk", "new_time": "6"}}
+{"text": "the laundry isn't finished, put it back", "intent": "change", "tags": {"task": "the laundry"}}
+{"text": "actually the MOT isn't done yet, reopen it", "intent": "change", "tags": {"task": "MOT"}}
+{"text": "the meeting ran over, make it 90 minutes", "intent": "change", "tags": {"task": "the meeting", "duration": "90 minutes"}}
+{"text": "bump the vet visit back a quarter of an hour", "intent": "change", "tags": {"task": "vet visit", "shift": "a quarter of an hour"}}
+{"text": "can the review happen monday week", "intent": "change", "tags": {"task": "the review", "new_date": "monday week"}}
+{"text": "Lesson ought to say driving lesson", "intent": "change", "tags": {"task": "Lesson", "new_task": "driving lesson"}}
+{"text": "that Visit entry should be open home visit", "intent": "change", "tags": {"task": "Visit", "new_task": "open home visit"}}
+{"text": "make that Check say smoke alarm check", "intent": "change", "tags": {"task": "Check", "new_task": "smoke alarm check"}}
+{"text": "the sweep rang, now thursday morning", "intent": "change", "tags": {"task": "the sweep", "new_date": "thursday", "new_time": "morning"}}
+{"text": "can the haircut go to saturday", "intent": "change", "tags": {"task": "haircut", "new_date": "saturday"}}
+{"text": "Practice should be called choir practice", "intent": "change", "tags": {"task": "Practice", "new_task": "choir practice"}}
+{"text": "the swim entry, name it squad training", "intent": "change", "tags": {"task": "swim", "new_task": "squad training"}}
+{"text": "take the word new off the new gym induction and make it gym induction", "intent": "change", "tags": {"task": "new gym induction", "new_task": "gym induction"}}
+{"text": "change Call mum so it reads ring mum", "intent": "change", "tags": {"task": "Call mum", "new_task": "ring mum"}}
+{"text": "give revision 3 hours instead", "intent": "change", "tags": {"task": "revision", "duration": "3 hours"}}
+{"text": "I haven't paid it after all, undo done on the gas bill", "intent": "change", "tags": {"task": "the gas bill"}}
+{"text": "mark the scan as urgent", "intent": "change", "tags": {"task": "the scan", "priority": "urgent"}}
+{"text": "the audit starts quarter past 9 now", "intent": "change", "tags": {"task": "the audit", "new_time": "quarter past 9"}}
+{"text": "call the Appointment one skin check", "intent": "change", "tags": {"task": "Appointment", "new_task": "skin check"}}
+{"text": "the permit is now very urgent", "intent": "change", "tags": {"task": "the permit", "priority": "very urgent"}}
+{"text": "undo the tick on car wash, it rained", "intent": "change", "tags": {"task": "car wash"}}
+{"text": "change the wording on Bills to electricity and water", "intent": "change", "tags": {"task": "Bills", "new_task": "electricity and water"}}
+{"text": "the lunch only needs half an hour", "intent": "change", "tags": {"task": "lunch", "duration": "half an hour"}}
+{"text": "move the cleaning one day later every time", "intent": "change", "tags": {"task": "cleaning", "shift": "one day"}}
+{"text": "rename Errands to post office run", "intent": "change", "tags": {"task": "Errands", "new_task": "post office run"}}
+{"text": "all my shifts now start at half 7", "intent": "change", "tags": {"task": "shifts", "new_time": "half 7"}}
+{"text": "rename Call plumber to boiler repair", "intent": "change", "tags": {"task": "Call plumber", "new_task": "boiler repair"}}
+{"text": "update the name of Gym to strength class", "intent": "change", "tags": {"task": "Gym", "new_task": "strength class"}}
+{"text": "the scan is actually on the 14th", "intent": "change", "tags": {"task": "the scan", "new_date": "the 14th"}}
+{"text": "rehearsal finishes later, until 9:30", "intent": "change", "tags": {"task": "rehearsal", "new_time": "9:30"}}
+{"text": "the library run can be whenever", "intent": "change", "tags": {"task": "the library run", "priority": "whenever"}}
+{"text": "every training moves to 5:45", "intent": "change", "tags": {"task": "training", "new_time": "5:45"}}
+{"text": "change tuesday's class to 2", "intent": "change", "tags": {"date": "tuesday", "task": "class", "new_time": "2"}}
+{"text": "rename Read chapter to literature review", "intent": "change", "tags": {"task": "Read chapter", "new_task": "literature review"}}
+{"text": "push school run five minutes earlier", "intent": "change", "tags": {"task": "school run", "shift": "five minutes"}}
+{"text": "move the fitting to the 22nd at 3", "intent": "change", "tags": {"task": "the fitting", "new_date": "the 22nd", "new_time": "3"}}
+{"text": "can the Report one read incident report", "intent": "change", "tags": {"task": "Report", "new_task": "incident report"}}
+{"text": "the interview is at half 10 rather than 10", "intent": "change", "tags": {"task": "the interview", "new_time": "half 10", "time": "10"}}
+{"text": "choir starts at 7 now instead of 6", "intent": "change", "tags": {"task": "choir", "new_time": "7", "time": "6"}}
+{"text": "netball is 8 not 7", "intent": "change", "tags": {"task": "netball", "new_time": "8", "time": "7"}}
+{"text": "I meant physio review not physio", "intent": "change", "tags": {"new_task": "physio review", "task": "physio"}}
+{"text": "can Study group be called revision crew instead", "intent": "change", "tags": {"task": "Study group", "new_task": "revision crew"}}
+{"text": "the dentist one should say hygienist", "intent": "change", "tags": {"task": "dentist", "new_task": "hygienist"}}
+{"text": "Shopping should really be birthday present shopping", "intent": "change", "tags": {"task": "Shopping", "new_task": "birthday present shopping"}}
+{"text": "shove dinner back an hour and a half", "intent": "change", "tags": {"task": "dinner", "shift": "an hour and a half"}}
+{"text": "can you rename Clean to deep clean the oven", "intent": "change", "tags": {"task": "Clean", "new_task": "deep clean the oven"}}
+{"text": "switch Pickup to school pickup", "intent": "change", "tags": {"task": "Pickup", "new_task": "school pickup"}}
+{"text": "we're not going to the quiz night so scrap it", "intent": "delete", "tags": {"task": "the quiz night"}}
+{"text": "and the saturday one too", "intent": "delete", "tags": {"date": "saturday"}}
+{"text": "clear every counselling session before the 6th", "intent": "delete", "tags": {"task": "counselling session", "date": "the 6th"}}
+{"text": "remove lunch on wednesday", "intent": "delete", "tags": {"task": "lunch", "date": "wednesday"}}
+{"text": "delete both rehearsals on the 6th", "intent": "delete", "tags": {"task": "rehearsals", "date": "the 6th"}}
+{"text": "scratch choir tonight", "intent": "delete", "tags": {"task": "choir", "date": "tonight"}}
+{"text": "remove book club on tuesday, not the others", "intent": "delete", "tags": {"task": "book club", "date": "tuesday"}}
+{"text": "stop the evening walks after the 26th", "intent": "delete", "tags": {"task": "the evening walks", "date": "the 26th"}}
+{"text": "bin all the yoga until the 22nd", "intent": "delete", "tags": {"task": "yoga", "date": "the 22nd"}}
+{"text": "remove all pilates from the 8th", "intent": "delete", "tags": {"task": "pilates", "date": "the 8th"}}
+{"text": "cancel the rest of the dance classes after the 13th", "intent": "delete", "tags": {"task": "dance classes", "date": "the 13th"}}
+{"text": "drop the football runs after feb 3", "intent": "delete", "tags": {"task": "football runs", "date": "feb 3"}}
+{"text": "no more tutoring after march 1, cancel them", "intent": "delete", "tags": {"task": "tutoring", "date": "march 1"}}
+{"text": "end the evening course from april on", "intent": "delete", "tags": {"task": "the evening course", "date": "april"}}
+{"text": "the pottery course got cancelled, take them all off", "intent": "delete", "tags": {"task": "pottery course"}}
+{"text": "delete the chimney sweep, he can't make it", "intent": "delete", "tags": {"task": "the chimney sweep"}}
+{"text": "scrub the supplier call", "intent": "delete", "tags": {"task": "the supplier call"}}
+{"text": "scrap choir from the 27th onwards", "intent": "delete", "tags": {"task": "choir", "date": "the 27th"}}
+{"text": "delete my shift on the 24th, I swapped it", "intent": "delete", "tags": {"task": "my shift", "date": "the 24th"}}
+{"text": "delete the evening one", "intent": "delete", "tags": {"date": "evening"}}
+{"text": "clear out spin class after jan 20", "intent": "delete", "tags": {"task": "spin class", "date": "jan 20"}}
+{"text": "strike the bake sale off my calendar", "intent": "delete", "tags": {"task": "the bake sale"}}
+{"text": "delete the cleaner visits after march 3", "intent": "delete", "tags": {"task": "cleaner visits", "date": "march 3"}}
+{"text": "the barbecue is rained out, cancel it", "intent": "delete", "tags": {"task": "the barbecue"}}
+{"text": "take out the 9am one", "intent": "delete", "tags": {"date": "9am"}}
+{"text": "can you cancel the florist, we sorted it", "intent": "delete", "tags": {"task": "the florist"}}
+{"text": "cancel the night shifts starting the 15th", "intent": "delete", "tags": {"task": "the night shifts", "date": "the 15th"}}
+{"text": "cancel every swim lesson after the 19th", "intent": "delete", "tags": {"task": "swim lesson", "date": "the 19th"}}
+{"text": "take netball off from monday onwards", "intent": "delete", "tags": {"task": "netball", "date": "monday"}}
+{"text": "erase the skin check, wrong booking", "intent": "delete", "tags": {"task": "the skin check"}}
+{"text": "please pull the call with the agent, they're sick", "intent": "delete", "tags": {"task": "the call with the agent"}}
+{"text": "drop reading group for good", "intent": "delete", "tags": {"task": "reading group"}}
+{"text": "cancel all karate from the 10th onwards", "intent": "delete", "tags": {"task": "karate", "date": "the 10th"}}
+{"text": "remove that one as well", "intent": "delete", "tags": {}}
+{"text": "and remove thursday's too", "intent": "delete", "tags": {"date": "thursday"}}
+{"text": "same again for the 31st", "intent": "delete", "tags": {"date": "the 31st"}}
+{"text": "bin the wine tasting", "intent": "delete", "tags": {"task": "the wine tasting"}}
+{"text": "cancel the trial on sunday", "intent": "delete", "tags": {"task": "the trial", "date": "sunday"}}
+{"text": "the inspection got called off, remove it", "intent": "delete", "tags": {"task": "the inspection"}}
+{"text": "don't need the taxi anymore, delete it", "intent": "delete", "tags": {"task": "the taxi"}}
+{"text": "ditch the walk tomorrow", "intent": "delete", "tags": {"task": "the walk", "date": "tomorrow"}}
+{"text": "lose the one on friday as well", "intent": "delete", "tags": {"date": "friday"}}
+{"text": "take jury duty off, I got excused", "intent": "delete", "tags": {"task": "jury duty"}}
+{"text": "get rid of band practice before the 12th", "intent": "delete", "tags": {"task": "band practice", "date": "the 12th"}}
+{"text": "can you find 45 minutes on the 18th for stretching", "intent": "free_time", "tags": {"duration": "45 minutes", "date": "the 18th", "task": "stretching"}}
+{"text": "is half 3 thursday clear", "intent": "free_time", "tags": {"time": "half 3", "date": "thursday"}}
+{"text": "any spare half day next week for the shed", "intent": "free_time", "tags": {"duration": "half day", "date": "next week", "task": "the shed"}}
+{"text": "free after dinner on the 4th?", "intent": "free_time", "tags": {"time": "after dinner", "date": "the 4th"}}
+{"text": "am I booked saturday evening?", "intent": "free_time", "tags": {"date": "saturday", "time": "evening"}}
+{"text": "got two hours spare on thursday the 21st after work?", "intent": "free_time", "tags": {"duration": "two hours", "date": "thursday the 21st", "time": "after work"}}
+{"text": "is there a gap wed the 13th before lunch", "intent": "free_time", "tags": {"date": "wed the 13th", "time": "before lunch"}}
+{"text": "free on monday the 4th after work?", "intent": "free_time", "tags": {"date": "monday the 4th", "time": "after work"}}
+{"text": "need a two hour window for baking saturday", "intent": "free_time", "tags": {"duration": "two hour", "task": "baking", "date": "saturday"}}
+{"text": "am I free the 10th after school", "intent": "free_time", "tags": {"date": "the 10th", "time": "after school"}}
+{"text": "is there an hour going on the 13th after 2", "intent": "free_time", "tags": {"duration": "an hour", "date": "the 13th", "time": "after 2"}}
+{"text": "when could I do 30 mins of guitar", "intent": "free_time", "tags": {"duration": "30 mins", "task": "guitar"}}
+{"text": "what gaps have I got thursday", "intent": "free_time", "tags": {"date": "thursday"}}
+{"text": "am I clear the 27th morning?", "intent": "free_time", "tags": {"date": "the 27th", "time": "morning"}}
+{"text": "any space sunday arvo for a haircut", "intent": "free_time", "tags": {"date": "sunday", "time": "arvo", "task": "haircut"}}
+{"text": "could I squeeze in a swim monday early", "intent": "free_time", "tags": {"task": "a swim", "date": "monday", "time": "early"}}
+{"text": "is the 16th lunchtime taken", "intent": "free_time", "tags": {"date": "16th", "time": "lunchtime"}}
+{"text": "any time for coffee with Mel the 28th?", "intent": "free_time", "tags": {"task": "coffee with Mel", "date": "the 28th"}}
+{"text": "could you find 90 minutes for study next week", "intent": "free_time", "tags": {"duration": "90 minutes", "task": "study", "date": "next week"}}
+{"text": "when can the dog walk go tomorrow", "intent": "free_time", "tags": {"task": "the dog walk", "date": "tomorrow"}}
+{"text": "any room before friday for 45 mins of admin", "intent": "free_time", "tags": {"date": "before friday", "duration": "45 mins", "task": "admin"}}
+{"text": "find me a slot tuesday after 6 for a run", "intent": "free_time", "tags": {"date": "tuesday", "time": "after 6", "task": "a run"}}
+{"text": "what's open on the 2nd", "intent": "free_time", "tags": {"date": "the 2nd"}}
+{"text": "is tomorrow after 7 free for a movie", "intent": "free_time", "tags": {"date": "tomorrow", "time": "after 7", "task": "a movie"}}
+{"text": "is the 7th morning open", "intent": "free_time", "tags": {"date": "the 7th", "time": "morning"}}
+{"text": "is monday week afternoon taken", "intent": "free_time", "tags": {"date": "monday week", "time": "afternoon"}}
+{"text": "anything free friday after 4?", "intent": "free_time", "tags": {"date": "friday", "time": "after 4"}}
+{"text": "show the week of the 11th", "intent": "view", "tags": {"date": "week of the 11th"}}
+{"text": "what day is the audit", "intent": "view", "tags": {"task": "the audit"}}
+{"text": "how does early next week look", "intent": "view", "tags": {"date": "early next week"}}
+{"text": "how long is the boiler visit", "intent": "view", "tags": {"task": "boiler visit"}}
+{"text": "what have I got in the week starting the 25th", "intent": "view", "tags": {"date": "week starting the 25th"}}
+{"text": "what time is choir on", "intent": "view", "tags": {"task": "choir"}}
+{"text": "list my shifts please", "intent": "view", "tags": {"task": "shifts"}}
+{"text": "anything happening the 22nd", "intent": "view", "tags": {"date": "the 22nd"}}
+{"text": "anything booked sunday week", "intent": "view", "tags": {"date": "sunday week"}}
+{"text": "is the strata meeting this week or next", "intent": "view", "tags": {"task": "the strata meeting"}}
+{"text": "when's the graduation again", "intent": "view", "tags": {"task": "graduation"}}
+{"text": "what's the start time for the concert", "intent": "view", "tags": {"task": "the concert"}}
+{"text": "what's the plan the 31st", "intent": "view", "tags": {"date": "the 31st"}}
+{"text": "run me through the week from the 18th", "intent": "view", "tags": {"date": "week from the 18th"}}
+{"text": "show me all my swim lessons", "intent": "view", "tags": {"task": "swim lessons"}}
+{"text": "what am I doing the weekend after next", "intent": "view", "tags": {"date": "the weekend after next"}}
+{"text": "what's booked after the 20th", "intent": "view", "tags": {"date": "the 20th"}}
+{"text": "list the 14th for me", "intent": "view", "tags": {"date": "the 14th"}}
+{"text": "how many shifts have I got coming", "intent": "view", "tags": {"task": "shifts"}}
+{"text": "what's still open before the 16th", "intent": "view", "tags": {"date": "the 16th"}}
+{"text": "read me next week's plans", "intent": "view", "tags": {"date": "next week"}}
+{"text": "give me the week of the 18th", "intent": "view", "tags": {"date": "week of the 18th"}}
+{"text": "give me everything for the fortnight from monday", "intent": "view", "tags": {"date": "the fortnight from monday"}}
+{"text": "did I mark the gas bill as done", "intent": "view", "tags": {"task": "the gas bill"}}
+{"text": "is the chimney sweep still on", "intent": "view", "tags": {"task": "the chimney sweep"}}
+{"text": "what does friday the 29th look like", "intent": "view", "tags": {"date": "friday the 29th"}}
+{"text": "what date is nan's party", "intent": "view", "tags": {"task": "nan's party"}}
+{"text": "the delete first then the rest", "intent": "confirm", "tags": {}}
+{"text": "do the pickup first", "intent": "confirm", "tags": {}}
+{"text": "the cancel part first", "intent": "confirm", "tags": {}}
+{"text": "the rename one to start", "intent": "confirm", "tags": {}}
+{"text": "sort the scan first", "intent": "confirm", "tags": {}}
+{"text": "the booking one please", "intent": "confirm", "tags": {}}
+{"text": "the latter", "intent": "confirm", "tags": {}}
+{"text": "do the move before anything else", "intent": "confirm", "tags": {}}
+{"text": "the plumber bit first", "intent": "confirm", "tags": {}}
+{"text": "go for the haircut one", "intent": "confirm", "tags": {}}
+{"text": "start with the second thing", "intent": "confirm", "tags": {}}
+{"text": "that first one", "intent": "confirm", "tags": {}}
