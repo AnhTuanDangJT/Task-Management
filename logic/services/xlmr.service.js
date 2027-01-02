@@ -5,7 +5,7 @@ const readline = require('readline');
 
 const ML_DIR = path.join(__dirname, '../ml');
 const WORKER = path.join(ML_DIR, 'xlmr/worker.py');
-const MODEL = path.join(ML_DIR, 'models/xlmr-v4/model.pt');
+const MODEL = path.join(ML_DIR, 'models/xlmr-v5/model.pt');
 const VENV_PYTHON = path.join(
   ML_DIR,
   process.platform === 'win32' ? 'venv/Scripts/python.exe' : 'venv/bin/python'
@@ -30,14 +30,15 @@ function start() {
     return Promise.reject(new Error(`Model file not found: ${MODEL}`));
   }
 
-  const child = spawn(PYTHON, [WORKER], { cwd: ML_DIR, windowsHide: true });
+  const child = spawn(PYTHON, [WORKER, MODEL], { cwd: ML_DIR, windowsHide: true });
   const current = { child, waiting: [] };
   worker = current;
 
   current.ready = new Promise((resolve, reject) => {
     const timer = setTimeout(() => stop(new Error('Model took too long to load')), STARTUP_MS);
     current.waiting.push({
-      resolve: () => {
+      resolve: ({ model }) => {
+        console.log(`[xlmr] model loaded: ${model}`);
         clearTimeout(timer);
         resolve();
       },

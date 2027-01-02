@@ -1,5 +1,6 @@
 """Type a message and see what the pilot model understands. Type q to quit."""
 import json
+import re
 import sys
 
 from train import INTENTS, LABELS, ML, OUT, BASE, Model, tokenize  # sets offline mode first
@@ -8,6 +9,37 @@ import torch
 from transformers import AutoTokenizer
 
 LOG = ML / "data" / "v2" / "tried.jsonl"
+
+
+def whole_words(text, spans):
+    """The model can tag part of a word ("wing" in "sewing"), so each tag is widened to whole words."""
+    def inside(i):  # is there no word break between text[i - 1] and text[i]?
+        if not 0 < i < len(text):
+            return False
+        before, after = text[i - 1], text[i]
+        if before.isalnum() and after.isalnum():
+            return True
+        # an apostrophe between letters belongs to the word: "mum's"
+        if after in "'’":
+            return before.isalpha() and text[i + 1:i + 2].isalpha()
+        return before in "'’" and after.isalpha() and text[i - 2:i - 1].isalpha()
+
+    wide = []
+    for tag, start, end in spans:
+        while start < end and text[start].isspace():
+            start += 1
+        while inside(start):
+            start -= 1
+        while inside(end):
+            end += 1
+        # "th" and "5" from "the 5th" are one date, not also a time.
+        if tag in ("time", "new_time") and re.fullmatch(r"\d+(st|nd|rd|th)", text[start:end].strip(), re.I):
+            continue
+        if wide and wide[-1][0] == tag and start <= wide[-1][2]:
+            wide[-1][2] = max(end, wide[-1][2])
+        else:
+            wide.append([tag, start, end])
+    return {tag: text[start:end].strip() for tag, start, end in wide}
 
 
 def predict(text, model, tokenizer, device, pending=False):
@@ -28,7 +60,7 @@ def predict(text, model, tokenizer, device, pending=False):
         else:
             current = [name[2:], start, end]
             found.append(current)
-    tags = {tag: text[start:end].strip() for tag, start, end in found}
+    tags = whole_words(text, found)
     return {"text": text, "pending": pending, "intent": INTENTS[index], "confidence": round(confidence.item(), 3), "tags": tags}
 
 

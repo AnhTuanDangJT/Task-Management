@@ -40,7 +40,7 @@ async function findTwoRequests(text, understand, minConfidence) {
     const second = await read(right);
     if (!isRequest(second, minConfidence)) continue;
     if ((await isPair(left)) || (await isPair(right))) return { kind: 'too_many' };
-    if (first.intent !== 'create' || second.intent !== 'create') return { kind: 'mixed' };
+    if (first.intent !== 'create' || second.intent !== 'create') return { kind: 'mixed', parts: [first, second] };
     return { kind: 'two', parts: [first, second] };
   }
   return null;

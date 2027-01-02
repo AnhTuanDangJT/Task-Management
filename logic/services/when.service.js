@@ -14,6 +14,7 @@ const NUMBER_WORDS = {
   a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
 };
 const MONTH_NAMED = /\b(january|february|march|april|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\b|\bmay \d|\d(st|nd|rd|th)?( of)? may\b/;
+const MONTH_THEN_DAY = /\b(january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept|sep|oct|nov|dec)\.? (\d{1,2})(?:st|nd|rd|th)?\b/;
 // The number must stand where a date does, so "the 2nd draft" is not read as one.
 const DAY_OF_MONTH = /(?:^|\b(?:the|on|by|before|until|sun|sunday|mon|monday|tue|tues|tuesday|wed|wednesday|thu|thur|thurs|thursday|fri|friday|sat|saturday) )(\d{1,2})(?:st|nd|rd|th)(?=$|[,;]| (?:at|by|before|from|of next month|next month|morning|afternoon|evening|night|lunchtime)\b)/;
 
@@ -48,6 +49,8 @@ function parseDate(phrase, today) {
   // "sat"/"sun" alone are days; a number next to them ("sun 5 may") is a calendar date.
   if (dayWord && !/\d/.test(text)) {
     const coming = addISO(today, (weekdayIndex(dayWord) - toDate(today).getDay() + 7) % 7);
+    // "wednesday week" and "a week on wednesday" are a week after the coming one.
+    if (new RegExp(`\\b${dayWord} week\\b|\\bweek (?:on )?${dayWord}\\b`).test(text)) return addISO(coming, 7);
     // "next friday" means the Friday of next week, not the one a few days away.
     if (/\bnext\b/.test(text) && coming < addISO(mondayOf(today), 7)) return addISO(coming, 7);
     return coming;
@@ -69,11 +72,53 @@ function parseDate(phrase, today) {
   }
 
   // Calendar dates. Day comes before month (5/1 is 5 January).
-  const [result] = chrono.en.GB.parse(text, toDate(today), { forwardDate: true });
+  // "jan 20" would be read as January 2020, so the day is put first.
+  const dayFirst = text.replace(MONTH_THEN_DAY, '$2 $1');
+  const [result] = chrono.en.GB.parse(dayFirst, toDate(today), { forwardDate: true });
   if (result && (result.start.isCertain('day') || result.start.isCertain('weekday'))) {
     return toISO(result.start.date());
   }
   return null;
+}
+
+const MONTHS = '(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept|sep|oct|nov|dec)';
+const ORDINAL = '\\d{1,2}(?:st|nd|rd|th)';
+// A date with a number or a plain "tomorrow": safe as either end of a range.
+const FIXED_DAY = `(?:(?:the\\s+|(?:this\\s+)?[a-z]+day\\s+(?:the\\s+)?)?${ORDINAL}(?:\\s+(?:of\\s+)?${MONTHS}\\b)?|\\d{1,2}\\s+${MONTHS}\\b|${MONTHS}\\s+\\d{1,2}(?:st|nd|rd|th)?|today|tomorrow|tmrw|tmr)`;
+const MONTH_END = `(?:the\\s+)?end\\s+of\\s+(?:the\\s+)?(?:month|${MONTHS})\\b`;
+const BETWEEN = new RegExp(`\\b(${FIXED_DAY})\\s*(?:until|till|til|to|through(?:\\s+to)?|-)\\s*(${FIXED_DAY}|${MONTH_END})`, 'i');
+const UNTIL = new RegExp(`\\b(?:until|till|til|through(?:\\s+to)?)\\s+(${MONTH_END}|${FIXED_DAY})`, 'i');
+const STARTING = new RegExp(`\\bstarting\\s+(?:from\\s+|on\\s+)?(${FIXED_DAY})`, 'i');
+
+const lastOfMonth = (iso) => {
+  const date = toDate(iso);
+  return toISO(new Date(date.getFullYear(), date.getMonth() + 1, 0, 12));
+};
+
+/** The 1st of a named month: this month counts, and one already over means next year. */
+function monthStart(name, fromDay) {
+  const index = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ').indexOf(name.slice(0, 3));
+  const base = toDate(fromDay);
+  return toISO(new Date(base.getFullYear() + (index < base.getMonth() ? 1 : 0), index, 1, 12));
+}
+
+/** The first and last day of "from the 6th until the 27th", "til the end of jan" or "all month". */
+function parseDateSpan(message, today) {
+  const text = String(message || '').toLowerCase();
+  const between = text.match(BETWEEN);
+  const startsAt = between?.[1] || text.match(STARTING)?.[1];
+  const endsAt = between?.[2] || text.match(UNTIL)?.[1];
+  const from = startsAt ? parseDate(startsAt, today) : null;
+  let to = null;
+  if (endsAt && /end\s+of/.test(endsAt)) {
+    const named = endsAt.match(new RegExp(`${MONTHS}$`))?.[0];
+    to = lastOfMonth(named ? monthStart(named, from || today) : from || today);
+  } else if (endsAt) {
+    to = parseDate(endsAt, from || today);
+  } else if (/\ball (?:of )?(?:the )?month\b/.test(text)) {
+    to = lastOfMonth(from || today);
+  }
+  return { from, to: to && to >= (from || today) ? to : null };
 }
 
 /** A span of days for questions such as "what's on next week". */
@@ -103,8 +148,13 @@ function parseTime(phrase, message = '') {
   if (/\bnoon\b|\bmidday\b/.test(text)) return '12:00';
   if (/\bmidnight\b/.test(text)) return '00:00';
 
+  const digits = text
+    .replace(/\bhalf(?:[\s-]+past)?[\s-]+(\d{1,2})\b(?!:)/, '$1:30')
+    .replace(/\bquarter[\s-]+past[\s-]+(\d{1,2})\b(?!:)/, '$1:15')
+    .replace(/\bquarter[\s-]+to[\s-]+(\d{1,2})\b(?!:)/, (all, hour) => `${((Number(hour) + 10) % 12) + 1}:45`);
+
   // The first clock time in the phrase; "5-6pm" takes its am/pm from the end.
-  const match = text.match(/(\d{1,2})(?:\s*[:h]\s*(\d{2}))?\s*(am|pm|a|p)?(?![\d])/);
+  const match = digits.match(/(\d{1,2})(?:\s*[:h]\s*(\d{2}))?\s*(am|pm|a|p)?(?![\d])/);
   if (!match) return null;
   let hours = Number(match[1]);
   const minutes = Number(match[2] || 0);
@@ -183,4 +233,4 @@ function addMinutes(date, time, minutes) {
   return { date: toISO(moved), time: format(moved, 'HH:mm') };
 }
 
-module.exports = { parseDate, parseRange, parseTime, parseSpan, weekdayIndex, parseDuration, parseShift, addMinutes, addISO };
+module.exports = { monthStart, parseDateSpan, parseDate, parseRange, parseTime, parseSpan, weekdayIndex, parseDuration, parseShift, addMinutes, addISO };

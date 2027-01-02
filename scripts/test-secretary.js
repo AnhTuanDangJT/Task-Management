@@ -1,12 +1,13 @@
 /**
  * The new chat handling, with the real model and a throwaway in-memory database.
- * Needs logic/ml/venv and logic/ml/models/xlmr-v4.
+ * Needs logic/ml/venv and logic/ml/models/xlmr-v5.
  */
 process.env.NLU_MODE = 'xlmr';
 
 const assert = require('assert');
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const mongoose = require('mongoose');
+const { format, parseISO } = require('date-fns');
 const when = require('../logic/services/when.service');
 const Task = require('../storage/models/Task');
 const ScheduleBlock = require('../storage/models/ScheduleBlock');
@@ -24,6 +25,8 @@ function testDates() {
     'fri the 15th': '2027-01-15', 'wed the 20th': '2027-01-20', 'monday 18th': '2027-01-18',
     'before the 21st': '2027-01-21', 'on the 3rd of next month': '2027-01-03',
     'tue the 15th': null, 'friday 15th january': '2027-01-15',
+    'jan 20': '2027-01-20', 'january 3rd': '2027-01-03', 'next wednesday week': '2027-01-06',
+    'friday week': '2027-01-08', 'a week on monday': '2027-01-11',
   };
   for (const [phrase, expected] of Object.entries(dates)) {
     assert.strictEqual(when.parseDate(phrase, today), expected, `date: ${phrase}`);
@@ -31,7 +34,8 @@ function testDates() {
   const times = [
     ['5pm', '', '17:00'], ['5', '', '17:00'], ['9', '', '09:00'], ['7', 'in the morning', '07:00'],
     ['17:30', '', '17:30'], ['noon', '', '12:00'], ['12am', '', '00:00'], ['5-6pm', '', '17:00'],
-    ['later', '', null],
+    ['later', '', null], ['half 9', '', '09:30'], ['half past 4', '', '16:30'],
+    ['quarter past 5', '', '17:15'], ['quarter to 9', '', '08:45'],
   ];
   for (const [phrase, message, expected] of times) {
     assert.strictEqual(when.parseTime(phrase, message), expected, `time: ${phrase} ${message}`);
@@ -51,6 +55,16 @@ function testDates() {
   }
   for (const phrase of ['quarter to 9', '2027-01-04', '2 till late', '5pm']) {
     assert.strictEqual(when.parseSpan(phrase), null, `not a range: ${phrase}`);
+  }
+  const ranges = [
+    ['from the 6th until the 27th', '2027-01-06', '2027-01-27'],
+    ['11th through to the 25th', '2027-01-11', '2027-01-25'],
+    ['starting tmrw til the end of jan', '2027-01-02', '2027-01-31'],
+    ['weekly all month', null, '2027-01-31'],
+    ['gym 9 to 11', null, null],
+  ];
+  for (const [phrase, from, to] of ranges) {
+    assert.deepStrictEqual(when.parseDateSpan(phrase, '2027-01-01'), { from, to }, `date range: ${phrase}`);
   }
   console.log('PASS dates, times and lengths');
 }
@@ -173,6 +187,88 @@ async function testChat() {
   await say('submit the report next tuesday');
   const gap = await say('find me a 90 min gap next week for studying');
   assert.match(gap.assistantMessage.content, /^Free for /);
+
+  // One Tuesday written "tues" is not a weekly plan.
+  const once = await say('dentist tues the 12th at half 9');
+  assert.doesNotMatch(once.assistantMessage.content, /every/);
+
+  // A morning booking moved to a bare "7" stays in the morning.
+  await say('jog every sunday at 8am');
+  await say('yes');
+  const early = await say('move the jog to 7');
+  if (/^Which one/.test(early.assistantMessage.content)) await say('1');
+  await say('yes');
+  assert.strictEqual(await Task.countDocuments({ userId, title: /jog/i, deadlineTime: '07:00' }), 1);
+
+  // A delete with a limit only offers the bookings inside it.
+  await say('swimming every wednesday at 4pm');
+  await say('yes');
+  const swims = () => Task.find({ userId, title: /swim/i }).sort({ deadlineDate: 1 });
+  const [, second_, third] = await swims();
+  const limit = format(parseISO(second_.deadlineDate), 'MMM d').toLowerCase();
+  const some = await say(`delete all the swimming ones after ${limit}`);
+  assert.match(some.assistantMessage.content, /^Delete all 2 /);
+  await say('yes');
+  const left = await swims();
+  assert.strictEqual(left.length, 2);
+  assert(left.every((t) => t.deadlineDate < third.deadlineDate), 'the earlier bookings are kept');
+
+  // The same without relying on the model to tag the name.
+  const rest = await say('cancel all swimming');
+  assert.match(rest.assistantMessage.content, /^Delete all 2 /);
+  await say('yes');
+  assert.strictEqual((await swims()).length, 0);
+
+  // A proposal can be corrected instead of thrown away.
+  await say('long run every sunday at 8am');
+  const renamed = await say('nah call them morning jog');
+  assert.match(renamed.assistantMessage.content, /'Morning jog' every Sun/);
+  const single = await say('no, its a one off');
+  assert.match(single.assistantMessage.content, /just one 'Morning jog'/);
+  // A message that asks for nothing keeps the question open.
+  const aside = await say('purple elephant sideways');
+  assert.match(aside.assistantMessage.content, /Still waiting/);
+  await say('yes');
+  assert.strictEqual(await Task.countDocuments({ userId, title: /morning jog/i }), 1);
+
+  // "Which should I do first?" remembers both requests.
+  const both = await say('scrap the haircut and jot down water the plants tmrw at 8pm');
+  assert.match(both.assistantMessage.content, /Which should I do first/);
+  const chosen = await say('the water one');
+  assert.match(chosen.assistantMessage.content, /Then send me the other one/);
+
+  // A whole series moves together, and stays in the morning.
+  await say('stretching every sunday at 8am');
+  await say('yes');
+  const series = await say('move all my stretching to 7');
+  assert.match(series.assistantMessage.content, /^Change all 4 .*7am\?$/);
+  await say('yes');
+  assert.strictEqual(await Task.countDocuments({ userId, title: /stretching/i, deadlineTime: '07:00' }), 4);
+
+  // A range books only the days inside it.
+  const ranged = await say('violin every wednesday at 4pm from the 6th until the 20th');
+  assert.match(ranged.assistantMessage.content, /3 bookings/);
+  await say('yes');
+  const violin = () => Task.find({ userId, title: /violin/i }).sort({ deadlineDate: 1 });
+  const lessons = await violin();
+  assert.strictEqual(lessons.length, 3);
+
+  // "that" is the date just said: the booking on it is kept.
+  const last = format(parseISO(lessons[1].deadlineDate), 'do');
+  const after = await say(`violin finishes on the ${last}, cancel any violin after that`);
+  assert.match(after.assistantMessage.content, new RegExp(`^Delete 'Violin' .*${format(parseISO(lessons[2].deadlineDate), 'd MMM')}`));
+  await say('no');
+
+  // Done, then not done again.
+  await say('book the van service friday at 8am');
+  await say('i finished the van service');
+  await say('yes');
+  const van = () => Task.findOne({ userId, title: /van service/i });
+  assert.strictEqual((await van()).status, 'completed');
+  const back = await say('mark van service as not done');
+  assert.match(back.assistantMessage.content, /as not done\?$/);
+  await say('yes');
+  assert.strictEqual((await van()).status, 'pending');
 
   await say('how can you help me');
   await say('thank you bro');
